@@ -1,0 +1,50 @@
+[
+ {
+  "id": "virial-b3/tang-toennies",
+  "title": "Damped Tang--Toennies site third virial",
+  "definition": "Central site in reduced units, see potential in other_radial.py.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Finite radial meshes with explicit clipped triangle box and dyadic refinement, then growing radius.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/tang-toennies/analytic-series",
+  "title": "Entire radial coefficient recurrence",
+  "definition": "The site and units of the linked parent.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "U_j=(-6)^j/j!*(585+6.226*6^6/720*j/(6+j)); j y_j=-sum k U_k y_(j-k)/T, y0=exp(-585/T). Contract clipped Boltzmann-minus-one series with exact unit-cube triangle moments. Expand the cutoff last.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

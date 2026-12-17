@@ -1,0 +1,342 @@
+[
+ {
+  "id": "virial-b2/b2-morse-alpha-at-t1",
+  "title": "B2 at T* = 1 as a function of alpha",
+  "definition": "B2 at T* = 1 as a function of alpha",
+  "status": "cubic in 1/alpha with numerical constants, as the exact form implies",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T13:34:26Z",
+  "solutions": [
+   {
+    "grade": "conjecture",
+    "closed_form": "0.6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666667*pi - 23.55641884361528226532336134266435426449950398183909983772968021112462851056134446803265650331360852001043125987115762529938534658061440974440968319980071128911145446965225888651203345749202969567579900039204097259288905918885048301285893427/x + 11.77820942180764113266168067133217713224975199091954991886484010556231425528067223401632825165680426000521562993557881264969267329030720487220484159990035564455572723482612944325601672874601484783789950019602048629644452959442524150642946714*a2/(a1*x**2) - 94.22567537446112906129344537065741705799801592735639935091872084449851404224537787213062601325443408004172503948463050119754138632245763897763873279920284515644581787860903554604813382996811878270319600156816389037155623675540193205143573708/(a1*x**3)",
+    "operator": "4*x*D^4 + (a2*x + 24)*D^3 + 2*(a1*x + 2*a2)*D^2 + 4*a1*D",
+    "order": 4,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": [
+     "3.0",
+     "9.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T13:34:26Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "0.6666666666666666666666667*pi - 23.55641884361528226532334/x + 11.77820942180764113266167*a2/(a1*x**2) - 94.22567537446112906129336/(a1*x**3)",
+    "operator": "4*x*D^4 + (a2*x + 24)*D^3 + 2*(a1*x + 2*a2)*D^2 + 4*a1*D",
+    "order": 4,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": [
+     "3.0",
+     "9.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T15:31:03Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-7.85213961453842742177445378088811808816650132727969994590989340370820950352044816*a1/x**3 - 11.7782094218076411326616806713321771322497519909195499188648401055623142552806722*a2/x**2 - 23.5564188436152822653233613426643542644995039818390998377296802111246285105613445*a3 - 23.5564188436152822653233613426643542644995039818390998377296802111246285105613445/x",
+    "operator": "x*(2*a1 + 3*a2*x + 6*a3*x**3 + 6*x**2)*D + 6*(a1 + a2*x + x**2)",
+    "order": 1,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "3.0",
+     "9.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-13T09:33:30Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-dk2-dbeta-tool",
+  "title": "morse_dK2_dbeta",
+  "definition": "morse_dK2_dbeta",
+  "status": "negative result: beyond the default search (order 4, degree 8); B2 needs order 7, degree 12 in beta",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-11-30T14:51:49Z",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "4*x**4*(192*x**3 + 32*x**2 + 60*x - 1)*D^4 - 4*x**3*(384*x**4 - 1088*x**3 - 104*x**2 - 482*x + 9)*D^3 + x**2*(768*x**5 - 6784*x**4 + 3376*x**3 - 1748*x**2 + 3416*x - 77)*D^2 + x*(2304*x**5 - 4224*x**4 - 528*x**3 - 3456*x**2 + 1026*x - 35)*D + 768*x**5 + 320*x**4 + 480*x**3 - 584*x**2 - 1",
+    "order": 4,
+    "degree": 7,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "2.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T14:51:49Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-exact-form",
+  "title": "classical B2 of the Morse potential u = eps[exp(-2 alpha (s-1)) - 2 exp(-alpha (s-1))], s = r/r_m, beta = eps/kT, B2 in units of r_m^3, any alpha",
+  "definition": "classical B2 of the Morse potential u = eps[exp(-2 alpha (s-1)) - 2 exp(-alpha (s-1))], s = r/r_m, beta = eps/kT, B2 in units of r_m^3, any alpha",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-23",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2 = (2*pi/3)*[(1 - d/dnu/alpha)**3 G(nu, beta)] at nu = 0, G(nu, beta) = Gamma(1 + nu)*(2*beta)**(-nu/2)*exp(beta/2)*pcfd(-nu, -sqrt(2*beta)) = beta**(-nu/2)*[Gamma(1 + nu/2)*hyp1f1(nu/2, 1/2, beta) + nu*sqrt(beta)*Gamma((1 + nu)/2)*hyp1f1((1 + nu)/2, 3/2, beta)]",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "derived by hand from the tool's K1 and G(nu) replies, checked against Mayer quadrature",
+    "first_seen": "2026-11-23"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-g-nu-1-3",
+  "title": "G(1/3, 1/T*) = (2/T*) int_0^inf z^(1/3) (z - 1) exp((2z - z^2)/T*) dz",
+  "definition": "G(1/3, 1/T*) = (2/T*) int_0^inf z^(1/3) (z - 1) exp((2z - z^2)/T*) dz",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T15:17:03Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "x**(1/6)*gamma(1/6)*hyper((1/6,), (1/2,), 1/x)/6 + gamma(2/3)*hyper((2/3,), (3/2,), 1/x)/(3*x**(1/3))",
+    "operator": "18*x**3*D^2 + 3*x*(7*x + 6)*D - x - 6",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1.0",
+     "5.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T15:17:03Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-k1",
+  "title": "K1 as a function of T*",
+  "definition": "K1 as a function of T*",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-12-12T22:15:03Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "log(x)/2 - EulerGamma/2 + hyper((1, 1), (3/2, 2), 1/x)/x + sqrt(pi)*hyper((1/2,), (3/2,), 1/x)/sqrt(x)",
+    "operator": "2*x**3*(x + 4)*D^3 + x*(7*x**2 + 38*x + 8)*D^2 + (3*x**2 + 24*x + 8)*D",
+    "order": 3,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1.0",
+     "5.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T22:15:03Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "2*x**3*(x + 4)*D^3 + x*(7*x**2 + 38*x + 8)*D^2 + (3*x**2 + 24*x + 8)*D",
+    "order": 3,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1.0",
+     "5.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T15:10:35Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-k1-beta",
+  "title": "K1(beta) = 2 beta int_0^inf ln z (z - 1) exp(beta(2z - z^2)) dz",
+  "definition": "K1(beta) = 2 beta int_0^inf ln z (z - 1) exp(beta(2z - z^2)) dz",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T15:17:06Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "x*hyper((1, 1), (3/2, 2), x) - log(x)/2 + pi*erfi(sqrt(x))/2 - EulerGamma/2",
+    "operator": "2*x**2*(4*x + 1)*D^3 - x*(8*x**2 - 10*x - 5)*D^2 + (-8*x**2 - 4*x + 1)*D",
+    "order": 3,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "2.0"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T15:17:06Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-morse-operator-deep",
+  "title": "classical B2(beta) of the Morse potential u = eps[exp(-2 alpha (s-1)) - 2 exp(-alpha (s-1))], s = r/r_m, beta = eps/kT, B2 in units of r_m^3, alpha = 6",
+  "definition": "classical B2(beta) of the Morse potential u = eps[exp(-2 alpha (s-1)) - 2 exp(-alpha (s-1))], s = r/r_m, beta = eps/kT, B2 in units of r_m^3, alpha = 6",
+  "status": "the order-7 operator in beta is not in the literature checked; the exact form below is classical",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-11-23",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": null,
+    "operator": "8*x**6*(225280*x**6 - 83968*x**5 + 177152*x**4 + 131584*x**3 - 17136*x**2 - 600*x - 1)*D^7 - 4*x**5*(1351680*x**7 - 6586368*x**6 + 3497984*x**5 - 4702208*x**4 - 4445088*x**3 + 596160*x**2 + 22194*x + 39)*D^6 + 2*x**4*(2703360*x**8 - 30744576*x**7 + 56909824*x**6 - 44826624*x**5 + 26375360*x**4 + 44672672*x**3 - 6155644*x**2 - 250876*x - 473)*D^5 - x**3*(1802240*x**9 - 46628864*x**8 + 183672832*x**7 - 187015168*x**6 + 195295360*x**5 + 42814080*x**4 - 151864968*x**3 + 20965052*x**2 + 996430*x + 2079)*D^4 - 8*x**2*(1351680*x**9 - 11880448*x**8 + 19042304*x**7 - 19315456*x**6 + 11636896*x**5 + 21323048*x**4 - 9467120*x**3 + 1101905*x**2 + 74593*x + 184)*D^3 - x*(12615680*x**9 - 40296448*x**8 + 32733184*x**7 - 56173568*x**6 - 37082240*x**5 + 56216128*x**4 - 9122080*x**3 - 173136*x**2 + 59698*x + 215)*D^2 + (-1802240*x**9 + 671744*x**8 - 3553280*x**7 + 1179136*x**6 + 7167744*x**5 - 1219584*x**4 + 248416*x**3 + 30760*x**2 + 136*x - 1)*D",
+    "order": 7,
+    "degree": 12,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "exact_learning job a deeper Exact Learning search run locally; 227 s of one core",
+    "first_seen": "2026-11-23"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "8*x**6*(225280*x**6 - 83968*x**5 + 177152*x**4 + 131584*x**3 - 17136*x**2 - 600*x - 1)*D^7 - 4*x**5*(1351680*x**7 - 6586368*x**6 + 3497984*x**5 - 4702208*x**4 - 4445088*x**3 + 596160*x**2 + 22194*x + 39)*D^6 + 2*x**4*(2703360*x**8 - 30744576*x**7 + 56909824*x**6 - 44826624*x**5 + 26375360*x**4 + 44672672*x**3 - 6155644*x**2 - 250876*x - 473)*D^5 - x**3*(1802240*x**9 - 46628864*x**8 + 183672832*x**7 - 187015168*x**6 + 195295360*x**5 + 42814080*x**4 - 151864968*x**3 + 20965052*x**2 + 996430*x + 2079)*D^4 - 8*x**2*(1351680*x**9 - 11880448*x**8 + 19042304*x**7 - 19315456*x**6 + 11636896*x**5 + 21323048*x**4 - 9467120*x**3 + 1101905*x**2 + 74593*x + 184)*D^3 - x*(12615680*x**9 - 40296448*x**8 + 32733184*x**7 - 56173568*x**6 - 37082240*x**5 + 56216128*x**4 - 9122080*x**3 - 173136*x**2 + 59698*x + 215)*D^2 + (-1802240*x**9 + 671744*x**8 - 3553280*x**7 + 1179136*x**6 + 7167744*x**5 - 1219584*x**4 + 248416*x**3 + 30760*x**2 + 136*x - 1)*D",
+    "order": 7,
+    "degree": 12,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "1"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-25T02:06:46Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1080/00268976300100671",
+    "citation": "S. C. Saxena and R. S. Gambhir, Second virial coefficient of gases and gaseous mixtures on the Morse potential, Mol. Phys. 6(6), 577-583 (1963)",
+    "relation": "related",
+    "published": "1963-07"
+   },
+   {
+    "id": "doi:10.1515/zna-1987-0505",
+    "citation": "A. Matsumoto, Parameters of the Morse potential from second virial coefficients of gases, Z. Naturforsch. A 42(5), 447-450 (1987)",
+    "relation": "related",
+    "published": "1987-05"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/morse",
+  "title": "Morse virial at fixed axes and fixed separation direction",
+  "definition": "Classical central potential in the parent convention. Both conditional quantities equal the radial B2 for all angles.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-4 pi/alpha^3 sum_(i+j>0) (-tau exp(2 alpha))^i (2 tau exp(alpha))^j/[i!j!(2i+j)^3]. M_d and J are the gamma series and confluent hypergeometric moment in the linked draft.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-4*pi*Sum((-x*exp(2*alpha))**i*(2*x*exp(alpha))**(-i + k)/((i + k)**3*factorial(i)*factorial(-i + k)), (i, 0, k), (k, 1, oo))/alpha**3",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:03:41Z"
+   }
+  ],
+  "literature": []
+ }
+]

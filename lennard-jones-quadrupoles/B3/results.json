@@ -1,0 +1,26 @@
+[
+ {
+  "id": "virial-b3/quadrupole",
+  "title": "LJ point quadrupoles third virial coupling series",
+  "definition": "LJ 12-6 plus g*Phi/r^5 in thermal units, Phi=1-5a^2-5b^2-15a^2 b^2+2(5ab-u.v)^2, a=u.n,b=v.n. beta=epsilon/(kB*T), B3 per particle.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "In the Mie double Barnes sum replace 6h by 6h+dm and on each edge G(s) by (-i)^l Gamma((3+l-s)/2)/Gamma((l+s)/2). Multiply by (-g*(4beta)^(-d/12))^m/m!, sum m>=0 and the finite angular ranks l. Multiply the product by the shared-axis average of the three projections (2l+1)<P_l(k.n)Phi(n,u,v)^m>_n, exactly evaluated by spherical tensor moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Mellin inversion of each radial bond and projection on spatial spherical harmonics.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

@@ -1,0 +1,1431 @@
+[
+ {
+  "id": "hard-problems/d04_lj_b2",
+  "title": "Reduced second virial coefficient of the Lennard-Jones 12-6 fluid against 1/T*",
+  "definition": "integral((1-exp(-4*x*(u**2-u)))*u**(-1.5), u, 0, inf)/2",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-24T14:56:30Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-sqrt(2)*x**(3/4)*gamma(1/4)*hyper((1/4,), (3/2,), x)/2 + 2*pi*x**(1/4)*hyper((-1/4,), (1/2,), x)/gamma(1/4)",
+    "operator": "16*x**2*D^2 - 16*x**2*D + 8*x + 3",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "3"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-24T14:56:30Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "internal benchmark",
+    "citation": "Vargas, Munoz, Rodriguez & Medina 2001 Physica A 290:92; Glasser 2002 Phys. Lett. A 300:381",
+    "relation": "same result",
+    "published": null
+   }
+  ]
+ },
+ {
+  "id": "hard-problems/d06_lj_wigner_kirkwood",
+  "title": "First quantum (Wigner-Kirkwood) correction integrand to the Lennard-Jones second virial coefficient",
+  "definition": "integral(u**(5/6)*(2*u-1)**2*exp(-4*x*(u**2-u)), u, 0, inf)",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-30T16:30:34Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "5*2**(1/6)*heunc(1067/864, 275/864, 3/2, -1, 55/72, -72*x/55)*gamma(17/12)/(48*x**(17/12)) + 2**(1/6)*heunc(305/864, -55/864, 1/2, -1, 55/72, -72*x/55)*gamma(23/12)/(8*x**(23/12))",
+    "operator": "144*x**2*(72*x + 55)*D^2 - 48*x*(216*x**2 - 555*x - 715)*D - 11*(1728*x**2 + 960*x - 1955)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "3"
+    ],
+    "change_of_variable": null,
+    "method": "Put v=2*sqrt(x)*u in the defining integral. The first two Gaussian moments give gamma(23/12)/2^(17/6) at x^(-23/12) and 5*gamma(17/12)/(12*2^(11/6)) at x^(-17/12). Both HeunC factors equal 1 at zero. Their Frobenius exponents differ by 1/2.",
+    "first_seen": "2026-11-30T16:30:34Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "0.1036502627558035920985826754168*heunc(1067/864, 275/864, 3/2, -1, 55/72, -72*x/55)/x**(17/12) + 0.1357595890780302377728666320781*heunc(305/864, -55/864, 1/2, -1, 55/72, -72*x/55)/x**(23/12)",
+    "operator": "144*x**2*(72*x + 55)*D^2 - 48*x*(216*x**2 - 555*x - 715)*D - 11*(1728*x**2 + 960*x - 1955)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "3"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-24T17:53:04Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "144*x**2*(72*x + 55)*D^2 - 48*x*(216*x**2 - 555*x - 715)*D - 11*(1728*x**2 + 960*x - 1955)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "0.2",
+     "3"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-24T14:06:55Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "internal benchmark",
+    "citation": "Kirkwood 1933 Phys. Rev. 44:31; Hirschfelder, Curtiss & Bird 1954, Molecular Theory of Gases and Liquids, ch. 6",
+    "relation": "related",
+    "published": null
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6",
+  "title": "classical second virial coefficient B2(T*)/sigma^3 of the Lennard-Jones 12-6 potential, u = C eps [(sigma/r)^12 - (sigma/r)^6], x = T* = kT/eps",
+  "definition": "classical second virial coefficient B2(T*)/sigma^3 of the Lennard-Jones 12-6 potential, u = C eps [(sigma/r)^12 - (sigma/r)^6], x = T* = kT/eps",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T11:04:47Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "4*pi**2*hyper((-1/4,), (1/2,), 1/x)/(3*x**(1/4)*gamma(1/4)) - sqrt(2)*pi*gamma(1/4)*hyper((1/4,), (3/2,), 1/x)/(3*x**(3/4))",
+    "operator": "16*x**3*D^2 + 16*x*(2*x + 1)*D + 3*x + 8",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T11:04:47Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "doi:10.1016/S0378-4371(00)00362-9",
+    "citation": "P. Vargas, E. Munoz, L. Rodriguez, Second virial coefficient for the Lennard-Jones potential, Physica A 290, 92 (2001)",
+    "relation": "equivalent form",
+    "published": null
+   },
+   {
+    "id": "arXiv:0909.3326",
+    "citation": "B. C. Eu, Lennard-Jones B2 in parabolic-cylinder and confluent hypergeometric functions",
+    "relation": "equivalent form",
+    "published": "2009-09-17"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-12-6-quantum-1",
+  "title": "the hbar^2 quantum correction B1(T*) to B2/sigma^3 of the Mie 12-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_2(t) dt for v = C (t^-12 - t^-6), C = (12/6)(12/6)^(6/6), w_2 the hbar^2 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "11*2**(1/6)*pi*gamma(11/12)*hyper((-1/12, 61/72), (-11/72, 1/2), 1/x)/(6*x**(13/12)) + 25*2**(1/6)*pi*gamma(5/12)*hyper((5/12, 97/72), (25/72, 3/2), 1/x)/(36*x**(19/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "144*x**3*(55*x + 72)*D^2 + 48*x*(605*x**2 + 1173*x + 216)*D + 13585*x**2 + 33936*x + 12096",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:03:25Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025)",
+    "relation": "special case",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.1063/1.1761851",
+    "citation": "H. H. Michels, Low-temperature quantum corrections to the second virial coefficient, Phys. Fluids 9, 1352-1358 (1966)",
+    "relation": "same result",
+    "published": "1966-07"
+   },
+   {
+    "id": "doi:10.3390/e27101059",
+    "citation": "Z. Zhao, A. Gonzalez-Calderon, J. A. Perera-Burgos, A. Estrada, H. Hernandez-Anguiano, C. Martinez-Lazaro and Y. Li, Exact ODE framework for classical and quantum corrections for the Lennard-Jones second virial coefficient, Entropy 27, 1059 (2025)",
+    "relation": "same result",
+    "published": "2025-10-11"
+   },
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-12-6-quantum-2",
+  "title": "the hbar^4 quantum correction B2(T*) to B2/sigma^3 of the Mie 12-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_4(t) dt for v = C (t^-12 - t^-6), C = (12/6)(12/6)^(6/6), w_4 the hbar^4 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-767*2**(5/6)*pi*gamma(1/12)*hyper((1/12, 701/504 - sqrt(22702)/504, sqrt(22702)/504 + 701/504), (1/2, 197/504 - sqrt(22702)/504, sqrt(22702)/504 + 197/504), 1/x)/(5760*x**(23/12)) - 8519*2**(5/6)*pi*gamma(7/12)*hyper((7/12, 953/504 - sqrt(22702)/504, sqrt(22702)/504 + 953/504), (3/2, 449/504 - sqrt(22702)/504, sqrt(22702)/504 + 449/504), 1/x)/(2880*x**(29/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-8.571509846180548229966180654437*hyper((1/12, 701/504 - sqrt(22702)/504, sqrt(22702)/504 + 701/504), (1/2, 197/504 - sqrt(22702)/504, sqrt(22702)/504 + 197/504), 1/x)/x**(23/12) - 25.3121602490149815268849711051*hyper((7/12, 953/504 - sqrt(22702)/504, sqrt(22702)/504 + 953/504), (3/2, 449/504 - sqrt(22702)/504, sqrt(22702)/504 + 449/504), 1/x)/x**(29/12)",
+    "operator": "1741824*x**5*D^4 + 6912*x**3*(3877*x + 252)*D^3 + 144*x**2*(822131*x + 71184)*D^2 + 48*x*(3405767*x + 217725)*D + 11*(4613639*x + 54312)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:03:54Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "144*x**3*(933439*x**2 - 70128*x + 108864)*D^2 + 48*x*(14935024*x**3 + 1467885*x**2 + 2184624*x + 326592)*D + 622603813*x**3 - 134448216*x**2 + 167897664*x + 28740096",
+    "order": 2,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:03:54Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399#hbar4",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025), Section 5",
+    "relation": "related",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-12-6-quantum-3",
+  "title": "the hbar^6 quantum correction B3(T*) to B2/sigma^3 of the Mie 12-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B3 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_6(t) dt for v = C (t^-12 - t^-6), C = (12/6)(12/6)^(6/6), w_6 the hbar^6 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "12041*sqrt(2)*pi*gamma(1/4)*hyper((1/4, CRootOf(142848*t**3 - 832832*t**2 + 1564504*t - 934725, 0), CRootOf(142848*t**3 - 832832*t**2 + 1564504*t - 934725, 1), CRootOf(142848*t**3 - 832832*t**2 + 1564504*t - 934725, 2)), (1/2, CRootOf(142848*t**3 - 404288*t**2 + 327384*t - 60205, 0), CRootOf(142848*t**3 - 404288*t**2 + 327384*t - 60205, 1), CRootOf(142848*t**3 - 404288*t**2 + 327384*t - 60205, 2)), 1/x)/(3584*x**(11/4)) + 9795*sqrt(2)*pi*gamma(3/4)*hyper((3/4, CRootOf(142848*t**3 - 1047104*t**2 + 2504472*t - 1943041, 0), CRootOf(142848*t**3 - 1047104*t**2 + 2504472*t - 1943041, 1), CRootOf(142848*t**3 - 1047104*t**2 + 2504472*t - 1943041, 2)), (3/2, CRootOf(142848*t**3 - 618560*t**2 + 838808*t - 342825, 0), CRootOf(142848*t**3 - 618560*t**2 + 838808*t - 342825, 1), CRootOf(142848*t**3 - 618560*t**2 + 838808*t - 342825, 2)), 1/x)/(256*x**(13/4))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "16*x**3*(1375985275*x**3 - 359476872*x**2 + 103273152*x + 13284864)*D^2 + 16*x*(9631896925*x**4 - 1499829701*x**3 + 569981496*x**2 + 236121792*x + 13284864)*D + 196765894325*x**4 - 92131382464*x**3 + 25784822784*x**2 + 7689984000*x + 531394560",
+    "order": 2,
+    "degree": 6,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:37:15Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-18-9",
+  "title": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 18-9 potential, u = C eps [(sigma/r)^18 - (sigma/r)^9], x = T* = kT/eps",
+  "definition": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 18-9 potential, u = C eps [(sigma/r)^18 - (sigma/r)^9], x = T* = kT/eps",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T13:27:46Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-2*2**(1/3)*pi*gamma(1/3)*hyper((1/3,), (3/2,), 1/x)/(9*x**(2/3)) + 4*2**(2/3)*sqrt(3)*pi**(5/2)*hyper((-1/6,), (1/2,), 1/x)/(9*x**(1/6)*gamma(1/3)**2)",
+    "operator": "18*x**3*D^2 + 3*x*(11*x + 6)*D + 2*(x + 3)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T13:27:46Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634#thm5.1",
+    "citation": "I. Gonzalez, I. Kondrashuk, V. H. Moll and D. Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets, arXiv:2307.00634 (2 July 2023); Experimental Mathematics 34(4), 772-781 (2025), doi:10.1080/10586458.2024.2410988, Theorem 5.1",
+    "relation": "special case",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-18-9-quantum-1",
+  "title": "the hbar^2 quantum correction B1(T*) to B2/sigma^3 of the Mie 18-9 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_2(t) dt for v = C (t^-18 - t^-9), C = (18/9)(18/9)^(9/9), w_2 the hbar^2 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "32*2**(1/9)*pi*gamma(4/9)*hyper((4/9, 113/81), (32/81, 3/2), 1/x)/(27*x**(14/9)) + 17*2**(1/9)*pi*gamma(17/18)*hyper((-1/18, 145/162), (-17/162, 1/2), 1/x)/(6*x**(19/18))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "162*x**3*(68*x + 81)*D^2 + 9*x*(4420*x**2 + 7947*x + 1458)*D + 18088*x**2 + 41805*x + 14580",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:36:29Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025)",
+    "relation": "special case",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-18-9-quantum-2",
+  "title": "the hbar^4 quantum correction B2(T*) to B2/sigma^3 of the Mie 18-9 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_4(t) dt for v = C (t^-18 - t^-9), C = (18/9)(18/9)^(9/9), w_4 the hbar^4 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-277*2**(8/9)*pi*gamma(5/9)*hyper((5/9, 2183/1134 - sqrt(169681)/1134, sqrt(169681)/1134 + 2183/1134), (3/2, 1049/1134 - sqrt(169681)/1134, sqrt(169681)/1134 + 1049/1134), 1/x)/(27*x**(22/9)) - 2983*2**(8/9)*pi*gamma(1/18)*hyper((1/18, 808/567 - sqrt(169681)/1134, sqrt(169681)/1134 + 808/567), (1/2, 241/567 - sqrt(169681)/1134, sqrt(169681)/1134 + 241/567), 1/x)/(8640*x**(35/18))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-95.53497934805525130091623862207*hyper((5/9, 2183/1134 - sqrt(169681)/1134, sqrt(169681)/1134 + 2183/1134), (3/2, 1049/1134 - sqrt(169681)/1134, sqrt(169681)/1134 + 1049/1134), 1/x)/x**(22/9) - 35.09870036236713515746389492747*hyper((1/18, 808/567 - sqrt(169681)/1134, sqrt(169681)/1134 + 808/567), (1/2, 241/567 - sqrt(169681)/1134, sqrt(169681)/1134 + 241/567), 1/x)/x**(35/18)",
+    "operator": "2480058*x**5*D^4 + 2187*x**3*(17495*x + 1134)*D^3 + 162*x**2*(1046620*x + 90747)*D^2 + 36*x*(6526660*x + 415251)*D + 20*(3663352*x + 32283)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:03:51Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "162*x**3*(826291*x**2 + 128520*x + 107163)*D^2 + 9*x*(80150227*x**3 + 29653038*x**2 + 16566039*x + 1928934)*D + 2*(318122035*x**3 + 54926145*x**2 + 109006884*x + 16395939)",
+    "order": 2,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:03:51Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399#hbar4",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025), Section 5",
+    "relation": "related",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-18-9-quantum-3",
+  "title": "the hbar^6 quantum correction B3(T*) to B2/sigma^3 of the Mie 18-9 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B3 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_6(t) dt for v = C (t^-18 - t^-9), C = (18/9)(18/9)^(9/9), w_6 the hbar^6 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "1920*2**(2/3)*pi*gamma(2/3)*hyper((2/3, CRootOf(22599*t**3 - 166896*t**2 + 398545*t - 305448, 0), CRootOf(22599*t**3 - 166896*t**2 + 398545*t - 305448, 1), CRootOf(22599*t**3 - 166896*t**2 + 398545*t - 305448, 2)), (3/2, CRootOf(22599*t**3 - 99099*t**2 + 132550*t - 51200, 0), CRootOf(22599*t**3 - 99099*t**2 + 132550*t - 51200, 1), CRootOf(22599*t**3 - 99099*t**2 + 132550*t - 51200, 2)), 1/x)/(7*x**(10/3)) + 23571*2**(2/3)*pi*gamma(1/6)*hyper((1/6, CRootOf(180792*t**3 - 1063980*t**2 + 1988786*t - 1160597, 0), CRootOf(180792*t**3 - 1063980*t**2 + 1988786*t - 1160597, 1), CRootOf(180792*t**3 - 1063980*t**2 + 1988786*t - 1160597, 2)), (1/2, CRootOf(180792*t**3 - 521604*t**2 + 403202*t - 54999, 0), CRootOf(180792*t**3 - 521604*t**2 + 403202*t - 54999, 1), CRootOf(180792*t**3 - 521604*t**2 + 403202*t - 54999, 2)), 1/x)/(1280*x**(17/6))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "18*x**3*(263995200*x**3 - 21033581*x**2 + 22818384*x + 3073464)*D^2 + 3*x*(11351793600*x**4 + 553325731*x**3 + 1128809634*x**2 + 324391608*x + 18440784)*D + 44879184000*x**4 - 7897263001*x**3 + 7141138788*x**2 + 2085841800*x + 147526272",
+    "order": 2,
+    "degree": 6,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:43:05Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-2m-m-general",
+  "title": "classical B2/sigma^3 of every Mie 2m-m potential (C = 4), s = 3/(2m), T* = kT/eps",
+  "definition": "classical B2/sigma^3 of every Mie 2m-m potential (C = 4), s = 3/(2m), T* = kT/eps",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-23",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-(pi/m)*4**s*(gamma(-s)*T**(-s)*hyper((-s,),(1/2,),1/T) + 2*gamma(1/2 - s)*T**(-1/2 - s)*hyper((1/2 - s,),(3/2,),1/T)) = -(2**(1 + 3*s)*pi/m)*gamma(-2*s)*T**(-s)*exp(1/(2*T))*pcfd(2*s, -sqrt(2/T))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "generalised by hand from the 12-6, 18-9 and 8-4 replies, then checked against Mayer quadrature",
+    "first_seen": "2026-11-23"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-2n-n-quantum-general",
+  "title": "the hbar^2, hbar^4 and hbar^6 quantum corrections to B2/sigma^3 of every Mie 2n-n potential (C = 4), as functions of n and x = kT/eps",
+  "definition": "B_k(x; n) for u = 4 eps [(sigma/r)^(2n) - (sigma/r)^n], k = 1, 2, 3, defined as in the Mie n-m quantum problems",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T04:13:15Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B1 = (x/8)**(1/2 - 1/(2*n))*(-2*pi*n*(n - 1)*pcfd(-1 + 1/n, -sqrt(2)/sqrt(x))/(3*x**2) + sqrt(2)*pi*(n - 1)*(2*n - 1)*pcfd(-2 + 1/n, -sqrt(2)/sqrt(x))/(3*x**(3/2)))*exp(1/(2*x))*gamma(1 - 1/n)/n ; B2 = (x/8)**(1/2 + 1/(2*n))*(-pi*n*(n + 1)*(5*n**2 + 11*n - 21)*pcfd(-1 - 1/n, -sqrt(2)/sqrt(x))/(180*x**3) - sqrt(2)*pi*(n + 1)*(16*n**3 + 14*n**3/x - 36*n**2 + 20*n + 21)*pcfd(-2 - 1/n, -sqrt(2)/sqrt(x))/(360*x**(5/2)))*exp(1/(2*x))*gamma(1 + 1/n)/n ; B3 = (x/8)**(1/2 + 3/(2*n))*(pi*n*(n + 3)*(209*n**4 + 62*n**4/x - 121*n**3 - 38*n**2 - 30*n + 135)*pcfd(-1 - 3/n, -sqrt(2)/sqrt(x))/(15120*x**4) + sqrt(2)*pi*(n + 3)*(256*n**5 + 558*n**5/x + 124*n**5/x**2 - 224*n**4 - 132*n**4/x - 472*n**3 + 34*n**3/x + 780*n**2 - 90*n - 405)*pcfd(-2 - 3/n, -sqrt(2)/sqrt(x))/(30240*x**(7/2)))*exp(1/(2*x))*gamma(1 + 3/n)/n",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Every power t^-a in -2 pi t^2 w_2k has a = p n + q_k; with s = t^-n, int t^-a exp(-v/x) dt = (1/n) Gamma(c) (8/x)^(-c/2) exp(1/(2x)) D_(-c)(z), c = (a - 1)/n, z = -sqrt(2/x) (DLMF 12.5.1), and D_(nu - 2) = (z D_(nu - 1) - D_nu)/(nu - 1) (DLMF 12.8.1) reduces the sum to D_(-c_k) and D_(-c_k - 1), c_1 = 1 - 1/n, c_2 = 1 + 1/n, c_3 = 1 + 3/n, with coefficients polynomial in n and z. B1 is Parejo and Santos's eq. 11 at d = 3.",
+    "first_seen": "2026-11-29T04:13:15Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025)",
+    "relation": "special case",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-4",
+  "title": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 8-4 potential, u = C eps [(sigma/r)^8 - (sigma/r)^4], x = T* = kT/eps",
+  "definition": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 8-4 potential, u = C eps [(sigma/r)^8 - (sigma/r)^4], x = T* = kT/eps",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T13:15:04Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "2**(3/4)*pi*(4*sqrt(x)*gamma(5/8)*hyper((-3/8,), (1/2,), 1/x) - 3*gamma(1/8)*hyper((1/8,), (3/2,), 1/x))/(6*x**(7/8))",
+    "operator": "64*x**3*D^2 + 16*x*(9*x + 4)*D + 3*(7*x + 16)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T13:15:04Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634#thm5.1",
+    "citation": "I. Gonzalez, I. Kondrashuk, V. H. Moll and D. Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets, arXiv:2307.00634 (2 July 2023); Experimental Mathematics 34(4), 772-781 (2025), doi:10.1080/10586458.2024.2410988, Theorem 5.1",
+    "relation": "special case",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-4-quantum-1",
+  "title": "the hbar^2 quantum correction B1(T*) to B2/sigma^3 of the Mie 8-4 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_2(t) dt for v = C (t^-8 - t^-4), C = (8/4)(8/4)^(4/4), w_2 the hbar^2 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "7*2**(1/4)*pi*gamma(7/8)*hyper((-1/8, 25/32), (-7/32, 1/2), 1/x)/(6*x**(9/8)) + 3*2**(1/4)*pi*gamma(3/8)*hyper((3/8, 41/32), (9/32, 3/2), 1/x)/(8*x**(13/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "64*x**3*(21*x + 32)*D^2 + 16*x*(315*x**2 + 692*x + 128)*D + 2457*x**2 + 6960*x + 2560",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:36:28Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025)",
+    "relation": "special case",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-4-quantum-2",
+  "title": "the hbar^4 quantum correction B2(T*) to B2/sigma^3 of the Mie 8-4 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_4(t) dt for v = C (t^-8 - t^-4), C = (8/4)(8/4)^(4/4), w_4 the hbar^4 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-61*2**(3/4)*pi*gamma(1/8)*hyper((1/8, 43/32 - sqrt(2086)/224, sqrt(2086)/224 + 43/32), (1/2, 11/32 - sqrt(2086)/224, sqrt(2086)/224 + 11/32), 1/x)/(1280*x**(15/8)) - 961*2**(3/4)*pi*gamma(5/8)*hyper((5/8, 59/32 - sqrt(2086)/224, sqrt(2086)/224 + 59/32), (3/2, 27/32 - sqrt(2086)/224, sqrt(2086)/224 + 27/32), 1/x)/(1152*x**(19/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-1.896987565452224506487881479701*hyper((1/8, 43/32 - sqrt(2086)/224, sqrt(2086)/224 + 43/32), (1/2, 11/32 - sqrt(2086)/224, sqrt(2086)/224 + 11/32), 1/x)/x**(15/8) - 6.322655756141868177087599934906*hyper((5/8, 59/32 - sqrt(2086)/224, sqrt(2086)/224 + 59/32), (3/2, 27/32 - sqrt(2086)/224, sqrt(2086)/224 + 27/32), 1/x)/x**(19/8)",
+    "operator": "458752*x**5*D^4 + 28672*x**3*(245*x + 16)*D^3 + 5952*x**2*(5185*x + 448)*D^2 + 48*x*(881615*x + 56508)*D + 15*(866951*x + 12880)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:04:10Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "64*x**3*(58621*x**2 - 29120*x + 7168)*D^2 + 16*x*(1231041*x**3 - 493516*x**2 + 91392*x + 28672)*D + 16706985*x**3 - 15560720*x**2 + 3598336*x + 802816",
+    "order": 2,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:04:10Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2511.14399#hbar4",
+    "citation": "J. J. Parejo and A. Santos, On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid, arXiv:2511.14399 (18 November 2025); Entropy 27(12), 1251 (2025), Section 5",
+    "relation": "related",
+    "published": "2025-11-18"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-4-quantum-3",
+  "title": "the hbar^6 quantum correction B3(T*) to B2/sigma^3 of the Mie 8-4 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B3 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_6(t) dt for v = C (t^-8 - t^-4), C = (8/4)(8/4)^(4/4), w_6 the hbar^6 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "186307*2**(1/4)*pi*gamma(3/8)*hyper((3/8, CRootOf(1015808*t**3 - 5841920*t**2 + 11005024*t - 6737833, 0), CRootOf(1015808*t**3 - 5841920*t**2 + 11005024*t - 6737833, 1), CRootOf(1015808*t**3 - 5841920*t**2 + 11005024*t - 6737833, 2)), (1/2, CRootOf(1015808*t**3 - 2794496*t**2 + 2368608*t - 558921, 0), CRootOf(1015808*t**3 - 2794496*t**2 + 2368608*t - 558921, 1), CRootOf(1015808*t**3 - 2794496*t**2 + 2368608*t - 558921, 2)), 1/x)/(322560*x**(21/8)) + 8155*2**(1/4)*pi*gamma(7/8)*hyper((7/8, CRootOf(1015808*t**3 - 7365632*t**2 + 17608800*t - 13827801, 0), CRootOf(1015808*t**3 - 7365632*t**2 + 17608800*t - 13827801, 1), CRootOf(1015808*t**3 - 7365632*t**2 + 17608800*t - 13827801, 2)), (3/2, CRootOf(1015808*t**3 - 4318208*t**2 + 5924960*t - 2568825, 0), CRootOf(1015808*t**3 - 4318208*t**2 + 5924960*t - 2568825, 1), CRootOf(1015808*t**3 - 4318208*t**2 + 5924960*t - 2568825, 2)), 1/x)/(1536*x**(25/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "64*x**3*(68370011325*x**3 - 42470047392*x**2 + 5130195968*x + 488603648)*D^2 + 16*x*(1845990305775*x**4 - 1043091423852*x**3 + 9676669312*x**2 + 39576326144*x + 1954414592)*D + 3*(11964751981875*x**4 - 12575503687152*x**3 + 1596765236736*x**2 + 379977482240*x + 23452975104)",
+    "order": 2,
+    "degree": 6,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:37:21Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-6-quantum-1",
+  "title": "the hbar^2 quantum correction B1(T*) to B2/sigma^3 of the Mie 8-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_2(t) dt for v = C (t^-8 - t^-6), C = (8/2)(8/6)^(6/2), w_2 the hbar^2 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "7*3**(5/8)*pi*gamma(7/8)*hyper((-1/24, 7/24, 5/8, 41/48), (-7/48, 1/4, 1/2, 3/4), 1/x)/(9*x**(9/8)) + 5*3**(7/8)*pi*gamma(5/8)*hyper((5/24, 13/24, 7/8, 53/48), (5/48, 1/2, 3/4, 5/4), 1/x)/(54*x**(11/8)) + 17*3**(1/8)*pi*gamma(3/8)*hyper((11/24, 19/24, 9/8, 65/48), (17/48, 3/4, 5/4, 3/2), 1/x)/(72*x**(13/8)) + 29*3**(3/8)*pi*gamma(1/8)*hyper((17/24, 25/24, 11/8, 77/48), (29/48, 5/4, 3/2, 7/4), 1/x)/(432*x**(15/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "5.290468711278338242072520051467*hyper((-1/24, 7/24, 5/8, 41/48), (-7/48, 1/4, 1/2, 3/4), 1/x)/x**(9/8) + 1.09122290636785851882280793766*hyper((5/24, 13/24, 7/8, 53/48), (5/48, 1/2, 3/4, 5/4), 1/x)/x**(11/8) + 2.017133873280466652092959755943*hyper((11/24, 19/24, 9/8, 65/48), (17/48, 3/4, 5/4, 3/2), 1/x)/x**(13/8) + 2.398870720266470226703259282435*hyper((17/24, 25/24, 11/8, 77/48), (29/48, 5/4, 3/2, 7/4), 1/x)/x**(15/8)",
+    "operator": "1769472*x**6*D^5 + 36864*x**4*(877*x + 48)*D^4 + 18432*x**3*(9753*x + 842)*D^3 + 2688*x**2*(129771*x + 11824)*D^2 + 16*x*(12593907*x + 822848)*D + 65*(291357*x + 3584)",
+    "order": 5,
+    "degree": 6,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:05:20Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-6-quantum-2",
+  "title": "the hbar^4 quantum correction B2(T*) to B2/sigma^3 of the Mie 8-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_4(t) dt for v = C (t^-8 - t^-6), C = (8/2)(8/6)^(6/2), w_4 the hbar^4 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-61*3**(3/8)*pi*gamma(1/8)*hyper((1/24, 3/8, 17/24, 433/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 433/336), (1/4, 1/2, 3/4, 97/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 97/336), 1/x)/(1280*x**(15/8)) - 259*3**(5/8)*pi*gamma(7/8)*hyper((7/24, 5/8, 23/24, 517/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 517/336), (1/2, 3/4, 5/4, 181/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 181/336), 1/x)/(576*x**(17/8)) - 3079*3**(7/8)*pi*gamma(5/8)*hyper((13/24, 7/8, 29/24, 601/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 601/336), (3/4, 5/4, 3/2, 265/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 265/336), 1/x)/(6912*x**(19/8)) - 451*3**(1/8)*pi*gamma(3/8)*hyper((19/24, 9/8, 35/24, 685/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 685/336), (5/4, 3/2, 7/4, 349/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 349/336), 1/x)/(512*x**(21/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-1.70299141218917088938804656817707791642266678363478092817649132028091547252619808*hyper((1/24, 3/8, 17/24, 433/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 433/336), (1/4, 1/2, 3/4, 97/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 97/336), 1/x)/x**(15/8) - 3.05855222370778929619817565475433576974269580675603747107244354577204968198982755*hyper((7/24, 5/8, 23/24, 517/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 517/336), (1/2, 3/4, 5/4, 181/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 181/336), 1/x)/x**(17/8) - 5.24980520110411934289910256258694125686166047459446473315137599324801490314903043*hyper((13/24, 7/8, 29/24, 601/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 601/336), (3/4, 5/4, 3/2, 265/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 265/336), 1/x)/x**(19/8) - 7.52531837467409387945342247184946495825335303031135838210450165519692276393490751*hyper((19/24, 9/8, 35/24, 685/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 685/336), (5/4, 3/2, 7/4, 349/336 - 11*sqrt(46)/336, 11*sqrt(46)/336 + 349/336), 1/x)/x**(21/8)",
+    "operator": "198180864*x**7*D^6 + 1179648*x**5*(4901*x + 168)*D^5 + 36864*x**4*(1559783*x + 84256)*D^4 + 12288*x**3*(19445760*x + 1149053)*D^3 + 128*x**2*(3201514875*x + 160490896)*D^2 + 96*x*(2566805625*x + 76213024)*D + 231*(141498225*x + 810496)",
+    "order": 6,
+    "degree": 7,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:49:52Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "36864*x**5*(23078635263*x**2 + 38720133728*x - 296835840)*D^4 + 36864*x**3*(346179528945*x**3 + 642600774911*x**2 + 33673924448*x - 296835840)*D^3 + 1152*x**2*(47426595465465*x**3 + 96270052763568*x**2 + 7236457397504*x - 71240601600)*D^2 + 64*x*(1130968521063315*x**3 + 2535980699525904*x**2 + 153760941885184*x - 2075476193280)*D + 21*(1006343890643115*x**3 + 2643331358478816*x**2 + 24135694575872*x - 1671779450880)",
+    "order": 4,
+    "degree": 7,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:30:28Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-8-6-quantum-3",
+  "title": "the hbar^6 quantum correction B3(T*) to B2/sigma^3 of the Mie 8-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B3 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_6(t) dt for v = C (t^-8 - t^-6), C = (8/2)(8/6)^(6/2), w_6 the hbar^6 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "186307*3**(1/8)*pi*gamma(3/8)*hyper((1/8, 11/24, 19/24, CRootOf(1142784*t**3 - 5927680*t**2 + 9910704*t - 5312115, 0), CRootOf(1142784*t**3 - 5927680*t**2 + 9910704*t - 5312115, 1), CRootOf(1142784*t**3 - 5927680*t**2 + 9910704*t - 5312115, 2)), (1/4, 1/2, 3/4, CRootOf(1142784*t**3 - 2499328*t**2 + 1483696*t - 186307, 0), CRootOf(1142784*t**3 - 2499328*t**2 + 1483696*t - 186307, 1), CRootOf(1142784*t**3 - 2499328*t**2 + 1483696*t - 186307, 2)), 1/x)/(430080*x**(21/8)) + 16251*3**(3/8)*pi*gamma(1/8)*hyper((3/8, 17/24, 25/24, CRootOf(1142784*t**3 - 6784768*t**2 + 13088816*t - 8178127, 0), CRootOf(1142784*t**3 - 6784768*t**2 + 13088816*t - 8178127, 1), CRootOf(1142784*t**3 - 6784768*t**2 + 13088816*t - 8178127, 2)), (1/2, 3/4, 5/4, CRootOf(1142784*t**3 - 3356416*t**2 + 2947632*t - 731295, 0), CRootOf(1142784*t**3 - 3356416*t**2 + 2947632*t - 731295, 1), CRootOf(1142784*t**3 - 3356416*t**2 + 2947632*t - 731295, 2)), 1/x)/(57344*x**(23/8)) + 339167*3**(5/8)*pi*gamma(7/8)*hyper((5/8, 23/24, 31/24, CRootOf(1142784*t**3 - 7641856*t**2 + 16695472*t - 11892235, 0), CRootOf(1142784*t**3 - 7641856*t**2 + 16695472*t - 11892235, 1), CRootOf(1142784*t**3 - 7641856*t**2 + 16695472*t - 11892235, 2)), (3/4, 5/4, 3/2, CRootOf(1142784*t**3 - 4213504*t**2 + 4840112*t - 1695835, 0), CRootOf(1142784*t**3 - 4213504*t**2 + 4840112*t - 1695835, 1), CRootOf(1142784*t**3 - 4213504*t**2 + 4840112*t - 1695835, 2)), 1/x)/(110592*x**(25/8)) + 41431819*3**(7/8)*pi*gamma(5/8)*hyper((7/8, 29/24, 37/24, CRootOf(1142784*t**3 - 8498944*t**2 + 20730672*t - 16561575, 0), CRootOf(1142784*t**3 - 8498944*t**2 + 20730672*t - 16561575, 1), CRootOf(1142784*t**3 - 8498944*t**2 + 20730672*t - 16561575, 2)), (5/4, 3/2, 7/4, CRootOf(1142784*t**3 - 5070592*t**2 + 7161136*t - 3187063, 0), CRootOf(1142784*t**3 - 5070592*t**2 + 7161136*t - 3187063, 1), CRootOf(1142784*t**3 - 5070592*t**2 + 7161136*t - 3187063, 2)), 1/x)/(13934592*x**(27/8))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "42127589376*x**8*D^7 + 9437184*x**6*(186095*x + 4464)*D^6 + 589824*x**5*(45231563*x + 1727600)*D^5 + 36864*x**4*(5052259983*x + 217626800)*D^4 + 2048*x**3*(303342447987*x + 11986515950)*D^3 + 128*x**2*(7316493575283*x + 213258908240)*D^2 + 80*x*(6758941794255*x + 101145927616)*D + 225*(349311100887*x + 860068352)",
+    "order": 7,
+    "degree": 8,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T04:42:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-9-6",
+  "title": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 9-6 potential, u = C eps [(sigma/r)^9 - (sigma/r)^6], x = T* = kT/eps",
+  "definition": "classical second virial coefficient B2(T*)/sigma^3 of the Mie 9-6 potential, u = C eps [(sigma/r)^9 - (sigma/r)^6], x = T* = kT/eps",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-23T13:12:55Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-3*pi*hyper((1/2, 1), (4/3, 5/3), 1/x)/(4*x) + 2*2**(1/6)*3**(3/4)*pi**(7/4)*hyper((-1/6,), (2/3,), 1/x)/(3*x**(1/3)*sqrt(gamma(1/6))) - 2**(5/6)*3**(3/4)*pi**(5/4)*sqrt(gamma(1/6))*hyper((1/6,), (4/3,), 1/x)/(6*x**(2/3))",
+    "operator": "18*x**3*D^3 + 18*x*(5*x + 1)*D^2 + (76*x + 27)*D + 4",
+    "order": 3,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-23T13:12:55Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634#n9m6",
+    "citation": "I. Gonzalez, I. Kondrashuk, V. H. Moll and D. Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets, arXiv:2307.00634 (2 July 2023); Experimental Mathematics 34(4), 772-781 (2025), doi:10.1080/10586458.2024.2410988, Section 5, the case n = 9, m = 6",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-9-6-quantum-1",
+  "title": "the hbar^2 quantum correction B1(T*) to B2/sigma^3 of the Mie 9-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_2(t) dt for v = C (t^-9 - t^-6), C = (9/3)(9/6)^(6/3), w_2 the hbar^2 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "2*2**(7/9)*3**(1/3)*pi*gamma(8/9)*hyper((-1/18, 4/9, 23/27), (-4/27, 1/3, 2/3), 1/x)/(3*x**(10/9)) + 5*2**(1/9)*3**(1/3)*pi*gamma(5/9)*hyper((5/18, 7/9, 32/27), (5/27, 2/3, 4/3), 1/x)/(18*x**(13/9)) + 7*2**(4/9)*3**(1/3)*pi*gamma(2/9)*hyper((11/18, 10/9, 41/27), (14/27, 4/3, 5/3), 1/x)/(54*x**(16/9))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "5.581553140451728295704799937047*hyper((-1/18, 4/9, 23/27), (-4/27, 1/3, 2/3), 1/x)/x**(10/9) + 2.175954879225564631969176433542*hyper((5/18, 7/9, 32/27), (5/27, 2/3, 4/3), 1/x)/x**(13/9) + 3.282206658575483658434331559142*hyper((11/18, 10/9, 41/27), (14/27, 4/3, 5/3), 1/x)/x**(16/9)",
+    "operator": "39366*x**5*D^4 + 1458*x**3*(340*x + 27)*D^3 + 1215*x**2*(1384*x + 165)*D^2 + 864*x*(1835*x + 198)*D + 2*(126880*x + 3969)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:04:30Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-9-6-quantum-2",
+  "title": "the hbar^4 quantum correction B2(T*) to B2/sigma^3 of the Mie 9-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_4(t) dt for v = C (t^-9 - t^-6), C = (9/3)(9/6)^(6/3), w_4 the hbar^4 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-7*2**(2/9)*3**(2/3)*pi*gamma(1/9)*hyper((1/18, 29/27, 14/9), (2/27, 1/3, 2/3), 1/x)/(162*x**(17/9)) - 77*2**(5/9)*3**(2/3)*pi*gamma(7/9)*hyper((7/18, 38/27, 17/9), (11/27, 2/3, 4/3), 1/x)/(135*x**(20/9)) - 77*2**(8/9)*3**(2/3)*pi*gamma(4/9)*hyper((13/18, 47/27, 20/9), (20/27, 4/3, 5/3), 1/x)/(162*x**(23/9))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "fit",
+    "closed_form": "-2.807281000113620251060326283372*hyper((1/18, 29/27, 14/9), (2/27, 1/3, 2/3), 1/x)/x**(17/9) - 6.51971612295946453517296757262*hyper((7/18, 38/27, 17/9), (11/27, 2/3, 4/3), 1/x)/x**(20/9) - 11.46232541244102094811022457378*hyper((13/18, 47/27, 20/9), (20/27, 4/3, 5/3), 1/x)/x**(23/9)",
+    "operator": "39366*x**5*D^4 + 1458*x**3*(418*x + 27)*D^3 + 243*x**2*(11164*x + 969)*D^2 + 162*x*(23344*x + 1545)*D + 2*(594320*x + 9801)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T01:05:29Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-9-6-quantum-3",
+  "title": "the hbar^6 quantum correction B3(T*) to B2/sigma^3 of the Mie 9-6 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = T* = kT/eps",
+  "definition": "B3 = -2 pi int_0^inf t^2 exp(-v(t)/x) w_6(t) dt for v = C (t^-9 - t^-6), C = (9/3)(9/6)^(6/3), w_6 the hbar^6 Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2); the formula is the same integral in s = t^-gcd(n, m)",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-29T04:19:16Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "257*pi*hyper((1/2, 1, CRootOf(2511*t**3 - 15951*t**2 + 32974*t - 22104, 0), CRootOf(2511*t**3 - 15951*t**2 + 32974*t - 22104, 1), CRootOf(2511*t**3 - 15951*t**2 + 32974*t - 22104, 2)), (2/3, 4/3, CRootOf(2511*t**3 - 8418*t**2 + 8605*t - 2570, 0), CRootOf(2511*t**3 - 8418*t**2 + 8605*t - 2570, 1), CRootOf(2511*t**3 - 8418*t**2 + 8605*t - 2570, 2)), 1/x)/(28*x**3) + 68*2**(2/3)*pi*gamma(1/3)*hyper((1/6, CRootOf(2511*t**3 - 13440*t**2 + 23177*t - 12792, 0), CRootOf(2511*t**3 - 13440*t**2 + 23177*t - 12792, 1), CRootOf(2511*t**3 - 13440*t**2 + 23177*t - 12792, 2)), (1/3, CRootOf(2511*t**3 - 5907*t**2 + 3830*t - 544, 0), CRootOf(2511*t**3 - 5907*t**2 + 3830*t - 544, 1), CRootOf(2511*t**3 - 5907*t**2 + 3830*t - 544, 2)), 1/x)/(105*x**(8/3)) + 485*2**(1/3)*pi*gamma(2/3)*hyper((5/6, CRootOf(7533*t**3 - 55386*t**2 + 133335*t - 104882, 0), CRootOf(7533*t**3 - 55386*t**2 + 133335*t - 104882, 1), CRootOf(7533*t**3 - 55386*t**2 + 133335*t - 104882, 2)), (5/3, CRootOf(7533*t**3 - 32787*t**2 + 45162*t - 19400, 0), CRootOf(7533*t**3 - 32787*t**2 + 45162*t - 19400, 1), CRootOf(7533*t**3 - 32787*t**2 + 45162*t - 19400, 2)), 1/x)/(42*x**(10/3))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The series of B_k in powers of 1/x (expanding exp(C t^-m/x) under the integral, Kihara's route, Boyd 1971 eq. 6), split by the exponent of x modulo 1, is in each class a hypergeometric series; its term ratio, fitted exactly as a rational function of the index on the first terms and checked on the rest (80 terms), gives one pFq per class with the constant pi Gamma(b) C^(-b) times a rational. Parameters that are roots of an irreducible cubic are CRootOf. Checked against quadrature of the Wigner-Kirkwood integrals at 40 digits (compact2.log).",
+    "first_seen": "2026-11-29T04:19:16Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "18*x**4*(339034400*x**3 - 310116700*x**2 + 1309068*x - 700569)*D^3 + 18*x**2*(4068412800*x**4 - 3692482700*x**3 - 291789748*x**2 - 9199467*x - 700569)*D^2 + x*(225118841600*x**4 - 233344510960*x**3 - 18062544996*x**2 - 704064312*x - 69356331)*D + 6*(27122752000*x**4 - 35189944760*x**3 + 187711056*x**2 - 134951184*x - 10508535)",
+    "order": 3,
+    "degree": 7,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T03:38:58Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.6028/jres.075A.007",
+    "citation": "M. E. Boyd, Quantum corrections to the second virial coefficient for the Lennard-Jones (m-6) potential, J. Res. Natl. Bur. Stand. 75A, 57-95 (1971)",
+    "relation": "related",
+    "published": "1971-01"
+   },
+   {
+    "id": "doi:10.1143/JPSJ.10.249",
+    "citation": "T. Kihara, Y. Midzuno and T. Shizume, Virial coefficients and intermolecular potential of helium, J. Phys. Soc. Jpn. 10, 249-255 (1955)",
+    "relation": "related",
+    "published": "1955-04"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-mie-gamma-series",
+  "title": "classical B2/sigma^3 of any Mie n-m potential",
+  "definition": "classical B2/sigma^3 of any Mie n-m potential",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-23",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-(2*pi/n)*Sum_k Gamma((m*k - 3)/n)/k! * (C/T)**((3 + k*(n - m))/n)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "",
+    "first_seen": "2026-11-23"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/mie",
+  "title": "Mie virial at fixed axes and fixed separation direction",
+  "definition": "Classical central potential in the parent convention. Both conditional quantities equal the radial B2 for all angles.",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi M_3(p,q), including the 12-6 Lennard-Jones case. M_d and J are the gamma series and confluent hypergeometric moment in the linked draft.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-2*pi*Sum(a**((-j*q + 3)/p)*x**j*gamma((j*q - 3)/p)/factorial(j), (j, 0, oo))/p",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:03:41Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634#fixed-ray-central",
+    "citation": "González, Kondrashuk, Moll and Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets",
+    "relation": "derivable",
+    "published": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,1072 @@
+[
+ {
+  "id": "virial-b2/certified-lj-exterior/argon-nitrogen",
+  "title": "Certified LJ well-depth suggestions from experimental argon–nitrogen virials",
+  "definition": "Fixed two-site N2 with 1.0464 angstrom separation and one Ar site. Twelve raw mixtures-012 observations in source 80-sch/geh. Printed deltas have unspecified confidence.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_in-2 pi C (L+A² exp(A/Rc^6)/(18 Rc^9)) <= B <= B_in-2 pi C L. Here L=4e sum_i [sigma^6 J_6(h)-sigma^12 J_12(h)], J_p(h)=int_(Rc)^infinity R² E_direction[|R u-v|^(-p)] dR, |v|=h=0.5232 A, e=epsilon/(kB T), A=8e[sigma/(1-h/Rc)]^6. B_in is the molecular contribution through Rc.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "For the two equal Ar–N sites take Rc>h+sigma and bound the exterior exponent between zero and A/R^6. Its linear term integrates exactly to L. Integrating its quadratic exponential remainder gives the enclosure, which can be inverted using endpoint signs.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/compact-charge-regularization/co2-nitrogen",
+  "title": "Experimental charge versus LJ depth suggestions for regularized CO2 + N2",
+  "definition": "Fit one raw 300 K observation from 89-bru/hwa. Compare on all 38 raw observations, 36 from other sources and seven recommendations in mixtures-143.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(q,d)-B(q0,d0)=-(C/2) int E[exp(l0) expm1(-( (d-d0) U_LJ+(q-q0) U_C )/(kB T))] d³R, l0=-(d0 U_LJ+q0 U_C)/(kB T). The N2 centre uses F_m(r/a)/a with F_0(x)=(3-x²)/2 and F_(m+1)-F_m=K_m(1-x²)^(m+2)/(2m+4) inside x<=1; outside F_m=1/x, K_m=1/[(m+1) Beta(3/2,m+1)].",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Apply the shell theorem inside each compact charge cloud and subtract the molecular Boltzmann factors at the two parameter sets. Both molecules are neutral with zero dipole, and the remaining attractive site singularities are protected by LJ cores. Use a fixed regularization profile in the charge/depth inversion.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/argon-co",
+  "title": "Fixed axes and rays of Ar+CO",
+  "definition": "Original baseline site parameters, 300 K numerical examples.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Equation (site sum) with labelled parent sites, including its erfc ray kernel.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/argon-co2",
+  "title": "Ar+CO2 virial at fixed axes",
+  "definition": "Same site model as in the linked calculation. B(c) integrates translations at mutual axis cosine c. For an atom only the molecular ray is physically directional.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:00:24Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the fixed-axis and ray Gaussian site sum with the offsets and site constants in sites.py and its cited parent.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:00:24Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/argon-nitrogen",
+  "title": "Ar+N2 virial at fixed axes",
+  "definition": "Same site model as in the linked calculation. B(c) integrates translations at mutual axis cosine c. For an atom only the molecular ray is physically directional.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:00:24Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the fixed-axis and ray Gaussian site sum with the offsets and site constants in sites.py and its cited parent.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:00:24Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/argon-oxygen",
+  "title": "Fixed axes and rays of Ar+O2",
+  "definition": "Original baseline site parameters, 300 K numerical examples.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Equation (site sum) with labelled parent sites, including its erfc ray kernel.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/argon-tip4pew",
+  "title": "Ar plus TIP4P-Ew at fixed water orientation",
+  "definition": "With O as origin all cross charges vanish and only Ar-O LJ remains. Both ray and fixed-frame results equal the radial LJ gamma series at the mixed parameters.",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "With O as origin all cross charges vanish and only Ar-O LJ remains. Both ray and fixed-frame results equal the radial LJ gamma series at the mixed parameters.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Rotational covariance or the translated contact expression in the companion paper.",
+    "first_seen": "2026-12-11T23:15:39Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-pi*Sum(a**(1/4 - j/2)*x**j*gamma(j/2 - 1/4)/factorial(j), (j, 0, oo))/6",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:03:41Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634#fixed-ray-central",
+    "citation": "González, Kondrashuk, Moll and Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets",
+    "relation": "derivable",
+    "published": null
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/bending-co2-stretching-n2",
+  "title": "Harmonically bending CO2 with stretching N2 in fixed body frames",
+  "definition": "Baseline LJ site parameters, isolated thermal shapes, translation integrated at fixed external frames. For rings the N2 parameters are the argon transfer before refitting.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use Eq. (site sum) in the parent body charts; actual temperatures enter the Mayer coefficients and the normalized isolated shape measures.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/co2-ethane",
+  "title": "Fixed axes and rays of CO2+ethane",
+  "definition": "Original baseline site parameters, 300 K numerical examples.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Equation (site sum) with labelled parent sites, including its erfc ray kernel.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/co2-n2-collapse",
+  "title": "Generic fixed-frame charged TraPPE CO2 + N2 collapse",
+  "definition": "Classical vacuum translation integral with the unregularized parent site potential at a generic relative rotation.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(Q,T)=-infinity for every T>0 and each relative rotation Q admitting an isolated, unprotected attractive charge collision. In a ball about the collision U=-a/r+O(1), a>0, and int_0^delta r² exp(beta a/r) dr diverges.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "At fixed generic Q translate the molecules to the unlike-charge coincidence. The other interactions are bounded there. The positive local Boltzmann mass is infinite and the molecular Mayer virial carries a minus sign. A collision-free ray alone need not diverge.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/co2-nitrogen-lj",
+  "title": "CO2+N2(LJ) virial at fixed axes",
+  "definition": "Same site model as in the linked calculation. B(c) integrates translations at mutual axis cosine c. For an atom only the molecular ray is physically directional.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:00:24Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the fixed-axis and ray Gaussian site sum with the offsets and site constants in sites.py and its cited parent.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:00:24Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/co2-pair-lj",
+  "title": "CO2+CO2(LJ) virial at fixed axes",
+  "definition": "Same site model as in the linked calculation. B(c) integrates translations at mutual axis cosine c. For an atom only the molecular ray is physically directional.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:00:24Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the fixed-axis and ray Gaussian site sum with the offsets and site constants in sites.py and its cited parent.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:00:24Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/co2-pair-trappe",
+  "title": "CO2+CO2(charged) virial at fixed axes",
+  "definition": "Same site model as in the linked calculation. B(c) integrates translations at mutual axis cosine c. For an atom only the molecular ray is physically directional.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:00:24Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the fixed-axis and ray Gaussian site sum with the offsets and site constants in sites.py and its cited parent. Screen the Coulomb site tails for the radial basis limit, then remove screening. The neutral zero-dipole far field is absolutely integrable.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:00:24Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1002/aic.690470719#fixed-ray-co2",
+    "citation": "Potoff and Siepmann, Vapor–liquid equilibria of mixtures containing alkanes, carbon dioxide, and nitrogen (2001)",
+    "relation": "model parameters",
+    "published": null
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/nitrogen-ethane",
+  "title": "Fixed axes and rays of Vrabec N2+ethane",
+  "definition": "Original baseline site parameters, 300 K numerical examples.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Equation (site sum) with labelled parent sites, including its erfc ray kernel.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/nitrogen-hexagon",
+  "title": "Two-site N2 with cyclohexane in fixed body frames",
+  "definition": "Baseline LJ site parameters, isolated thermal shapes, translation integrated at fixed external frames. For rings the N2 parameters are the argon transfer before refitting.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use Eq. (site sum) in the parent body charts; actual temperatures enter the Mayer coefficients and the normalized isolated shape measures.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/nitrogen-pentagon",
+  "title": "Two-site N2 with cyclopentane in fixed body frames",
+  "definition": "Baseline LJ site parameters, isolated thermal shapes, translation integrated at fixed external frames. For rings the N2 parameters are the argon transfer before refitting.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use Eq. (site sum) in the parent body charts; actual temperatures enter the Mayer coefficients and the normalized isolated shape measures.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/tip3p-collapse",
+  "title": "Generic fixed-frame native TIP3P collapse",
+  "definition": "Classical vacuum translation integral with the unregularized parent site potential at a generic relative rotation.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(Q,T)=-infinity for every T>0 and each relative rotation Q admitting an isolated, unprotected attractive charge collision. In a ball about the collision U=-a/r+O(1), a>0, and int_0^delta r² exp(beta a/r) dr diverges.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "At fixed generic Q translate the molecules to the unlike-charge coincidence. The other interactions are bounded there. The positive local Boltzmann mass is infinite and the molecular Mayer virial carries a minus sign. A collision-free ray alone need not diverge.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/tip3p-core-2p1",
+  "title": "TIP3P with a 2.1 Å oxygen core at fixed body rotation",
+  "definition": "Rigid native site charges and oxygen LJ, with the stated hard O-O exclusion, unshifted vacuum exterior.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For x=d/R expand the site-charge kernel by Legendre polynomials and exponentiate its coefficients including oxygen LJ; A_j=[x^j]exp W(x). B(Q)=2 pi d³(1/3-sum_(j>=4)<A_j>_n/(j-3)). A nonzero dipolar A3 precludes the raw ray limit.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/tip3p-core-2p6",
+  "title": "TIP3P with a 2.6 Å oxygen core at fixed body rotation",
+  "definition": "Rigid native site charges and oxygen LJ, with the stated hard O-O exclusion, unshifted vacuum exterior.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:09:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For x=d/R expand the site-charge kernel by Legendre polynomials and exponentiate its coefficients including oxygen LJ; A_j=[x^j]exp W(x). B(Q)=2 pi d³(1/3-sum_(j>=4)<A_j>_n/(j-3)). A nonzero dipolar A3 precludes the raw ray limit.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:09:00Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/joint-atlas-inversion/co2-nitrogen",
+  "title": "Joint CO2–N2 charge and Lennard–Jones depth inversion from two temperatures",
+  "definition": "Regularized rigid nine-charge/six-LJ cross model. Two different raw sources supply -397 +/-13 cm3/mol at 110 K and -40.5 +/-0.4 at 300 K. Thirty-two observations from 11 other sources test transfer.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Along B_300(q,d(q))=b*, d'=-B_q/B_d. With b_ij=[u^i v^j]B_300(q0+u,d0+v), d(q0+t)=d0+sum_(n>=1)d_n t^n, d_n=-[t^n]sum_(1<=i+j<=n)b_ij t^i(sum_(k=1)^(n-1)d_k t^k)^j/b_01. A second datum at T resolves the two local parameters if B_(T,q)+B_(T,d) d' differs from zero.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Use the analytic CO2–N2 charge and LJ response coefficients on the regularized model. Substitute the unknown contour series into the fixed-virial equation and isolate the linear occurrence of d_n. This local inversion requires b_01 different from zero.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/molecular-dispersion-cycles/argon-nitrogen",
+  "title": "Ar–N₂ virial inversion with a Gaussian-damped triple-dipole term",
+  "definition": "Two LJ contacts and a variable Gaussian-damped Axilrod–Teller–Muto interaction with internal width 0.25 Å and cross widths 1 Å.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B''(lambda)=-C/(2*T^2)*integral W^2 exp(-(U_LJ+lambda*W)/T) dR < 0. At 213 K exactly two positive multipliers give B=-35 cm^3/mol.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Strict concavity plus interval enclosures at 0, 1 and 3; continuity follows from the entire response.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/molecular-probes/nitrogen-cycloalkanes",
+  "title": "Nitrogen site spacing and well depth in cross virials with cyclic alkanes",
+  "definition": "TraPPE nitrogen LJ sites against the five- or six-membered canonical united-atom bend model. Fixed cross diameter inferred from the earlier Ar fit. One N2+cyclopentane measurement calibrates depth; the six-ring rows are reserved.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_N(L)=2 B_site-(C/2) E int f(x) f(x+L u) d³x, where f is the Mayer function of one N site against a fixed ring, u is isotropic, and the average includes the isolated N-membered ring. Along a fixed five-ring calibration virial epsilon'(L)=-B_(5,L)/B_(5,epsilon). The slope of the six-ring prediction is B_(6,L)+B_(6,epsilon) epsilon'(L).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Factor the two-site Boltzmann product, translate one single-site integral, then differentiate the calibration and transfer functions at fixed temperature and site diameter. The calibration derivative assumes a nonzero depth response.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/octane-atlas/heptane-octane",
+  "title": "Heptane–octane cross virial as a series in the LJ well depth",
+  "definition": "The thermal fixed-valence TraPPE-UA pair has 56 cross LJ contacts and 9 torsions. Find its molar virial as a function of temperature T and common cross-depth multiplier s. Each chain retains its isolated Boltzmann distribution. Energies u are measured in kelvin and lengths in angstroms.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(T,s)=B(T,s0)+sum_(j>=1) b_j (s-s0)^j,  b_j=-(C/2) int E_0[w_j] d³R. Write x=-sum_(e=1..56) u_e/T, w_0=exp(s0*x), w_(j+1)=x*w_j/(j+1). B(T,s0)=-(C/2) int E_0[expm1(s0*x)] d³R. In particular d²B/ds²=-(C/2) int E_0[x² exp(s*x)] d³R<0.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": "T>0, s0>0, |s-s0|<s0; the curvature identity holds for all real s>0",
+    "change_of_variable": null,
+    "method": "Here C=0.602214076 and E_0 averages the independent isolated torsions and rotations. On |s-s0|<s0 the repulsive core is exponentially damped and the LJ energy has an integrable O(R^-6) tail uniformly in the bounded conformers. This justifies expansion under the integral. Strict concavity follows because x is nonzero on positive volume. The Gaussian subset series in sections 6, 9 and 10 gives an alternative exact representation of B(T,s0).",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/octane-atlas/pure-octane",
+  "title": "Pure octane second virial as a series in the LJ well depth",
+  "definition": "The thermal fixed-valence TraPPE-UA pair has 64 cross LJ contacts and 10 torsions. Find its molar virial as a function of temperature T and common cross-depth multiplier s. Each chain retains its isolated Boltzmann distribution. Energies u are measured in kelvin and lengths in angstroms.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(T,s)=B(T,s0)+sum_(j>=1) b_j (s-s0)^j,  b_j=-(C/2) int E_0[w_j] d³R. Write x=-sum_(e=1..64) u_e/T, w_0=exp(s0*x), w_(j+1)=x*w_j/(j+1). B(T,s0)=-(C/2) int E_0[expm1(s0*x)] d³R. In particular d²B/ds²=-(C/2) int E_0[x² exp(s*x)] d³R<0.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": "T>0, s0>0, |s-s0|<s0; the curvature identity holds for all real s>0",
+    "change_of_variable": null,
+    "method": "Here C=0.602214076 and E_0 averages the independent isolated torsions and rotations. On |s-s0|<s0 the repulsive core is exponentially damped and the LJ energy has an integrable O(R^-6) tail uniformly in the bounded conformers. This justifies expansion under the integral. Strict concavity follows because x is nonzero on positive volume. The Gaussian subset series in sections 6, 9 and 10 gives an alternative exact representation of B(T,s0).",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/openmm-systems/argon-tip4pew",
+  "title": "Neutral Ar plus TIP4P-Ew water as a cross-potential inversion",
+  "definition": "Ar interacts only with oxygen. Uncut rigid OpenMM 8.4 TIP4P-Ew, 3.3967 Å argon diameter, 117.05477 K argon depth. One experimental source for fitting, two other sources for testing.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_Ar,water=-(pi C sigma³/6) sum_(k>=0) Gamma(k/2-1/4) z^(k/2+1/4)/k!, z=4 epsilon/(kB T). Only the Lorentz–Berthelot Ar–O site enters; all water charges and virtual-site coordinates drop out.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Translate the displacement origin to the oxygen at each normalized water pose. Substitute t=z(sigma/r)^12 in the remaining single-site LJ radial integral, treating the Mayer subtraction in its k=0 term.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/openmm-systems/lj-sensitivity",
+  "title": "Even coefficients of the logarithmic LJ well-depth sensitivity",
+  "definition": "s_n=(4n+1)(-1/4)_n/(2n)! in the even sector of dB/dlog(epsilon) for a 12–6 LJ pair.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T22:22:46Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-sqrt(2)*(4*n + 1)*gamma(1/4)*gamma(n - 1/4)/(8*pi*gamma(2*n + 1))",
+    "operator": "8*(n + 1)*(2*n + 1)*(4*n + 1)*S - (4*n - 1)*(4*n + 5)",
+    "order": 1,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:22:46Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/openmm-systems/monomer",
+  "title": "Vacuum OpenMM monomers from masses, constraints and virtual particles",
+  "definition": "Two isolated contexts and a matching combined context, independent masses positive, virtual sites derived through OpenMM, regular physical pair distance constraints. Finite-width calculations need a surface limit.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For independent massive coordinates q, W_h=exp(-beta U_A(q)) delta_h(g(q)) sqrt(det(G M^(-1) G^t)), G=dg/dq. The isolated expectation of f is lim_(h->0) int f W_h dq / int W_h dq. For a rigid point, bond or triangle in its body frame this reduces to f(q_fixed). Derived virtual sites are evaluated at their prescribed functions of q.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Coarea in mass-scaled Cartesian coordinates gives the induced canonical surface measure for regular independent constraints. Free translation is removed and rotations are normalized separately. Positive finite isolated normalization and integrable traces are required.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/averaged-potential",
+  "title": "Fixed-separation potential of mean force for flexible GAFF2 paracetamol",
+  "definition": "Average the entire intermolecular Boltzmann factor over conformations and orientations at root separation R, then take its negative thermal logarithm.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "W(R,T)=-log(F)/beta where F is the sum of the integrated H^k |D|^(2j) fixed-separation coefficients.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/charged-contact-series",
+  "title": "Integrated short-range charged Lennard–Jones contact of GAFF2 paracetamol",
+  "definition": "Integrate one contact after subtracting the first three pure Coulomb powers under its inverse-twelfth-power repulsive envelope. This defines an auxiliary contribution with an integrable far field.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-12T14:29:06Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "The subtracted contact integral is -pi*v0*a^(1/4)/6 times Gamma(-1/4)+sum_(n>=4) d_n Gamma((n-3)/12).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:29:06Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "S^6 - w*S^5 - 12*(n + 1)*(n + 2)*(n + 3)*(n + 4)*(n + 5)",
+    "order": 6,
+    "degree": 5,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:29:06Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/coordinate-series",
+  "title": "All-coordinate analytical series for flexible GAFF2 paracetamol B₂",
+  "definition": "Derive a representation with integrated coefficients for two unconstrained neutral 20-site GAFF2 2.2.20/AM1-BCC paracetamol molecules in vacuum. Include ring closure, torsions and all 400 intermolecular contacts.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Ordered limit of explicitly integrated Gaussian contact coefficients, with all monomer interactions included.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/distance-modes",
+  "title": "Thermal distance moments for two GAFF stretches and a bend",
+  "definition": "Integrate the powers of the separation of the endpoints of two independent harmonic stretches with a harmonic interior bend, including both radial Jacobians and the polar Jacobian.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-12T14:23:37Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "The thermal distance moment is the finite double binomial sum over normalized stretch moments and bend Fourier modes.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:23:37Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "n*(n + 4)*S^2 - c*(n + 2)*(2*n + 3)*S + (c - 2)*(c + 2)*(n + 1)*(n + 2)",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:23:37Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "-(h - n - 2)*(h + n + 2)*S^2 - 3*(n + 2)*(2*n + 3)*S + 5*(n + 1)*(n + 2)",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:23:37Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/gaff1-collapse",
+  "title": "Paracetamol with GAFF 1.81 — collapse of the literal classical integral",
+  "definition": "Pure neutral paracetamol, AmberTools 24.8 GAFF 1.81 / AM1-BCC, vacuum point charges, all bonds flexible. Compare the normalized molecular integral with a rigidly frozen monomer pair.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Z_internal diverges for the flexible vacuum monomer. For the frozen pair B2=-infinity at every positive temperature.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/gaff2-flexible",
+  "title": "Flexible paracetamol from the full GAFF2 2.2.20 force field",
+  "definition": "Pure neutral, fixed-connectivity paracetamol in vacuum, AmberTools 24.8 GAFF2 2.2.20 / AM1-BCC. All 20 sites, unconstrained bonds, angles and torsions, uncut Lennard–Jones and point charges.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2=-(N_A/2) integral E0[exp(-beta U)-1+beta U_C] d^3r, applied to the 400 explicit GAFF2 site pairs. Finite for every positive temperature.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "All-coordinate contact expansion with analytically integrated coefficients.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": "t = exp(-lambda*s^2) for each site distance s",
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/high-temperature",
+  "title": "Seven high-temperature coefficients of whole-molecule flexible paracetamol B₂",
+  "definition": "Expand the full intact flexible GAFF2 2.2.20/AM1-BCC virial as inverse temperature tends to zero, including the Coulomb variance and the field of neighbouring contacts.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2 in cm3/mol has coefficients 8795.76909, -2396.03365, -1388.29694, -159.65290, -3253.94204, 630.15166, -154788.87686 for (1000 K/T) to powers 1/4, 3/4, 7/6, 5/4, 3/2, 5/3, 7/4, respectively.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/neutral-coulomb-integral",
+  "title": "Removing the linear Coulomb term in the neutral molecular virial",
+  "definition": "For two finite neutral charge distributions with relative rotation $Q$, integrate the linear Coulomb term over a ball containing their site displacements. In a stable neutral Lennard–Jones and Coulomb model, use this identity to give an absolutely convergent translation integral for the virial at fixed shapes.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Integral of U_C over any centered ball enclosing the site displacements is (4 pi k_e/3) d_A dot Q d_B. Its rotation average is zero, giving the compensated Mayer integral.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/stretch-product",
+  "title": "Fourth-order recurrence for two damped harmonic stretches",
+  "definition": "Find all paired half-line Gaussian moments entering the two-bond overlap exp(-u d²) for unequal force constants and equilibrium lengths.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-12T14:24:38Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "P_n=J_n(x)J_n(y), with J_n obtained by differentiating an exponential times the complementary error function.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:24:38Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "S^4 - y*S^3 - (n + 3)*(2*n + y**2 + 6)*S^2 - y*(n + 2)*(n + 3)*S + (n + 1)**2*(n + 2)*(n + 3)",
+    "order": 4,
+    "degree": 4,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:24:38Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/paracetamol/three-bend-overlap",
+  "title": "Two thermal stretches with three coupled bends at an aromatic carbon",
+  "definition": "Calculate the two-contact Gaussian coefficient at carbon 6, using its two child bonds and all three GAFF2 bends at that branch.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "The conditional Gaussian overlap is a ratio of Legendre sums of two parent-bend moments times the Fourier moments of the closure bend.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/rigid-triatomic-pair/co2/coulomb-variance",
+  "title": "Closed electrostatic variance and integrated quadratic Mayer tail for two centrosymmetric charge triplets",
+  "definition": "Identical linear triplets (-q,2q,-q) at (-a,0,a), independent uniform axes and centre separation R>2a. W is the sum of the nine vacuum Coulomb terms.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "<W^2>=(4*k_e*q^2/R)^2 Phi(a/R), where Phi(x)=sum_(n>=2) A_n x^(4n). The pure quadratic Coulomb part of B2 outside R0 equals -pi beta^2(4*k_e*q^2)^2 R0 Psi(a/R0), Psi=sum A_n x^(4n)/(4n-1). Set K(z)=(atanh z+atan z)/(2z), L=atanh(z^2)/(2z^2), J=-1+z(atanh z-atan z)/2, F=K-L, H=J/6-K/2+L/3. Phi=1+F(2x)+F((1+i)x)-2K(x), Psi=H(2x)+H((1+i)x)+K(x)-J(x)-1.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Orthogonality of the two axis multipoles gives a diagonal sum of squared amplitudes. A roots-of-unity filter and the Taylor expansions of arctan and atanh give elementary forms on the physical domain.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/rigid-triatomic-pair/co2/coulomb-variance/coefficients",
+  "title": "Even multipole coefficients of the CO2-pair electrostatic variance",
+  "definition": "For index m>=0 put n=m+2. A_n=sum_(i=1..n-1) binom(4n+2,4i+1)/[(4n+2)(4n+1)].",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T19:12:14Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "8*(-4)**n/((2*n + 5)*(4*n + 9)) + 128*16**n/((2*n + 5)*(4*n + 9)) - 2/(4*n + 9)",
+    "operator": "(2*n + 11)*(4*n + 21)*(30*n + 79)*S^3 - (2*n + 9)*(4*n + 17)*(390*n + 1057)*S^2 - 4*(2*n + 7)*(4*n + 13)*(390*n + 937)*S + 64*(2*n + 5)*(4*n + 9)*(30*n + 109)",
+    "order": 3,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T19:12:14Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/rigid-triatomic-pair/co2/trappe",
+  "title": "Full classical TraPPE CO2 second virial with unscreened site charges",
+  "definition": "Rigid molecule with charges -0.35,+0.70,-0.35 e on O-C-O at -1.16,0,+1.16 A. All sites have 12–6 cores with O/C diameter 3.05/2.80 A and epsilon/kB 79/27 K. Lorentz–Berthelot mixing and vacuum Coulomb interaction.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Evaluate the nine-contact Gaussian formula at LJ plus k_e*q_i*q_j exp(-kappa*r)/r. Take N to infinity at fixed kappa>0, then kappa down to zero after summing every subset. Alternatively at fixed T the molecular Coulomb coupling integrands satisfy h1=exp(-beta L)*(-beta W), h(m+1)=h(m)*(-beta W)/(m+1), B(lambda)=B_LJ-1/2 sum_(m>=1) lambda^m int <h(m)> dR, L=LJ energy and W=full Coulomb energy.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Uniform lower bound from site cores near coincidence. Double second differences bound the molecular Yukawa interaction by O(R^-5) uniformly in screening. Dominated convergence applies after grouping the neutral molecule.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/whole-pair-evaluator/tip3p-contact",
+  "title": "An exposed attractive site collision in the rigid TIP3P water virial",
+  "definition": "Two rigid TIP3P waters with OpenMM 8.4 tip3p.xml, vacuum unscreened point charges and no cutoff. Only the O-O LJ coefficient is nonzero.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2(T)=-infinity at every T>0. At a cross O-H collision U=-483.18696/delta+O(1) kJ/mol for delta in angstrom. Adding an O-O hard core d removes this divergence exactly when d exceeds the O-H bond length.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "There is an open set of orientations for which all other cross distances stay positive as delta tends to zero. Integrating delta² exp(beta C/(2delta)) gives infinite attractive Mayer weight.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

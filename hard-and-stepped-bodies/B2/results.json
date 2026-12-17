@@ -1,0 +1,561 @@
+[
+ {
+  "id": "virial-b2/coincident-sites/argon-nitrogen",
+  "title": "A certified Ar–N₂ virial and inverse effective length at 213 K",
+  "definition": "Atom and rigid identical two-site 12–6 dumbbell. Fix sigma=3.31790949067172 A and epsilon/kB=67.17584695753952 K. Invert the raw Table 2 row -40.0 +/- 5.0 cm3/mol on 0 to 1.2 A.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(L)=2 B_site-int cos(k_z L/sigma) dmu, dmu=(C sigma³/2)|F(k)|² d³k/(2 pi)^3, where F is the Fourier transform of the dimensionless site Mayer function. B'(L)=int k_z sin(k_z L/sigma) dmu/sigma. The 213 K certified lower slope is positive on 0<L<=1.2 angstrom, so there is at most one spacing per measured virial there.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Apply Plancherel to the product of the two translated site Mayer functions. The second spectral moment bounds the curvature between certified secants; the small-spacing moment bound supplies the sign near zero.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/coincident-sites/moments",
+  "title": "Opening a coincident pair of identical 12–6 sites",
+  "definition": "Even derivatives with respect to reduced bond length at fixed positive site repulsion, dispersion and temperature.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "At t=L/sigma=0, c_0=B(0) and c_n=(-1)^(n+1) int k_z^(2n) dmu/(2n)! for n>=1, with dmu=(C sigma³/2)|F(k)|² d³k/(2 pi)^3. The even derivatives can be integrated radially using P_0=1, P_(j+1)=D_j(D_j+1)P_j, D_j=(12a x²-6b x-2j)-6x d/dx. Here x=(r/sigma)^(-6), F is the reduced-coordinate Fourier transform of exp(-a x²+b x)-1, and a=b=4 epsilon/(kB T). The Taylor series in t has zero radius.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Apply Plancherel to translations of one site. Repeated radial Laplacians of exp(-a x²+b x) give the polynomial recurrence. A positive Taylor radius would imply exponential spectral decay and real analyticity of the site Boltzmann factor at its flat core, a contradiction.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/coincident-sites/propagation",
+  "title": "A finite-moment enclosure for translation",
+  "definition": "Bound a normalized translation autocorrelation at a finite displacement from moments through order 2N of its symmetric positive projected measure.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Center the interval on [exp(it J_N)]_00. Its radius is at most b_N^2 times the integral of q(s) q(u) over the positive triangle s+u<=t, with q(s)=abs([exp(is J_N)]_(N-1,0)).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Apply Duhamel's formula first to the boundary leakage of the projected wave and again to the scalar return amplitude.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/coincident-sites/signed-site",
+  "title": "Length coefficients of a signed rational Mayer profile",
+  "definition": "Ordinary coefficients in squared spacing of the autocorrelation of -2/(1+r^2)^2+16/(4+r^2)^2, divided by pi^2.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-12T00:32:52Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(n + 1)*(-64*(-1)**n*2**(6*n) + 54*(-1)**n*6**(2*n) + 27*(-144)**n)/(54*576**n)",
+    "operator": "576*(n + 1)*(n + 2)*(n + 3)*S^3 + 244*(n + 1)*(n + 2)*(n + 4)*S^2 + 29*(n + 1)*(n + 3)*(n + 4)*S + (n + 2)*(n + 3)*(n + 4)",
+    "order": 3,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T00:32:52Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/constraint-surfaces/cartesian",
+  "title": "Molecular virials on arbitrary regular Cartesian constraint surfaces",
+  "definition": "Two independent normalized classical monomers, isotropic isolated ensembles, full smooth independent constraints g(q;theta)=0, positive masses. Existence of the relevant level-set traces and the spatial Mayer integral is required.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "In each monomer use W_h=exp(-beta U0) delta_h(g) sqrt(det(G M^-1 G^t)), delta_h a normalized product window. Normalize both isolated measures independently, integrate the full cross Mayer function, and take widths to zero. A centered all-support Cartesian Gaussian is sufficient as the proposal.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Coarea in mass-scaled coordinates. Symmetric averaging has quadratic width bias when nearby level-set traces have bounded second derivatives.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/constraint-surfaces/fused-pair",
+  "title": "A pair of thermally biased fused hinges in the canonical surface measure",
+  "definition": "Five fixed distances per molecule, unequal lengths and masses on the second molecule, two selective intermolecular Gaussian Mayer contacts at 300 K.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "At 300 K, B=-(C/2)[sum_i h_i(pi/t_i)^(3/2)+h_1 h_2 (pi/S)^(3/2) E(exp(-k(r²+s²)) sinhc(2krs))]. Here S=t_1+t_2, k=t_1 t_2/S, r and s are the two free-vertex chord lengths, and sinhc(z)=sinh(z)/z with sinhc(0)=1. Use independent normalized canonical hinge distributions.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The two site Mayer factors are h_i exp(-t_i d_i²). Complete the translation square, then integrate the uniform angle between the two instantaneous chords. The residual expectation is over the two bounded hinge angles with their thermal mass-metric weights.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/constraint-surfaces/gram-moments",
+  "title": "Moments of the mass-Gram determinant for two triangles sharing an edge",
+  "definition": "Five equal bonds and unit masses, stiff hinge with uniform phi, a_n=E[((128/9)det(G G^t))^n] for unit distance gradients.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-11T22:15:22Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "a_n=sum_{j=0}^{2n} binom(2j,j) [x^(2j)] P(x)^n /4^j, P(x)=(x²-9)(3x-5)(3x+7).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The scaled squared mass-Gram Jacobian is P(cos phi) with uniform phi. Odd cosine moments vanish and the even moments are central binomial coefficients divided by 4^j.",
+    "first_seen": "2026-12-11T22:15:22Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "72*(n + 5)*(2*n + 9)*(4*n + 17)*(4*n + 19)*(1401790811800000*n**6 + 23887497386240000*n**5 + 166789790452950000*n**4 + 609407514143622400*n**3 + 1225157678786101940*n**2 + 1279394699346544704*n + 538516738140104205)*S^5 + (-1974192464727164800000*n**10 - 69177086884036663040000*n**9 - 1080440742972537971360000*n**8 - 9898066546320230428006400*n**7 - 58854008052019842670394240*n**6 - 237105641634263738735162624*n**5 - 654712223799390233970671392*n**4 - 1221815221946175927007201152*n**3 - 1472238931078712102453189820*n**2 - 1032000360987117912404564376*n - 318608729061527401196261085)*S^4 + 64*(n + 4)*(4249971811868228800000*n**9 + 129797116235781700640000*n**8 + 1742556946665354717120000*n**7 + 13487895050501857139398400*n**6 + 66278500359633594495435840*n**5 + 214207344815481832173273824*n**4 + 454783305300058299121033184*n**3 + 610718929474378093688116848*n**2 + 469820524470618695278339422*n + 157370658890460239958129405)*S^3 + 32768*(n + 3)*(n + 4)*(689439971385970400000*n**8 + 18642939778339350720000*n**7 + 216952991191591356160000*n**6 + 1417348075735449033187200*n**5 + 5677238290196782082353120*n**4 + 14253538983561379646696352*n**3 + 21860748044214628230994400*n**2 + 18678641783754056359224936*n + 6783675654541280793009039)*S^2 - 33554432*(n + 2)*(n + 3)*(n + 4)*(117551373895924400000*n**7 + 2884793060034746920000*n**6 + 29841905185872762380000*n**5 + 168335295754767021869200*n**4 + 557806580949464994666920*n**3 + 1082382132200336973564652*n**2 + 1134322194002541381191850*n + 492925840005016364998923)*S - 75763223101440*(n + 1)*(n + 2)*(n + 3)*(n + 4)*(1401790811800000*n**6 + 32298242257040000*n**5 + 307254139561150000*n**4 + 1543477466053822400*n**3 + 4314020799974069140*n**2 + 6352939992963415784*n + 3844555709067363249)",
+    "order": 5,
+    "degree": 10,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:15:22Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/constraint-surfaces/thermal-spheres",
+  "title": "Temperature-dependent virial of two molecules constrained to independently chosen mass radii",
+  "definition": "For N_A,N_B>=3, I=sum m_i |q_i-qCM|²=I0. The shape variable x is the first Jacobi block's squared norm divided by I0. U0/kB=Fx, Ucross/kB=E x_A x_B exp(-alpha R²).",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=-(C/2)(pi/alpha)^(3/2) sum_{k>=1} (-E/T)^k M_Ak M_Bk/(k! k^(3/2)). M_k=(3/2)_k/(c)_k times 1F1(3/2+k;c+k;-F/T)/1F1(3/2;c;-F/T), c=3(N-1)/2, C=0.602214076 in molar units.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "A normalized isotropic mass sphere gives a beta-distributed first-block fraction. A Gaussian radial translation integral removes the separation.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/contact-shells/arbitrary-sites",
+  "title": "Increment and geometry-independent bounds for any finite number of 12–6 site contacts",
+  "definition": "Temperature-dependent cross virial of two normalized independent isotropic monomers with any finite set of LJ pairs. The displacement centers may change with pose.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B[m]=B[m-1]+(C/2)*integral (1-g[m])*product_{i<m} g[i], averaged over normalized shapes and rotations. The lower bound is C*(Hstar-Astar)/2 from the decreasing rearrangements of separate repulsive and attractive fields; the upper is C/2 times the sum of inside masses. For equal diameters the lower bound is the LJ virial at the sum of the depths, attained at coincident centers.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Subtract consecutive Boltzmann products, map the radial inside and outside to a bounded interval. Threshold intersections and unions bound the product at every geometry. Section 48 gives both one-dimensional quadratures explicitly.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/contact-shells/exterior",
+  "title": "Exterior volume of one LJ Mayer contact",
+  "definition": "Coefficients a[n+1] of z^(n+1) in the positive Mayer integral outside the LJ diameter, divided by 4*pi*sigma^3/3.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "F(z)=(2z/3)*2F2(1/2,1;5/4,7/4;z/4), z=4*epsilon/(kB*T). a1=2/3, a[n+1]/a[n]=(n-1/2)/((2n+1/2)(2n+3/2)).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Binomial integrals, exact learning and a beta integral.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(4*n + 5)*(4*n + 7)*S - 2*(2*n + 1)",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T09:30:49Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/contact-shells/flexible-co2",
+  "title": "Common LJ depth inferred for two independently flexible CO2 molecules",
+  "definition": "Pure CO2 atlas case pure-007 with two stretching and one bending mode per molecule, nine LJ contacts and zero charges. One raw 300 K row calibrates the common depth scale.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_CO2(T;s)=(C/2) sum_(m=1)^9 int E_0[(1-g_m) product_(i<m) g_i] d³R, g_i=exp(-s u_i/(kB T)). For s>=0, B_CO2 >= sum_e (epsilon_e/E) B_LJ(T;sigma_e,s E), E=sum_e epsilon_e. B_LJ is the molar single-site virial at the indicated diameter and depth.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Telescope the nine contact Boltzmann factors and use the two independently normalized stretch-and-bend distributions of section 48. For the lower bound apply concavity of 1-exp(-x) with weights epsilon_e/E at each pose and translate each single-site integral. The example uses LJ contacts with zero charges.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/convex-surface-gap/bend-moments",
+  "title": "Area and perimeter moments of a bending triangular skeleton",
+  "definition": "m_n is the integral over the unit interval of x^n times sqrt(x)+(8/pi)*sqrt(x*(1-x)), with x=(1-cos(theta))/2.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "m_n=2/(2*n+3)+Catalan(n+1)/4^n.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Beta integrals for the two terms prove the recovered second-order recurrence.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "2*(n + 4)*(2*n + 7)*S^2 - (2*n + 5)*(4*n + 13)*S + (2*n + 3)*(2*n + 5)",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T01:30:30Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/convex-surface-gap/isotropic",
+  "title": "Complete gap virial of two independently flexible convex bodies",
+  "definition": "Hard overlap, isotropic independent monomers, a common radial gap potential and finite absolute moments. The shapes may be lower dimensional.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=C/2*(E0+E1*J0+2*E2*J1+4*pi*J2). E0=VA+VB+(SA*MB+SB*MA)/(4*pi), E1=SA+SB+MA*MB/(2*pi), E2=MA+MB; intrinsic quantities are isolated means. For a 12-6 force each J is a sum of two Kummer functions.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Kihara's isotropic mixed-volume identity and Steiner parallel volumes integrated against the full Mayer function.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1103/RevModPhys.25.831",
+    "citation": "T. Kihara, Virial Coefficients and Models of Molecules in Gases, Rev. Mod. Phys. 25, 831 (1953).",
+    "relation": "related",
+    "published": "1953"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/convex-surface-gap/trimer-dimer",
+  "title": "Complete 12–6 gap virial of a bending triatomic and stretching diatomic",
+  "definition": "A cosine bend biases a triangular skeleton. The second body has a harmonic bond with the physical radial Jacobian. Two gap parameters are varied against raw CO2–N2 data.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "E0=Abar*Lbar/2, E1=2*Abar+pi*Pbar*Lbar/4, E2=pi*(Pbar/2+Lbar). Abar and Pbar are normalized Kummer functions of the bend energy and Lbar=I3/I2 for radial Gaussian moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The triangle and segment intrinsic volumes reduce the six isolated quantities to three shape averages.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/core-protected-point-sites/charge-and-lj",
+  "title": "Joint charge, dispersion and core response of neutral point-site molecules",
+  "definition": "Finite site arrays with independent thermal shapes and free orientations. Every charged intermolecular contact has a positive inverse-twelfth-power coefficient at the expansion point. The neutral linear-term and quadratic moment satisfy the conditions in the paper.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(s)=B(0)-C/2 sum_(n>=1) s^n int <exp(l) v^n>/n!, with the Coulomb part of n=1 grouped by rotation. Entire in charge and dispersion, analytic along any disk keeping the real part of each repulsive coefficient positive.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Dominate the integrated fourth-order exponential remainder by nonnegative single-contact gamma integrals. The bound is uniform over geometries.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/core-protected-point-sites/radial-moments",
+  "title": "Radial inverse powers in a 12–6 contact and their Gaussian moment combinations",
+  "definition": "J_m(a,b)=integral r^(2-m) exp(-a/r^12+b/r^6) dr on the positive axis, a>0 and m>3. Learner input is the normalized full-line combination of J_(9+6k)(1/2,+b) and (-1)^k J_(9+6k)(1/2,-b).",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ? then derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "12 a J_(m+12)=(m-3) J_m+6 b J_(m+6), with two Kummer functions for each seed.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integration by parts on the radial integral. The normalized full-line family satisfies H_(n+2)=b H_(n+1)+(n+1) H_n.",
+    "first_seen": "2026-12-11"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "S^2 - b*S - n - 1",
+    "order": 2,
+    "degree": 1,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": "normalized full-line combination at m=9+6n and a=1/2",
+    "method": null,
+    "first_seen": "2026-12-11T23:47:56Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/core-protected-point-sites/thermal-pair",
+  "title": "Coupled parameter variation of a point-charge trimer and dimer",
+  "definition": "Two independent shape states on each molecule; six point charge, repulsive and dispersion interactions. All three force components vary along one specified parameter line.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B(s)=B(0)-(C/2) sum_(n>=1) s^n int E[w_n] d³R, w_0=exp(l), w_(n+1)=v w_n/(n+1). Here l=sum_i(-a_i/r_i^12+b_i/r_i^6), v=sum_i(-delta_a_i/r_i^12+delta_b_i/r_i^6+c_i/r_i). Use the two isolated shape probabilities on each molecule. The first coefficient uses the spherical average before the exterior radial integral.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Expand the exponential of the linear parameter perturbation on a disk where every repulsive coefficient retains a positive real part. The protected cores bound the contact terms. In the far-field first coefficient the pure linear Coulomb part has zero spherical average for these neutral molecules.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/signed-exclusion-radii/temperature",
+  "title": "Inverse-temperature sequence for a signed three-site step potential",
+  "definition": "Two-conformer collinear triatomic against an atom with three spherical steps of energies E,-E,2E. Use b=2B/(C*pi) on beta*E=n*log(3/2).",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-12T00:47:47Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(-248713*24**n - 1274673*3**(4*n) - 1395007*36**n + 2918393*54**n)/(149760*54**n)",
+    "operator": "54*S^4 - 195*S^3 + 247*S^2 - 130*S + 24",
+    "order": 4,
+    "degree": 0,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T00:47:47Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/signed-exclusion-radii/trimer-dimer",
+  "title": "Six signed LJ radius measures for an asymmetric trimer and dimer",
+  "definition": "Continuously bending and stretching asymmetric trimer against an independently stretching heterodimer, with six unlike LJ contacts. A rigid CO2–N2 LJ projection supplies an atlas comparison.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_12=(C/2) E_shape,rotation int Vol(union_(e=1)^6 Ball(c_e,s_e)) product_e dnu_e(s_e), with nu_e([0,r])=exp(-u_e(r)/(kB T)). Equivalently each ball intersection in inclusion-exclusion has sign (-1)^(|E|+1). The centres c_e are the six rotated dimer-to-trimer site differences.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The Boltzmann factor of each LJ contact is the signed cumulative radius law of total mass one. Its product is the signed measure of avoiding all six balls. The two confined arms, bend cosine and dimer bond have the independent shape laws in the paper's six-contact signed-radius example.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/signed-exclusion-radii/two-stretches",
+  "title": "Two unequal 12–6 contacts between independently stretching dimers",
+  "definition": "Two labelled contacts, independent isotropic axes and independent uniform squared bond lengths. Diameters 3.04 and 3.56 A, epsilon/kB 55 and 91 K, and bond length ranges 1.10–1.70 and 0.80–1.35 A.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=(C/2) int [4 pi (r³+s³)/3-L(r,s)] dnu_1(r) dnu_2(s), where nu_i([0,r])=exp(-u_i(r)/(kB T)). Set p=r+s, q=|r-s|, V=4 pi min(r,s)^3/3. L=(2/H){V M_1(q)+(pi/12)[D_4-3(p²+q²)D_2+(2p³+6pq²)D_1-3p²q²D_0]}. D_j=M_j(p)-M_j(q), M_j(x)=int_0^x t^j A(t) dt. A(t) is the area in the bond-length rectangle satisfying |a-b|<=t<=a+b; H=(a1²-a0²)(b1²-b0²).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "For bonds uniform in squared length the centre separation has density 2t A(t)/H. Integrate the contained-ball and partial-lens branches against this density. A is piecewise quadratic, so every M_j has polynomial antiderivatives. With discrete signed radii the outer integral is a finite weighted sum.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/signed-exclusion-radii/union",
+  "title": "A signed exclusion-radius law for molecular cross virials",
+  "definition": "Finite additive radial contacts with bounded-variation Boltzmann factors of unit limit and finite third absolute radius moments, averaged over normalized molecular geometries.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B12=(C/2) E_shapes integral Vol(union of balls(center_i,s_i)) product dnu_i(s_i), where nu_i([0,r])=exp(-beta*u_i(r)). For 12–6 LJ, finite radius approximations have O(1/m) error uniformly over geometries.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integrate the product of outside-ball indicators. Telescope the error of replacing each radial Boltzmann factor by its bounded staircase. Add balls by merging the ray intervals already covered.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ }
+]

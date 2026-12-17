@@ -1,0 +1,26 @@
+[
+ {
+  "id": "virial-b2/dimer/atom+homo/tang-toennies/b01",
+  "title": "b_01(beta) of an atom and a rigid homonuclear diatomic with Tang-Toennies site pairs u = A exp(-b r) - C f6(b r)/r^6 (A = 585, C = 6.226, b = 6, reduced units)",
+  "definition": "b_01 = (pi/3) beta^2 int_0^inf R^2 u'(R)^2 exp(-2 beta u(R)) dR (the L^2 coefficient of B2 for any atom-site pair potential u), x = beta = eps/kT",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "b_01(beta)=pi beta²/3 sum_(n>=0) m_n (beta-beta0)^n, m_n=int_0^infinity r² u'(r)^2 w_n(r) dr, w_0=exp(-2 beta0 u), w_(n+1)=-2u w_n/(n+1). This expansion is entire in beta for the damped site u=A exp(-br)-C P(7,br)/r^6 with P the regularized lower gamma function.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The archived integration-by-parts identity gives the squared site-gradient integral. P(7,br)=O(r^7) at contact, so u is bounded, u' is bounded at zero and O(r^-7) at infinity. The coefficient magnitudes are bounded by m_0 (2 sup|u|)^n/n! for real beta0. Thus exponential expansion under the integral converges uniformly on compact beta sets. A finite-order temperature annihilator remains unestablished.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ }
+]

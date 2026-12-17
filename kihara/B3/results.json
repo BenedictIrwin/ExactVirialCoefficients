@@ -1,0 +1,98 @@
+[
+ {
+  "id": "virial-b3/kihara",
+  "title": "Classical third virial of the kihara potential",
+  "definition": "Kihara 12-6, hard core d, U/epsilon=4[(r-d)^(-12)-(r-d)^(-6)] outside, lengths in sigma-d_phys. beta=epsilon/(kB*T)>0, per particle.",
+  "status": "not found in the sources searched (2026-12-17)",
+  "status_note": "Sherwood and Prausnitz, J. Chem. Phys. 41, 429 (1964), numerical B3 for the Kihara potential",
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For finite R expand f(Rx) in shifted Legendre polynomials with coefficients from H_m(R)=int_0^R r^m f(r) dr as evaluated by inverse_moment in radial.py. B3_R=-8*pi^2*R^6/3 times the contraction of three polynomials with J_(i+1,j+1,k+1), J_ijk=1/[(i+1)(j+1)(k+1)]-sum_cyclic j!k!/[(j+k+2)!(i+j+k+3)]. Sum B3_R0 and successive differences at doubled R. All H_m are incomplete-gamma sums.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Shifted radial incomplete-gamma moments and a polynomial triangle kernel.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kihara/wk1",
+  "title": "Order hbar^2 Boltzmann third virial of kihara",
+  "definition": "Coefficient of q^1 in B3/length^6, q=hbar^2/(m*length^2*epsilon), equal masses, no exchange. Same potential and length convention as virial-b3/kihara.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "P_2=-c*D/2, c=1/12, I=1/720, J=1/30240. V=sum U_edge/(kBT), D,D2,D3 are its first three iterated Laplacians and H its Hessian in all particle coordinates. In each monomial on three edges insert exp(-v) on occupied edges and expm1(-v) on vacant edges. Sum the triangle and three two-edge covariances (shared minus independent common loop), multiply by -beta^1/3. Radial contractions are incomplete gamma moments times rational clipped-cube triangle moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Centroid Brownian loop Wick contractions and exact spatial series.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kihara/wk2",
+  "title": "Order hbar^4 Boltzmann third virial of kihara",
+  "definition": "Coefficient of q^2 in B3/length^6, q=hbar^2/(m*length^2*epsilon), equal masses, no exchange. Same potential and length convention as virial-b3/kihara.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "P_4=-c^2*D2/8+c^2*D^2/8+I*tr(H^2)/4, c=1/12, I=1/720, J=1/30240. V=sum U_edge/(kBT), D,D2,D3 are its first three iterated Laplacians and H its Hessian in all particle coordinates. In each monomial on three edges insert exp(-v) on occupied edges and expm1(-v) on vacant edges. Sum the triangle and three two-edge covariances (shared minus independent common loop), multiply by -beta^2/3. Radial contractions are incomplete gamma moments times rational clipped-cube triangle moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Centroid Brownian loop Wick contractions and exact spatial series.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kihara/wk3",
+  "title": "Order hbar^6 Boltzmann third virial of kihara",
+  "definition": "Coefficient of q^3 in B3/length^6, q=hbar^2/(m*length^2*epsilon), equal masses, no exchange. Same potential and length convention as virial-b3/kihara.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "P_6=-c^3*D3/48+c^3*D*D2/16+c*I*tr(H*Hess(D))/4+J*norm(grad^3(V))^2/12-c^3*D^3/48-c*I*D*tr(H^2)/8-J*tr(H^3)/6, c=1/12, I=1/720, J=1/30240. V=sum U_edge/(kBT), D,D2,D3 are its first three iterated Laplacians and H its Hessian in all particle coordinates. In each monomial on three edges insert exp(-v) on occupied edges and expm1(-v) on vacant edges. Sum the triangle and three two-edge covariances (shared minus independent common loop), multiply by -beta^3/3. Radial contractions are incomplete gamma moments times rational clipped-cube triangle moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Centroid Brownian loop Wick contractions and exact spatial series.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

@@ -1,0 +1,499 @@
+[
+ {
+  "id": "virial-b2/b2-lj-12-6-4-c1",
+  "title": "the coefficient c_1(x) of lam^1 in B2/sigma^3 of the Lennard-Jones 12-6-4 potential, x = kT/eps",
+  "definition": "c_1 = -2 pi x^-1/1! int_0^inf r^(2 - 4) exp(-4 (r^-12 - r^-6)/x) dr, the coefficient of lam^1 in B2/sigma^3 = sum_m lam^m c_m; the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T16:11:53Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-2**(5/6)*pi*(sqrt(x)*gamma(1/12)*hyper((1/12,), (1/2,), 1/x) + 2*gamma(7/12)*hyper((7/12,), (3/2,), 1/x))/(12*x**(17/12))",
+    "operator": "144*x**3*D^2 + 48*x*(10*x + 3)*D + 187*x + 120",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T16:11:53Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-2**(5/6)*pi*gamma(1/12)*hyper((1/12,), (1/2,), 1/x)/(12*x**(11/12)) - 2**(5/6)*pi*gamma(7/12)*hyper((7/12,), (3/2,), 1/x)/(6*x**(17/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log).",
+    "first_seen": "2026-11-30T16:53:02Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-c2",
+  "title": "the coefficient c_2(x) of lam^2 in B2/sigma^3 of the Lennard-Jones 12-6-4 potential, x = kT/eps",
+  "definition": "c_2 = -2 pi x^-2/2! int_0^inf r^(2 - 8) exp(-4 (r^-12 - r^-6)/x) dr, the coefficient of lam^2 in B2/sigma^3 = sum_m lam^m c_m; the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T16:11:51Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-2**(1/6)*pi*(sqrt(x)*gamma(5/12)*hyper((5/12,), (1/2,), 1/x) + 2*gamma(11/12)*hyper((11/12,), (3/2,), 1/x))/(24*x**(25/12))",
+    "operator": "144*x**3*D^2 + 48*x*(14*x + 3)*D + 475*x + 168",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T16:11:51Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-2**(1/6)*pi*gamma(5/12)*hyper((5/12,), (1/2,), 1/x)/(24*x**(19/12)) - 2**(1/6)*pi*gamma(11/12)*hyper((11/12,), (3/2,), 1/x)/(12*x**(25/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log).",
+    "first_seen": "2026-11-30T16:53:02Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-c3",
+  "title": "the coefficient c_3(x) of lam^3 in B2/sigma^3 of the Lennard-Jones 12-6-4 potential, x = kT/eps",
+  "definition": "c_3 = -2 pi x^-3/3! int_0^inf r^(2 - 12) exp(-4 (r^-12 - r^-6)/x) dr, the coefficient of lam^3 in B2/sigma^3 = sum_m lam^m c_m; the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T16:11:50Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-sqrt(2)*pi*(2*sqrt(x)*gamma(3/4)*hyper((3/4,), (1/2,), 1/x) + gamma(1/4)*hyper((5/4,), (3/2,), 1/x))/(288*x**(11/4))",
+    "operator": "16*x**3*D^2 + 16*x*(6*x + 1)*D + 3*(33*x + 8)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T16:11:50Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-sqrt(2)*pi*gamma(3/4)*hyper((3/4,), (1/2,), 1/x)/(144*x**(9/4)) - sqrt(2)*pi*gamma(5/4)*hyper((5/4,), (3/2,), 1/x)/(72*x**(11/4))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log).",
+    "first_seen": "2026-11-30T16:53:02Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-c4",
+  "title": "the coefficient c_4(x) of lam^4 in B2/sigma^3 of the Lennard-Jones 12-6-4 potential, x = kT/eps",
+  "definition": "c_4 = -2 pi x^-4/4! int_0^inf r^(2 - 16) exp(-4 (r^-12 - r^-6)/x) dr, the coefficient of lam^4 in B2/sigma^3 = sum_m lam^m c_m; the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T16:11:52Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-2**(5/6)*pi*(sqrt(x)*gamma(1/12)*hyper((13/12,), (1/2,), 1/x) + 14*gamma(7/12)*hyper((19/12,), (3/2,), 1/x))/(13824*x**(41/12))",
+    "operator": "144*x**3*D^2 + 48*x*(22*x + 3)*D + 1435*x + 264",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T16:11:52Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (1/2,), 1/x)/(1152*x**(35/12)) - 2**(5/6)*pi*gamma(19/12)*hyper((19/12,), (3/2,), 1/x)/(576*x**(41/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log).",
+    "first_seen": "2026-11-30T16:53:02Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-general",
+  "title": "classical B2/sigma^3 of the Lennard-Jones 12-6-4 potential (an r^-4 ion-induced dipole term added to Lennard-Jones) as a function of lam and x = kT/eps",
+  "definition": "B2/sigma^3 = -2 pi int_0^inf r^2 (exp(-u(r)/kT) - 1) dr, u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-30T16:07:01Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2/sigma^3 = sum_(m >= 0) lam^m c_m(x), c_0 = B2 of the Lennard-Jones 12-6 potential and, for m >= 1, c_m = -(pi/6) x^-m/m! (x/4)^(a/2) [Gamma(a/2) 1F1(a/2; 1/2; 1/x) + 2 x^(-1/2) Gamma((a + 1)/2) 1F1((a + 1)/2; 3/2; 1/x)], a = (4m - 3)/6 (the same expression at m = 0 is c_0)",
+    "operator": "2985984*x**10*(-1024*lam**9 - 77760*lam**6*x**2 - 24192*lam**6*x - 25488*lam**6 + 483840*lam**3*x**4 + 511920*lam**3*x**3 - 456840*lam**3*x**2 - 198288*lam**3*x - 204120*lam**3 + 72765*x**6 - 1632960*x**5 - 2645055*x**4 + 1705860*x**3 - 2788425*x**2 - 236196*x - 531441)*D^6 + 2985984*x**8*(-28672*lam**9*x - 3072*lam**9 - 2021760*lam**6*x**3 - 886464*lam**6*x**2 - 786240*lam**6*x - 76464*lam**6 + 11612160*lam**3*x**5 + 14249520*lam**3*x**4 - 10342080*lam**3*x**3 - 6724296*lam**3*x**2 - 6310224*lam**3*x - 612360*lam**3 + 1600830*x**7 - 37339785*x**6 - 68380200*x**5 + 34711335*x**4 - 67381470*x**3 - 14742567*x**2 - 15588936*x - 1594323)*D^5 + 6912*x**6*(32768*lam**12 - 112235520*lam**9*x**2 - 23777280*lam**9*x - 511488*lam**9 - 7450401600*lam**6*x**4 - 4178355840*lam**6*x**3 - 3487581360*lam**6*x**2 - 636107904*lam**6*x - 26500608*lam**6 + 38780834400*lam**3*x**6 + 53818259760*lam**3*x**5 - 32630049720*lam**3*x**4 - 29673740880*lam**3*x**3 - 27830799720*lam**3*x**2 - 5143404096*lam**3*x - 247533408*lam**3 + 4851606375*x**8 - 118587596400*x**7 - 241392898845*x**6 + 96609019140*x**5 - 236311440795*x**4 - 82015518060*x**3 - 68383170675*x**2 - 13047939432*x - 688747536)*D^4 + 13824*x**4*(180224*lam**12*x - 40960*lam**12 - 199434240*lam**9*x**3 - 67038720*lam**9*x**2 - 3780864*lam**9*x - 1240704*lam**9 - 12434607360*lam**6*x**5 - 8374605120*lam**6*x**4 - 6993954720*lam**6*x**3 - 1843294320*lam**6*x**2 - 158910336*lam**6*x - 13670208*lam**6 + 57288772800*lam**3*x**7 + 87795317880*lam**3*x**6 - 47665519200*lam**3*x**5 - 56643222240*lam**3*x**4 - 55364342400*lam**3*x**3 - 14913065520*lam**3*x**2 - 1413711792*lam**3*x - 65347560*lam**3 + 6409141200*x**9 - 166010895225*x**8 - 370331088750*x**7 + 121371949935*x**6 - 385576848000*x**5 - 178882089255*x**4 - 138385464930*x**3 - 37120268115*x**2 - 3839129784*x - 114791256)*D^3 + 16*x**2*(-262144*lam**15 + 408502272*lam**12*x**2 - 200835072*lam**12*x - 8294400*lam**12 - 229048704000*lam**9*x**4 - 109635379200*lam**9*x**3 - 11090691072*lam**9*x**2 - 5988390912*lam**9*x - 96297984*lam**9 - 13086174265920*lam**6*x**6 - 10134046650240*lam**6*x**5 - 8796631823280*lam**6*x**4 - 3020422659840*lam**6*x**3 - 403709142528*lam**6*x**2 - 65363936256*lam**6*x - 488768256*lam**6 + 51525694987200*lam**3*x**8 + 84912511980240*lam**3*x**7 - 47991011022360*lam**3*x**6 - 66934248620400*lam**3*x**5 - 69106598607240*lam**3*x**4 - 24363938626560*lam**3*x**3 - 3452905863936*lam**3*x**2 - 310939751808*lam**3*x - 918330048*lam**3 + 5035328904375*x**10 - 140542498656000*x**9 - 339358917458925*x**8 + 104091448473180*x**7 - 407564081139915*x**6 - 231976139978700*x**5 - 176635488923235*x**4 - 60026260950000*x**3 - 9172050936912*x**2 - 545488048512*x)*D^2 + 16*x*(-524288*lam**15 + 269746176*lam**12*x**2 - 204029952*lam**12*x - 16588800*lam**12 - 86553538560*lam**9*x**4 - 51160227840*lam**9*x**3 - 7594891776*lam**9*x**2 - 6001019136*lam**9*x - 192595968*lam**9 - 4217373578880*lam**6*x**6 - 3655239721920*lam**6*x**5 - 3417706275840*lam**6*x**4 - 1413569743920*lam**6*x**3 - 267381990144*lam**6*x**2 - 65037250944*lam**6*x - 977536512*lam**6 + 13291075123200*lam**3*x**8 + 22650423102720*lam**3*x**7 - 17580767420160*lam**3*x**6 - 24615716884920*lam**3*x**5 - 26656009279920*lam**3*x**4 - 11402977846680*lam**3*x**3 - 2247548547168*lam**3*x**2 - 308733681168*lam**3*x - 1836660096*lam**3 + 1085072407650*x**10 - 33609485975625*x**9 - 86866145622900*x**8 + 33543587177415*x**7 - 135130657084290*x**6 - 91186387642935*x**5 - 69250110378300*x**4 - 28118561910435*x**3 - 5884123255056*x**2 - 542733058368*x)*D + 3*(-262144*lam**15 + 191152128*lam**12*x**2 - 90210304*lam**12*x - 8294400*lam**12 - 16574499840*lam**9*x**4 - 7107072000*lam**9*x**3 + 291174912*lam**9*x**2 - 2679257088*lam**9*x - 96297984*lam**9 - 475824081600*lam**6*x**6 - 477106208640*lam**6*x**5 - 564391132560*lam**6*x**4 - 221332383360*lam**6*x**3 - 59579338752*lam**6*x**2 - 29482859520*lam**6*x - 488768256*lam**6 + 974936239200*lam**3*x**8 + 1569565665360*lam**3*x**7 - 3130594767720*lam**3*x**6 - 3837356253360*lam**3*x**5 - 4277625820920*lam**3*x**4 - 1858798134720*lam**3*x**3 - 606349144224*lam**3*x**2 - 142773238656*lam**3*x - 918330048*lam**3 + 58170160125*x**10 - 2161926320400*x**9 - 5901198119775*x**8 + 4838774518620*x**7 - 15906431352105*x**6 - 14583418791300*x**5 - 11154371747985*x**4 - 4723950705480*x**3 - 1685543784768*x**2 - 257132413440*x)",
+    "order": 6,
+    "degree": 16,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log). With w = r^-2 and phi = -4 w^6 + 4 w^3 + lam w^2, B2 = -pi int_0^inf w^(-5/2) expm1(phi/x) dw. With y = 1/x, d^k/dy^k B2 is -pi int w^(-5/2) phi^k exp(y phi) dw, and (k - 3/2) I_k + y (-24 I_(k+6) + 12 I_(k+3) + 2 lam I_(k+2)) = 0 for I_k = int w^(k - 5/2) exp(y phi) dw (by parts; at k = 0 the expm1 form) lowers every I_k to I_0..I_5, so the seven derivatives are dependent; the null vector gives the operator in y, written in x by d/dy = -x^2 d/dx. Not shown to be the least.",
+    "first_seen": "2026-11-30T16:07:01Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "ntrs:19660028238",
+    "citation": "M. P. Sherman, Transport properties of partially ionized nitrogen. I. The collision integrals, General Electric Space Sciences Laboratory report R65SD43 (1965), NASA NTRS 19660028238",
+    "relation": "related",
+    "published": "1965"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-lam1",
+  "title": "classical B2/sigma^3 of the Lennard-Jones 12-6-4 potential at lam = 1, x = kT/eps",
+  "definition": "B2/sigma^3 at lam = 1; the formula is -2 pi int r^2 (exp(-u/kT) - 1) dr in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂? then derived",
+  "first_had": "2026-11-30T16:07:01Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2/sigma^3 = sum_(m >= 0) c_m(x), c_0 = B2 of the Lennard-Jones 12-6 potential and, for m >= 1, c_m = -(pi/6) x^-m/m! (x/4)^(a/2) [Gamma(a/2) 1F1(a/2; 1/2; 1/x) + 2 x^(-1/2) Gamma((a + 1)/2) 1F1((a + 1)/2; 3/2; 1/x)], a = (4m - 3)/6 (the same expression at m = 0 is c_0)",
+    "operator": "2985984*x**10*(72765*x**6 - 1632960*x**5 - 2161215*x**4 + 2217780*x**3 - 3323025*x**2 - 458676*x - 762073)*D^6 + 2985984*x**8*(1600830*x**7 - 37339785*x**6 - 56768040*x**5 + 48960855*x**4 - 79745310*x**3 - 22353327*x**2 - 22714072*x - 2286219)*D^5 + 6912*x**6*(4851606375*x**8 - 118587596400*x**7 - 202612064445*x**6 + 150427278900*x**5 - 276391892115*x**4 - 115867614780*x**3 - 99813787275*x**2 - 18851228712*x - 963260272)*D^4 + 13824*x**4*(6409141200*x**9 - 166010895225*x**8 - 313042315950*x**7 + 209167267815*x**6 - 445676974560*x**5 - 243899916615*x**4 - 200943196290*x**3 - 53943666675*x**2 - 5415352552*x - 195090688)*D^3 + 16*x**2*(5035328904375*x**10 - 140542498656000*x**9 - 287833222471725*x**8 + 189003960453420*x**7 - 468641266428195*x**6 - 309044435249340*x**5 - 254767768057755*x**4 - 87520257615600*x**3 - 13039348132176*x**2 - 927980962560*x - 1511952832)*D^2 + 16*x*(1085072407650*x**10 - 33609485975625*x**9 - 73575070499700*x**8 + 56194010280135*x**7 - 156928798083330*x**6 - 119457344249775*x**5 - 99410379472620*x**4 - 40986269728875*x**3 - 8406378937968*x**2 - 922709039568*x - 3023905664)*D + 3*(58170160125*x**10 - 2161926320400*x**9 - 4926261880575*x**8 + 6408340183980*x**7 - 19512850201425*x**6 - 18897881253300*x**5 - 16012963201305*x**4 - 6811188295560*x**3 - 2350989940704*x**2 - 432157979008*x - 1511952832)",
+    "order": 6,
+    "degree": 16,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "exp(lam r^-4/x) expanded under the integral; each power of lam is the Lennard-Jones integral int r^(2 - 4m) exp(-4 (r^-12 - r^-6)/x) dr, which with s = r^-6 is (1/6) int s^(a - 1) exp(-4 (s^2 - s)/x) ds, a = (4m - 3)/6, summed term by term in the exponent's linear part (even and odd powers give the two 1F1). Checked against quadrature in r at 50 digits (forms.log). With w = r^-2 and phi = -4 w^6 + 4 w^3 + lam w^2, B2 = -pi int_0^inf w^(-5/2) expm1(phi/x) dw. With y = 1/x, d^k/dy^k B2 is -pi int w^(-5/2) phi^k exp(y phi) dw, and (k - 3/2) I_k + y (-24 I_(k+6) + 12 I_(k+3) + 2 lam I_(k+2)) = 0 for I_k = int w^(k - 5/2) exp(y phi) dw (by parts; at k = 0 the expm1 form) lowers every I_k to I_0..I_5, so the seven derivatives are dependent; the null vector gives the operator in y, written in x by d/dy = -x^2 d/dx. Not shown to be the least.",
+    "first_seen": "2026-11-30T16:07:01Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "2985984*x**10*(72765*x**6 - 1632960*x**5 - 2161215*x**4 + 2217780*x**3 - 3323025*x**2 - 458676*x - 762073)*D^6 + 2985984*x**8*(1600830*x**7 - 37339785*x**6 - 56768040*x**5 + 48960855*x**4 - 79745310*x**3 - 22353327*x**2 - 22714072*x - 2286219)*D^5 + 6912*x**6*(4851606375*x**8 - 118587596400*x**7 - 202612064445*x**6 + 150427278900*x**5 - 276391892115*x**4 - 115867614780*x**3 - 99813787275*x**2 - 18851228712*x - 963260272)*D^4 + 13824*x**4*(6409141200*x**9 - 166010895225*x**8 - 313042315950*x**7 + 209167267815*x**6 - 445676974560*x**5 - 243899916615*x**4 - 200943196290*x**3 - 53943666675*x**2 - 5415352552*x - 195090688)*D^3 + 16*x**2*(5035328904375*x**10 - 140542498656000*x**9 - 287833222471725*x**8 + 189003960453420*x**7 - 468641266428195*x**6 - 309044435249340*x**5 - 254767768057755*x**4 - 87520257615600*x**3 - 13039348132176*x**2 - 927980962560*x - 1511952832)*D^2 + 16*x*(1085072407650*x**10 - 33609485975625*x**9 - 73575070499700*x**8 + 56194010280135*x**7 - 156928798083330*x**6 - 119457344249775*x**5 - 99410379472620*x**4 - 40986269728875*x**3 - 8406378937968*x**2 - 922709039568*x - 3023905664)*D + 3*(58170160125*x**10 - 2161926320400*x**9 - 4926261880575*x**8 + 6408340183980*x**7 - 19512850201425*x**6 - 18897881253300*x**5 - 16012963201305*x**4 - 6811188295560*x**3 - 2350989940704*x**2 - 432157979008*x - 1511952832)",
+    "order": 6,
+    "degree": 16,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T17:43:35Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-quantum-1-c1",
+  "title": "the coefficient of lam in the hbar^2 quantum correction B1(x) to B2/sigma^3 of the Lennard-Jones 12-6-4 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = kT/eps",
+  "definition": "the coefficient of lam in B1 = (pi/(6 x^3)) int r^2 v'^2 exp(-v/x) dr, v = u/eps (the Wigner-Kirkwood term as in the Mie quantum problems, reduced mass m/2); the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T20:17:30Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "sqrt(2)*pi*(7*sqrt(x)*gamma(1/4)*hyper((1/4, 31/24), (7/24, 1/2), 1/x) + 38*gamma(3/4)*hyper((3/4, 43/24), (19/24, 3/2), 1/x))/(48*x**(9/4))",
+    "operator": "16*x**3*(133*x + 24)*D^2 + 16*x*(665*x**2 + 277*x + 24)*D + 3*(2793*x**2 + 1184*x + 192)",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T20:17:30Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "pi*(-2*sqrt(2)*(gamma(5/4)*hyper((5/4,), (1/2,), 1/x) + 2*gamma(7/4)*hyper((7/4,), (3/2,), 1/x)/sqrt(x))/(3*x**(7/4)) + sqrt(2)*(gamma(9/4)*hyper((9/4,), (1/2,), 1/x) + 2*gamma(11/4)*hyper((11/4,), (3/2,), 1/x)/sqrt(x))/x**(7/4) + 2*sqrt(2)*(gamma(3/4)*hyper((3/4,), (1/2,), 1/x) + 2*gamma(5/4)*hyper((5/4,), (3/2,), 1/x)/sqrt(x))/(3*x**(9/4)) - 2*sqrt(2)*(gamma(7/4)*hyper((7/4,), (1/2,), 1/x) + 2*gamma(9/4)*hyper((9/4,), (3/2,), 1/x)/sqrt(x))/x**(9/4) + sqrt(2)*(gamma(5/4)*hyper((5/4,), (1/2,), 1/x) + 2*gamma(7/4)*hyper((7/4,), (3/2,), 1/x)/sqrt(x))/x**(11/4))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The Wigner-Kirkwood integrand of each correction is a polynomial in r^-1 and lam times exp(-4 (r^-12 - r^-6)/x) exp(lam r^-4/x); the coefficient of lam collects the bracket's lam^1 part and its lam^0 part times r^-4/x, a finite sum of rational multiples of x^p J(a), J(a) = int r^-a exp(-4 (r^-12 - r^-6)/x) dr = (1/12) (x/4)^(b/2) [Gamma(b/2) 1F1(b/2; 1/2; 1/x) + 2 x^(-1/2) Gamma((b + 1)/2) 1F1((b + 1)/2; 3/2; 1/x)], b = (a - 1)/6 (quantum_1264.py). The series over every power of lam matches quadrature of the full B1 and B2 at lam = 0.3 and 1, x = 1.2 and 3.1, to 2e-41 and 9e-40 at 40 digits (quantum_1264.log).",
+    "first_seen": "2026-11-30T20:15:16Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-12-6-4-quantum-2-c1",
+  "title": "the coefficient of lam in the hbar^4 quantum correction B2(x) to B2/sigma^3 of the Lennard-Jones 12-6-4 potential, B2/sigma^3 = sum_k q^k B_k, q = hbar^2/(m sigma^2 eps), x = kT/eps",
+  "definition": "the coefficient of lam in B2 = -(pi/(6 x^4)) int r^2 exp(-v/x) [v''^2/10 + v'^2/(5 r^2) + v'^3/(9 x r) - v'^4/(72 x^2)] dr, v = u/eps (the Wigner-Kirkwood term as in the Mie quantum problems, reduced mass m/2); the formula is the same integral in u = 1/r; u = 4 eps [(sigma/r)^12 - (sigma/r)^6] - lam eps (sigma/r)^4, x = kT/eps, lengths in sigma (Li and Merz's eps [(R/r)^12 - 2 (R/r)^6 - 2 kappa R^2 (R/r)^4] with sigma = 2^(-1/6) R and lam = 4 kappa sigma^2)",
+  "status": "not found in the sources searched (2026-11-30)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-30T20:20:34Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-2**(1/6)*pi*(20285*sqrt(x)*gamma(5/12)*hyper((5/12, 925/504 - sqrt(35246)/504, sqrt(35246)/504 + 925/504), (1/2, 421/504 - sqrt(35246)/504, sqrt(35246)/504 + 421/504), 1/x) + 119338*gamma(11/12)*hyper((11/12, 1177/504 - sqrt(35246)/504, sqrt(35246)/504 + 1177/504), (3/2, 673/504 - sqrt(35246)/504, sqrt(35246)/504 + 673/504), 1/x))/(17280*x**(37/12))",
+    "operator": "5225472*x**5*D^4 + 20736*x**3*(4325*x + 252)*D^3 + 144*x**2*(3157433*x + 241776)*D^2 + 48*x*(15727417*x + 906279)*D + 308539559*x + 4763928",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-30T20:20:34Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "pi*(67*2**(1/6)*(gamma(17/12)*hyper((17/12,), (1/2,), 1/x) + 2*gamma(23/12)*hyper((23/12,), (3/2,), 1/x)/sqrt(x))/(15*x**(31/12)) - 553*2**(1/6)*(gamma(29/12)*hyper((29/12,), (1/2,), 1/x) + 2*gamma(35/12)*hyper((35/12,), (3/2,), 1/x)/sqrt(x))/(30*x**(31/12)) - 4*2**(1/6)*(gamma(41/12)*hyper((41/12,), (1/2,), 1/x) + 2*gamma(47/12)*hyper((47/12,), (3/2,), 1/x)/sqrt(x))/(3*x**(31/12)) + 2*2**(1/6)*(gamma(53/12)*hyper((53/12,), (1/2,), 1/x) + 2*gamma(59/12)*hyper((59/12,), (3/2,), 1/x)/sqrt(x))/x**(31/12) - 37*2**(1/6)*(gamma(11/12)*hyper((11/12,), (1/2,), 1/x) + 2*gamma(17/12)*hyper((17/12,), (3/2,), 1/x)/sqrt(x))/(15*x**(37/12)) + 319*2**(1/6)*(gamma(23/12)*hyper((23/12,), (1/2,), 1/x) + 2*gamma(29/12)*hyper((29/12,), (3/2,), 1/x)/sqrt(x))/(15*x**(37/12)) + 4*2**(1/6)*(gamma(35/12)*hyper((35/12,), (1/2,), 1/x) + 2*gamma(41/12)*hyper((41/12,), (3/2,), 1/x)/sqrt(x))/x**(37/12) - 8*2**(1/6)*(gamma(47/12)*hyper((47/12,), (1/2,), 1/x) + 2*gamma(53/12)*hyper((53/12,), (3/2,), 1/x)/sqrt(x))/x**(37/12) - 193*2**(1/6)*(gamma(17/12)*hyper((17/12,), (1/2,), 1/x) + 2*gamma(23/12)*hyper((23/12,), (3/2,), 1/x)/sqrt(x))/(30*x**(43/12)) - 4*2**(1/6)*(gamma(29/12)*hyper((29/12,), (1/2,), 1/x) + 2*gamma(35/12)*hyper((35/12,), (3/2,), 1/x)/sqrt(x))/x**(43/12) + 12*2**(1/6)*(gamma(41/12)*hyper((41/12,), (1/2,), 1/x) + 2*gamma(47/12)*hyper((47/12,), (3/2,), 1/x)/sqrt(x))/x**(43/12) + 4*2**(1/6)*(gamma(23/12)*hyper((23/12,), (1/2,), 1/x) + 2*gamma(29/12)*hyper((29/12,), (3/2,), 1/x)/sqrt(x))/(3*x**(49/12)) - 8*2**(1/6)*(gamma(35/12)*hyper((35/12,), (1/2,), 1/x) + 2*gamma(41/12)*hyper((41/12,), (3/2,), 1/x)/sqrt(x))/x**(49/12) + 2*2**(1/6)*(gamma(29/12)*hyper((29/12,), (1/2,), 1/x) + 2*gamma(35/12)*hyper((35/12,), (3/2,), 1/x)/sqrt(x))/x**(55/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "The Wigner-Kirkwood integrand of each correction is a polynomial in r^-1 and lam times exp(-4 (r^-12 - r^-6)/x) exp(lam r^-4/x); the coefficient of lam collects the bracket's lam^1 part and its lam^0 part times r^-4/x, a finite sum of rational multiples of x^p J(a), J(a) = int r^-a exp(-4 (r^-12 - r^-6)/x) dr = (1/12) (x/4)^(b/2) [Gamma(b/2) 1F1(b/2; 1/2; 1/x) + 2 x^(-1/2) Gamma((b + 1)/2) 1F1((b + 1)/2; 3/2; 1/x)], b = (a - 1)/6 (quantum_1264.py). The series over every power of lam matches quadrature of the full B1 and B2 at lam = 0.3 and 1, x = 1.2 and 3.1, to 2e-41 and 9e-40 at 40 digits (quantum_1264.log).",
+    "first_seen": "2026-11-30T20:15:16Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1016/0003-4916(58)90049-6",
+    "citation": "E. A. Mason and H. W. Schamp Jr., Mobility of gaseous ions in weak electric fields, Ann. Phys. 4, 233-270 (1958)",
+    "relation": "related",
+    "published": "1958-07"
+   },
+   {
+    "id": "doi:10.1021/ct400751u",
+    "citation": "P. Li and K. M. Merz Jr., Taking into account the ion-induced dipole interaction in the nonbonded model of ions, J. Chem. Theory Comput. 10, 289-297 (2014)",
+    "relation": "related",
+    "published": "2013-11-21"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/12-6-4",
+  "title": "12-6-4 virial at fixed axes and fixed separation direction",
+  "definition": "Classical central potential in the parent convention. Both conditional quantities equal the radial B2 for all angles.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (beta g)^j J(4j)/j!]. M_d and J are the gamma series and confluent hypergeometric moment in the linked draft.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": []
+ }
+]

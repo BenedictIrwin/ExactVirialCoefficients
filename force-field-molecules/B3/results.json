@@ -1,0 +1,170 @@
+[
+ {
+  "id": "virial-b3/argon-argon-tip4pew",
+  "title": "Exact third virial of two Ar atoms with TIP4P-Ew water",
+  "definition": "Only Ar-Ar and Ar-O LJ interactions occur on this triangle.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use the Barnes triangle product H_ArAr(s) H_ArO(t) H_ArO(6-s-t), each edge carrying its own sigma and A=4 epsilon/(kT). Covariances vanish.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/fit/ArAr-CO2/single",
+  "title": "Two argon atoms and the single-centre CO2 fit",
+  "definition": "AAB partial only for the central unlike LJ fit and the Ar-Ar LJ interaction.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Two atoms and one target: exact radial Barnes product H_ArAr H_ArX H_ArX from the single-site fit. The ABB entry uses a molecular like bond.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Only the ArArX partial is radial.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/fit/ArAr-Stoll-CO/single",
+  "title": "Two argon atoms and the single-centre Stoll-CO fit",
+  "definition": "AAB partial only for the central unlike LJ fit and the Ar-Ar LJ interaction.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Two atoms and one target: exact radial Barnes product H_ArAr H_ArX H_ArX from the single-site fit. The ABB entry uses a molecular like bond.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Only the ArArX partial is radial.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/fit/ArAr-Vrabec-N2/single",
+  "title": "Two argon atoms and the single-centre Vrabec-N2 fit",
+  "definition": "AAB partial only for the central unlike LJ fit and the Ar-Ar LJ interaction.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Two atoms and one target: exact radial Barnes product H_ArAr H_ArX H_ArX from the single-site fit. The ABB entry uses a molecular like bond.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Only the ArArX partial is radial.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/fit/ArAr-Vrabec-O2/single",
+  "title": "Two argon atoms and the single-centre Vrabec-O2 fit",
+  "definition": "AAB partial only for the central unlike LJ fit and the Ar-Ar LJ interaction.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Two atoms and one target: exact radial Barnes product H_ArAr H_ArX H_ArX from the single-site fit. The ABB entry uses a molecular like bond.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Only the ArArX partial is radial.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/torsion/ar-butane",
+  "title": "Two Ar atoms or sites and thermal n-butane",
+  "definition": "Whole LJ sites with Lorentz-Berthelot mixing and TraPPE-UA torsion. Number-density units A^6.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Expand the site Mayer functions in Gaussian Bernstein polynomials. Every translated subset exponent in the triangle and chains has Q=q0+q1 cos(phi). Its isolated mean is exp(-q0) Z(h1-q1,h2,h3)/Z(h1,h2,h3), Z=sum_mn I_(2m+3n)(h1) I_m(h2) I_n(h3). Take the external degree to infinity after normalized shape contraction.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/torsion/methane-butane",
+  "title": "Two methane atoms or sites and thermal n-butane",
+  "definition": "Whole LJ sites with Lorentz-Berthelot mixing and TraPPE-UA torsion. Number-density units A^6.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Expand the site Mayer functions in Gaussian Bernstein polynomials. Every translated subset exponent in the triangle and chains has Q=q0+q1 cos(phi). Its isolated mean is exp(-q0) Z(h1-q1,h2,h3)/Z(h1,h2,h3), Z=sum_mn I_(2m+3n)(h1) I_m(h2) I_n(h3). Take the external degree to infinity after normalized shape contraction.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

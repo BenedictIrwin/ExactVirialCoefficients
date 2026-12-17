@@ -1,0 +1,673 @@
+[
+ {
+  "id": "virial-b2/b2-kihara-12-6-a1_4-classical",
+  "title": "the classical term B0(x) of B2/(sigma - d)^3 of the Kihara 12-6 potential at alpha = d/(sigma - d) = 1/4, x = kT/eps",
+  "definition": "B0 = 2 pi alpha^3/3 + 2 pi int_0^inf (alpha + rho)^2 (1 - exp(-v(rho)/x)) drho at alpha = 1/4; the formula is the same integral in t = rho^-3 (k <= 2, reduced by parts) or u = 1/rho (k = 3); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:36:28Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "pi*hyper((1,), (1/2,), 1/x)/96 - pi*hyper((1,), (3/2,), 1/x)/(48*x) + (-2**(1/3)*pi*gamma(1/3)*hyper((1/3,), (1/2,), 1/x)/2 + 2**(1/3)*pi*gamma(4/3)*hyper((4/3,), (3/2,), 1/x))/x**(2/3) + 2*sqrt(2)*pi*gamma(3/4)*hyper((3/4,), (1/2,), 1/x)/(3*x**(1/4)) + (-2*sqrt(2)*pi*gamma(1/4)*hyper((1/4,), (1/2,), 1/x)/3 + 4*sqrt(2)*pi*gamma(5/4)*hyper((5/4,), (3/2,), 1/x)/3)/x**(3/4) - 4*sqrt(2)*pi*gamma(3/4)*hyper((3/4,), (3/2,), 1/x)/(3*x**(5/4)) + 2**(1/3)*pi*gamma(5/6)*hyper((5/6,), (1/2,), 1/x)/(2*x**(1/6)) - 2**(1/3)*pi*gamma(5/6)*hyper((5/6,), (3/2,), 1/x)/x**(7/6) + 2**(1/6)*pi*gamma(11/12)*hyper((11/12,), (1/2,), 1/x)/(8*x**(1/12)) + (-2**(1/6)*pi*gamma(5/12)*hyper((5/12,), (1/2,), 1/x)/8 + 2**(1/6)*pi*gamma(17/12)*hyper((17/12,), (3/2,), 1/x)/4)/x**(7/12) - 2**(1/6)*pi*gamma(11/12)*hyper((11/12,), (3/2,), 1/x)/(4*x**(13/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:36:28Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293",
+    "citation": "E. Somuncu, M. Emek and B. A. Mamedov, Unified analytical formulae of second virial coefficient with Kihara potential and its application to real gases, Acta Phys. Pol. A 137, 293-298 (2020)",
+    "relation": "equivalent form",
+    "published": "2020-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-a1_4-quantum-1",
+  "title": "the hbar^2 term B1(x) of B2/(sigma - d)^3 of the Kihara 12-6 potential at alpha = d/(sigma - d) = 1/4, x = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf (alpha + rho)^2 w_2 exp(-v(rho)/x) drho at alpha = 1/4; the formula is the same integral in t = rho^-3 (k <= 2, reduced by parts) or u = 1/rho (k = 3); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:36:28Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "pi*hyper((1,), (1/2,), 1/x)/x - pi*hyper((1,), (3/2,), 1/x)/x**2 + pi**(3/2)*hyper((), (), 1/x)/(2*x**(3/2)) + 13*2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (1/2,), 1/x)/(192*x**(11/12)) + 11*2**(1/6)*pi*gamma(11/12)*hyper((11/12,), (1/2,), 1/x)/(6*x**(13/12)) + (-7*2**(5/6)*pi*gamma(7/12)*hyper((7/12,), (1/2,), 1/x)/192 + 13*2**(5/6)*pi*gamma(19/12)*hyper((19/12,), (3/2,), 1/x)/96)/x**(17/12) + (-5*2**(1/6)*pi*gamma(5/12)*hyper((5/12,), (1/2,), 1/x)/6 + 11*2**(1/6)*pi*gamma(17/12)*hyper((17/12,), (3/2,), 1/x)/3)/x**(19/12) - 7*2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (3/2,), 1/x)/(96*x**(23/12)) - 5*2**(1/6)*pi*gamma(11/12)*hyper((11/12,), (3/2,), 1/x)/(3*x**(25/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:36:28Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1140/epjp/s13360-022-02503-2",
+    "citation": "E. Somuncu and B. A. Mamedov, Evaluation of specific heat capacity and speed of sound of fluids by using the quantum correction to second virial coefficient with Kihara potential, Eur. Phys. J. Plus 137, 298 (2022)",
+    "relation": "related",
+    "published": "2022-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-a1_4-quantum-2",
+  "title": "the hbar^4 term B2(x) of B2/(sigma - d)^3 of the Kihara 12-6 potential at alpha = d/(sigma - d) = 1/4, x = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf (alpha + rho)^2 w_4 exp(-v(rho)/x) drho at alpha = 1/4; the formula is the same integral in t = rho^-3 (k <= 2, reduced by parts) or u = 1/rho (k = 3); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:36:28Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(-28*2**(2/3)*pi*gamma(2/3)*hyper((2/3,), (1/2,), 1/x)/45 - 91*2**(2/3)*pi*gamma(5/3)*hyper((5/3,), (3/2,), 1/x)/45)/x**(7/3) - 21*2**(2/3)*pi*gamma(5/3)*hyper((5/3,), (3/2,), 1/x)/(10*x**(10/3)) - 91*sqrt(2)*pi*gamma(5/4)*hyper((5/4,), (1/2,), 1/x)/(512*x**(7/4)) + (-189*sqrt(2)*pi*gamma(3/4)*hyper((3/4,), (1/2,), 1/x)/2560 - 91*sqrt(2)*pi*gamma(7/4)*hyper((7/4,), (3/2,), 1/x)/256)/x**(9/4) + (-21*sqrt(2)*pi*gamma(5/4)*hyper((5/4,), (1/2,), 1/x)/160 - 189*sqrt(2)*pi*gamma(5/4)*hyper((5/4,), (3/2,), 1/x)/1280)/x**(11/4) - 21*sqrt(2)*pi*gamma(7/4)*hyper((7/4,), (3/2,), 1/x)/(80*x**(13/4)) - 91*2**(2/3)*pi*gamma(7/6)*hyper((7/6,), (1/2,), 1/x)/(90*x**(11/6)) + (-21*2**(2/3)*pi*gamma(7/6)*hyper((7/6,), (1/2,), 1/x)/20 - 56*2**(2/3)*pi*gamma(7/6)*hyper((7/6,), (3/2,), 1/x)/45)/x**(17/6) - 767*2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (1/2,), 1/x)/(480*x**(23/12)) + (-35*2**(5/6)*pi*gamma(7/12)*hyper((7/12,), (1/2,), 1/x)/32 - 767*2**(5/6)*pi*gamma(19/12)*hyper((19/12,), (3/2,), 1/x)/240)/x**(29/12) + (-21*2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (1/2,), 1/x)/10 - 35*2**(5/6)*pi*gamma(13/12)*hyper((13/12,), (3/2,), 1/x)/16)/x**(35/12) - 21*2**(5/6)*pi*gamma(19/12)*hyper((19/12,), (3/2,), 1/x)/(5*x**(41/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:36:28Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-classical-alpha1",
+  "title": "the coefficient of alpha^1 in the classical term B0 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^1] of B0 = 2 pi alpha^3/3 + 2 pi int_0^inf (alpha + rho)^2 (1 - exp(-v(rho)/x)) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:01:46Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(324*2**(1/3)*pi**2*x**(7/2)*hyper((-1/12, 5/12), (1/4, 1/2, 3/4), 1/(4*x**2)) - 108*2**(1/3)*pi**2*x**(5/2)*hyper((5/12, 11/12), (3/4, 5/4, 3/2), 1/(4*x**2)) - 18*sqrt(2)*3**(3/4)*pi**(5/4)*x**3*gamma(1/6)**(3/2)*hyper((1/6, 2/3), (1/2, 3/4, 5/4), 1/(4*x**2)) - 4*sqrt(2)*3**(3/4)*pi**(5/4)*x**2*gamma(1/6)**(3/2)*hyper((2/3, 7/6), (5/4, 3/2, 7/4), 1/(4*x**2)))/(81*x**(11/3)*gamma(1/6))",
+    "operator": "324*x**6*D^4 + 3132*x**5*D^3 + 27*x**2*(269*x**2 - 12)*D^2 + 6*x*(595*x**2 - 36)*D + 2*(35*x**2 + 36)",
+    "order": 4,
+    "degree": 6,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:46Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-48*pi*(2**(1/3)*x**(1/3)*gamma(1/3)*hyper((1/3,), (1/2,), 1/x)/24 + 2**(1/3)*gamma(5/6)*hyper((5/6,), (3/2,), 1/x)/(12*x**(1/6)))/x + 96*pi*(2**(1/3)*x**(5/6)*gamma(5/6)*hyper((5/6,), (1/2,), 1/x)/48 + 2**(1/3)*x**(1/3)*gamma(4/3)*hyper((4/3,), (3/2,), 1/x)/24)/x",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293",
+    "citation": "E. Somuncu, M. Emek and B. A. Mamedov, Unified analytical formulae of second virial coefficient with Kihara potential and its application to real gases, Acta Phys. Pol. A 137, 293-298 (2020)",
+    "relation": "equivalent form",
+    "published": "2020-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-classical-alpha2",
+  "title": "the coefficient of alpha^2 in the classical term B0 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^2] of B0 = 2 pi alpha^3/3 + 2 pi int_0^inf (alpha + rho)^2 (1 - exp(-v(rho)/x)) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:00:54Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "2**(1/6)*pi*(6*sqrt(x)*gamma(11/12)*hyper((-1/12,), (1/2,), 1/x) - gamma(5/12)*hyper((5/12,), (3/2,), 1/x))/(3*x**(7/12))",
+    "operator": "144*x**3*D^2 + 48*x*(5*x + 3)*D + 7*x + 24",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:00:54Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-48*pi*(2**(1/6)*x**(5/12)*gamma(5/12)*hyper((5/12,), (1/2,), 1/x)/24 + 2**(1/6)*gamma(11/12)*hyper((11/12,), (3/2,), 1/x)/(12*x**(1/12)))/x + 96*pi*(2**(1/6)*x**(11/12)*gamma(11/12)*hyper((11/12,), (1/2,), 1/x)/48 + 2**(1/6)*x**(5/12)*gamma(17/12)*hyper((17/12,), (3/2,), 1/x)/24)/x",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293",
+    "citation": "E. Somuncu, M. Emek and B. A. Mamedov, Unified analytical formulae of second virial coefficient with Kihara potential and its application to real gases, Acta Phys. Pol. A 137, 293-298 (2020)",
+    "relation": "equivalent form",
+    "published": "2020-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-classical-alpha3",
+  "title": "the coefficient of alpha^3 in the classical term B0 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^3] of B0 = 2 pi alpha^3/3 + 2 pi int_0^inf (alpha + rho)^2 (1 - exp(-v(rho)/x)) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:00:33Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "2*pi/3",
+    "operator": "D",
+    "order": 1,
+    "degree": 0,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:00:33Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "32*pi*(sqrt(pi)*sqrt(x)*hyper((), (), 1/x)/48 + x*hyper((1,), (1/2,), 1/x)/48)/x - 16*pi*(sqrt(pi)*sqrt(x)*hyper((), (), 1/x)/24 + hyper((1,), (3/2,), 1/x)/12)/x",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x**2 + 1)*D^2 + 3*x*D",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:00:33Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293",
+    "citation": "E. Somuncu, M. Emek and B. A. Mamedov, Unified analytical formulae of second virial coefficient with Kihara potential and its application to real gases, Acta Phys. Pol. A 137, 293-298 (2020)",
+    "relation": "equivalent form",
+    "published": "2020-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-general-0",
+  "title": "the classical term B0(alpha, x) of B2/(sigma - d)^3 of the Kihara 12-6 potential (spherical core of diameter d), as a function of alpha = d/(sigma - d) and x = kT/eps",
+  "definition": "B0 = 2 pi alpha^3/3 + 2 pi int_0^inf (alpha + rho)^2 (1 - exp(-v(rho)/x)) drho, v(rho) = 4 (rho^-12 - rho^-6), w_2k the hbar^2k Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2) at r = alpha + rho; u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:29:19Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B0 = 2*pi*alpha**3/3 - 2*pi*alpha**2*J(0) - 4*pi*alpha*J(-1) - 2*pi*J(-2), with J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:29:19Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293",
+    "citation": "E. Somuncu, M. Emek and B. A. Mamedov, Unified analytical formulae of second virial coefficient with Kihara potential and its application to real gases, Acta Phys. Pol. A 137, 293-298 (2020)",
+    "relation": "equivalent form",
+    "published": "2020-03"
+   },
+   {
+    "id": "doi:10.1038/s41598-023-31998-7",
+    "citation": "M. Humand and M. R. Khorsand Movaghar, Critical temperature shift modeling of confined fluids using pore-size-dependent energy parameter of potential function, Sci. Rep. 13, 4842 (2023)",
+    "relation": "wrong result",
+    "published": "2023-03-24"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-general-1",
+  "title": "the hbar^2 term B1(alpha, x) of B2/(sigma - d)^3 of the Kihara 12-6 potential (spherical core of diameter d), as a function of alpha = d/(sigma - d) and x = kT/eps",
+  "definition": "B1 = -2 pi int_0^inf (alpha + rho)^2 w_2 exp(-v(rho)/x) drho, v(rho) = 4 (rho^-12 - rho^-6), w_2k the hbar^2k Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2) at r = alpha + rho; u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:29:19Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B1 = alpha**2*(13*pi*J(2)/(6*x) + 24*pi*J(8)/x**2) + alpha*(4*pi/x + 48*pi*J(7)/x**2) - 20*pi*J(6)/x**2 + 88*pi*J(12)/x**2, with J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:29:19Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1140/epjp/s13360-022-02503-2",
+    "citation": "E. Somuncu and B. A. Mamedov, Evaluation of specific heat capacity and speed of sound of fluids by using the quantum correction to second virial coefficient with Kihara potential, Eur. Phys. J. Plus 137, 298 (2022)",
+    "relation": "related",
+    "published": "2022-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-general-2",
+  "title": "the hbar^4 term B2(alpha, x) of B2/(sigma - d)^3 of the Kihara 12-6 potential (spherical core of diameter d), as a function of alpha = d/(sigma - d) and x = kT/eps",
+  "definition": "B2 = -2 pi int_0^inf (alpha + rho)^2 w_4 exp(-v(rho)/x) drho, v(rho) = 4 (rho^-12 - rho^-6), w_2k the hbar^2k Wigner-Kirkwood term of the relative-motion Slater sum (reduced mass m/2) at r = alpha + rho; u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-11-29T12:29:19Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2 = alpha**2*(-273*pi*J(4)/(16*x**2) - 63*pi*J(4)/(5*x**3) - 966*pi*J(10)/(5*x**3) - 504*pi*J(10)/(5*x**4)) + alpha*(-728*pi*J(3)/(45*x**2) - 84*pi*J(3)/(5*x**3) - 1568*pi*J(9)/(5*x**3) - 1008*pi*J(9)/(5*x**4)) - 105*pi*J(8)/(2*x**3) - 767*pi*J(14)/(5*x**3) - 1008*pi*J(14)/(5*x**4), with J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:29:19Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-quantum-1-alpha1",
+  "title": "the coefficient of alpha^1 in the hbar^2 term B1 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^1] of B1 = -2 pi int_0^inf (alpha + rho)^2 w_2 exp(-v(rho)/x) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:01:02Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "4*pi/x + 2*pi**(3/2)*(erf(1/sqrt(x)) + 1)*exp(1/x)/x**(3/2)",
+    "operator": "2*x**3*(x + 1)*D^2 + x*(7*x**2 + 11*x + 2)*D + 3*x**2 + 6*x + 2",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:02Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "192*pi*(sqrt(pi)*sqrt(x)*hyper((), (), 1/x)/48 + x*hyper((1,), (1/2,), 1/x)/48)/x**2 - 48*pi*(sqrt(pi)*sqrt(x)*hyper((), (), 1/x)/24 + hyper((1,), (3/2,), 1/x)/12)/x**2",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1140/epjp/s13360-022-02503-2",
+    "citation": "E. Somuncu and B. A. Mamedov, Evaluation of specific heat capacity and speed of sound of fluids by using the quantum correction to second virial coefficient with Kihara potential, Eur. Phys. J. Plus 137, 298 (2022)",
+    "relation": "related",
+    "published": "2022-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-quantum-1-alpha2",
+  "title": "the coefficient of alpha^2 in the hbar^2 term B1 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^2] of B1 = -2 pi int_0^inf (alpha + rho)^2 w_2 exp(-v(rho)/x) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:01:11Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "2**(5/6)*pi*(13*sqrt(x)*gamma(1/12)*hyper((1/12, 85/72), (13/72, 1/2), 1/x) + 98*gamma(7/12)*hyper((7/12, 121/72), (49/72, 3/2), 1/x))/(144*x**(17/12))",
+    "operator": "144*x**3*(91*x + 72)*D^2 + 48*x*(910*x**2 + 1209*x + 216)*D + 17017*x**2 + 27840*x + 8640",
+    "order": 2,
+    "degree": 4,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:11Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-28*pi*(2**(5/6)*x**(7/12)*gamma(7/12)*hyper((7/12,), (1/2,), 1/x)/48 + 2**(5/6)*x**(1/12)*gamma(13/12)*hyper((13/12,), (3/2,), 1/x)/24)/x**2 + 104*pi*(2**(5/6)*x**(13/12)*gamma(13/12)*hyper((13/12,), (1/2,), 1/x)/96 + 2**(5/6)*x**(7/12)*gamma(19/12)*hyper((19/12,), (3/2,), 1/x)/48)/x**2",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1140/epjp/s13360-022-02503-2",
+    "citation": "E. Somuncu and B. A. Mamedov, Evaluation of specific heat capacity and speed of sound of fluids by using the quantum correction to second virial coefficient with Kihara potential, Eur. Phys. J. Plus 137, 298 (2022)",
+    "relation": "related",
+    "published": "2022-03"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-quantum-2-alpha1",
+  "title": "the coefficient of alpha^1 in the hbar^4 term B2 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^1] of B2 = -2 pi int_0^inf (alpha + rho)^2 w_4 exp(-v(rho)/x) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:01:10Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(-55328*2**(2/3)*pi*x**(11/6)*(hyper((2/3,), (3/2,), 1/x) - 15*hyper((5/3,), (3/2,), 1/x) + 90*hyper((8/3,), (3/2,), 1/x))*gamma(2/3) - 6916*2**(2/3)*pi*x**(7/3)*(4*hyper((1/6,), (1/2,), 1/x) - 15*hyper((7/6,), (1/2,), 1/x) + 63*hyper((13/6,), (1/2,), 1/x))*gamma(1/6))/(533520*x**(25/6))",
+    "operator": "18*x**3*(988*x**2 + 72*x + 81)*D^2 + 3*x*(30628*x**3 + 8592*x**2 + 3915*x + 486)*D + 2*(38038*x**3 - 201*x**2 + 8451*x + 1215)",
+    "order": 2,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:10Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-1792*pi*(2**(2/3)*x**(1/6)*gamma(7/6)*hyper((7/6,), (3/2,), 1/x)/24 + 2**(2/3)*x**(2/3)*gamma(2/3)*hyper((2/3,), (1/2,), 1/x)/48)/(15*x**3) - 224*pi*(26*x + 27)*(2**(2/3)*x**(7/6)*gamma(7/6)*hyper((7/6,), (1/2,), 1/x)/96 + 2**(2/3)*x**(2/3)*gamma(5/3)*hyper((5/3,), (3/2,), 1/x)/48)/(15*x**4)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-kihara-12-6-quantum-2-alpha2",
+  "title": "the coefficient of alpha^2 in the hbar^4 term B2 of B2 of the Kihara 12-6 potential, x = kT/eps",
+  "definition": "[alpha^2] of B2 = -2 pi int_0^inf (alpha + rho)^2 w_4 exp(-v(rho)/x) drho, reduced by parts to a sum of J integrals (J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)); u = 4 eps [((sigma - d)/(r - d))^12 - ((sigma - d)/(r - d))^6] for r > d, infinite for r < d; lengths in sigma - d, alpha = d/(sigma - d), x = kT/eps, q = hbar^2/(m (sigma - d)^2 eps), m the molecular mass",
+  "status": "not found in the sources searched (2026-11-29)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-11-29T13:01:00Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(-37765*sqrt(2)*pi*x**(9/4)*(9*hyper((1/4,), (1/2,), 1/x) - 4*hyper((5/4,), (1/2,), 1/x) + 60*hyper((9/4,), (1/2,), 1/x))*gamma(1/4) - 226590*sqrt(2)*pi*x**(7/4)*(3*hyper((3/4,), (3/2,), 1/x) - 4*hyper((7/4,), (3/2,), 1/x) + 84*hyper((11/4,), (3/2,), 1/x))*gamma(3/4))/(3452800*x**4)",
+    "operator": "16*x**3*(5395*x**2 + 2064*x + 576)*D^2 + 16*x*(26975*x**3 + 17779*x**2 + 6096*x + 576)*D + 339885*x**3 + 163256*x**2 + 116544*x + 13824",
+    "order": 2,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:00Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-567*pi*(sqrt(2)*x**(3/4)*gamma(3/4)*hyper((3/4,), (1/2,), 1/x)/48 + sqrt(2)*x**(1/4)*gamma(5/4)*hyper((5/4,), (3/2,), 1/x)/24)/(10*x**3) - 21*pi*(65*x + 48)*(sqrt(2)*x**(5/4)*gamma(5/4)*hyper((5/4,), (1/2,), 1/x)/96 + sqrt(2)*x**(3/4)*gamma(7/4)*hyper((7/4,), (3/2,), 1/x)/48)/(5*x**4)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "r^2 w_2k (k <= 2) holds r^0..r^2 only, so with r = alpha + rho the integrand is a polynomial in alpha times powers of rho times exp(-v/x); each power gives J(a), and (1 - b) J(b) + (48/x) J(b + 12) - (24/x) J(b + 6) = 0 (integrating d/drho [rho^(1-b) exp(-v/x)]; 1 on the right at b = 1) lowers J to the two lowest of each family mod 6. B0 is integrated by parts with (alpha + rho)^3/3, whose boundary term cancels the core volume, and then lowered the same way. J(a) = int_0^inf rho^-a exp(-4 (rho^-12 - rho^-6)/x) drho = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12, continued to a <= 1 (J(a) then stands for -int rho^-a (1 - exp(-v/x)) drho)",
+    "first_seen": "2026-11-29T12:59:07Z"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "3072*x**5*D^4 + 256*x**3*(169*x + 12)*D^3 + 16*x**2*(10661*x + 880)*D^2 + 16*x*(12568*x + 489)*D + 3*(16149*x - 248)",
+    "order": 4,
+    "degree": 5,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-11-29T13:01:00Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/kihara",
+  "title": "Kihara virial at fixed axes and fixed separation direction",
+  "definition": "Classical central potential in the parent convention. Both conditional quantities equal the radial B2 for all angles.",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "2 pi d^3/3 - 2 pi sum_(j=0)^2 C(2,j) d^(2-j) M_(j+1). M_d and J are the gamma series and confluent hypergeometric moment in the linked draft.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "2*pi*x**3/3 - 2*pi*(x**2*Sum(a**(1/12 - j/2)*b**j*gamma(j/2 - 1/12)/factorial(j), (j, 0, oo))/12 + x*Sum(a**(1/6 - j/2)*b**j*gamma(j/2 - 1/6)/factorial(j), (j, 0, oo))/6 + Sum(a**(1/4 - j/2)*b**j*gamma(j/2 - 1/4)/factorial(j), (j, 0, oo))/12)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T14:03:41Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.12693/APhysPolA.137.293#sphere-ray",
+    "citation": "Somuncu, Emek and Mamedov, Unified Analytical Formulae of Second Virial Coefficient with Kihara Potential (2020)",
+    "relation": "equivalent form",
+    "published": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "id": "virial-b2/b2-lj-quadrupole-c2",
+  "title": "the coefficient c_2(x) of q^2 in the orientation-averaged B2/sigma^3 of Lennard-Jones 12-6 molecules with linear point quadrupoles, x = kT/eps",
+  "definition": "c_2 = -2 pi (-1/x)^2 <Phi^2>/2! int_0^inf r^(2 - 10) exp(-4 (r^-12 - r^-6)/x) dr, <Phi^2> = 224/45; the formula is the same integral in u = 1/r; u/eps = 4 [(sigma/r)^12 - (sigma/r)^6] + q Phi (sigma/r)^5, x = kT/eps, q = 3 Q^2/(4 eps sigma^5) (Gaussian units), Phi = 1 - 5 c1^2 - 5 c2^2 - 15 c1^2 c2^2 + 2 (4 c1 c2 - s1 s2 cos phi)^2, c_i the cosines of the two axes with the line of centres and phi the difference of their azimuths, averaged over two independent uniform orientations",
+  "status": "not found in the sources searched (2026-12-01)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-12-01T07:31:07Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-7*2**(5/6)*pi*(6*sqrt(x)*gamma(7/12)*hyper((7/12,), (1/2,), 1/x) + gamma(1/12)*hyper((13/12,), (3/2,), 1/x))/(405*x**(23/12))",
+    "operator": "144*x**3*D^2 + 48*x*(13*x + 3)*D + 391*x + 120",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-01T07:31:07Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-14*2**(5/6)*pi*(gamma(7/12)*hyper((7/12,), (1/2,), 1/x) + 2*gamma(13/12)*hyper((13/12,), (3/2,), 1/x)/sqrt(x))/(135*x**(17/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(-q Phi/(x r^5)) expanded under the orientation average; <Phi^n> exact (moments.py: Phi^n expanded in c1, c2 and s1 s2 cos phi, each monomial averaged in closed form), and each power of q the Lennard-Jones integral J(5n - 2), which with s = r^-6 is a sum over the exponent's linear part, even and odd powers giving the two 1F1.",
+    "first_seen": "2026-12-01T07:29:00Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1039/TF9555101173",
+    "citation": "A. D. Buckingham and J. A. Pople, The statistical mechanics of imperfect polar gases. Part 1. Second virial coefficients, Trans. Faraday Soc. 51, 1173-1179 (1955)",
+    "relation": "related",
+    "published": "1955"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-quadrupole-c3",
+  "title": "the coefficient c_3(x) of q^3 in the orientation-averaged B2/sigma^3 of Lennard-Jones 12-6 molecules with linear point quadrupoles, x = kT/eps",
+  "definition": "c_3 = -2 pi (-1/x)^3 <Phi^3>/3! int_0^inf r^(2 - 15) exp(-4 (r^-12 - r^-6)/x) dr, <Phi^3> = 1024/245; the formula is the same integral in u = 1/r; u/eps = 4 [(sigma/r)^12 - (sigma/r)^6] + q Phi (sigma/r)^5, x = kT/eps, q = 3 Q^2/(4 eps sigma^5) (Gaussian units), Phi = 1 - 5 c1^2 - 5 c2^2 - 15 c1^2 c2^2 + 2 (4 c1 c2 - s1 s2 cos phi)^2, c_i the cosines of the two axes with the line of centres and phi the difference of their azimuths, averaged over two independent uniform orientations",
+  "status": "not found in the sources searched (2026-12-01)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-12-01T07:31:08Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "64*pi/(2205*x**2) + 64*pi**(3/2)*(erf(1/sqrt(x)) + 1)*exp(1/x)/(2205*x**(5/2))",
+    "operator": "2*x**3*D^2 + x*(11*x + 2)*D + 2*(5*x + 1)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-01T07:31:08Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "64*pi*(hyper((1,), (1/2,), 1/x) + sqrt(pi)*hyper((), (), 1/x)/sqrt(x))/(2205*x**2)",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(-q Phi/(x r^5)) expanded under the orientation average; <Phi^n> exact (moments.py: Phi^n expanded in c1, c2 and s1 s2 cos phi, each monomial averaged in closed form), and each power of q the Lennard-Jones integral J(5n - 2), which with s = r^-6 is a sum over the exponent's linear part, even and odd powers giving the two 1F1.",
+    "first_seen": "2026-12-01T07:29:00Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "64*pi*(sqrt(x) + sqrt(pi)*exp(1/x)*erf(1/sqrt(x)) + sqrt(pi)*exp(1/x))/(2205*x**(5/2))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "the 1F1 pair of a = 13 summed by hyperexpand: 1F1(1; 1/2; 1/x) and exp(1/x) give erf",
+    "first_seen": "2026-12-01T07:29:00Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1039/TF9555101173",
+    "citation": "A. D. Buckingham and J. A. Pople, The statistical mechanics of imperfect polar gases. Part 1. Second virial coefficients, Trans. Faraday Soc. 51, 1173-1179 (1955)",
+    "relation": "related",
+    "published": "1955"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-quadrupole-c4",
+  "title": "the coefficient c_4(x) of q^4 in the orientation-averaged B2/sigma^3 of Lennard-Jones 12-6 molecules with linear point quadrupoles, x = kT/eps",
+  "definition": "c_4 = -2 pi (-1/x)^4 <Phi^4>/4! int_0^inf r^(2 - 20) exp(-4 (r^-12 - r^-6)/x) dr, <Phi^4> = 145408/2205; the formula is the same integral in u = 1/r; u/eps = 4 [(sigma/r)^12 - (sigma/r)^6] + q Phi (sigma/r)^5, x = kT/eps, q = 3 Q^2/(4 eps sigma^5) (Gaussian units), Phi = 1 - 5 c1^2 - 5 c2^2 - 15 c1^2 c2^2 + 2 (4 c1 c2 - s1 s2 cos phi)^2, c_i the cosines of the two axes with the line of centres and phi the difference of their azimuths, averaged over two independent uniform orientations",
+  "status": "not found in the sources searched (2026-12-01)",
+  "status_note": null,
+  "gel_word": "⍟!∂?",
+  "first_had": "2026-12-01T07:31:07Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "-284*2**(1/6)*pi*(5*sqrt(x)*gamma(5/12)*hyper((17/12,), (1/2,), 1/x) + 22*gamma(11/12)*hyper((23/12,), (3/2,), 1/x))/(59535*x**(37/12))",
+    "operator": "144*x**3*D^2 + 48*x*(20*x + 3)*D + 1147*x + 168",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-01T07:31:07Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "-1136*2**(1/6)*pi*(gamma(17/12)*hyper((17/12,), (1/2,), 1/x) + 2*gamma(23/12)*hyper((23/12,), (3/2,), 1/x)/sqrt(x))/(19845*x**(31/12))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": [
+     "1",
+     "5"
+    ],
+    "change_of_variable": null,
+    "method": "exp(-q Phi/(x r^5)) expanded under the orientation average; <Phi^n> exact (moments.py: Phi^n expanded in c1, c2 and s1 s2 cos phi, each monomial averaged in closed form), and each power of q the Lennard-Jones integral J(5n - 2), which with s = r^-6 is a sum over the exponent's linear part, even and odd powers giving the two 1F1.",
+    "first_seen": "2026-12-01T07:29:00Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1039/TF9555101173",
+    "citation": "A. D. Buckingham and J. A. Pople, The statistical mechanics of imperfect polar gases. Part 1. Second virial coefficients, Trans. Faraday Soc. 51, 1173-1179 (1955)",
+    "relation": "related",
+    "published": "1955"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/b2-lj-quadrupole-general",
+  "title": "classical B2/sigma^3 of two linear molecules with Lennard-Jones 12-6 cores and point quadrupoles, orientation-averaged, as a function of q and x = kT/eps",
+  "definition": "B2/sigma^3 = -2 pi int_0^inf r^2 <exp(-u/kT) - 1> dr, u/eps = 4 [(sigma/r)^12 - (sigma/r)^6] + q Phi (sigma/r)^5, x = kT/eps, q = 3 Q^2/(4 eps sigma^5) (Gaussian units), Phi = 1 - 5 c1^2 - 5 c2^2 - 15 c1^2 c2^2 + 2 (4 c1 c2 - s1 s2 cos phi)^2, c_i the cosines of the two axes with the line of centres and phi the difference of their azimuths, averaged over two independent uniform orientations",
+  "status": "not found in the sources searched (2026-12-01)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-01T04:25:00Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B2/sigma^3 = c_0(x) - 2 pi sum_(n >= 2) (-q/x)^n <Phi^n>/n! J(5n - 2), c_0 the Lennard-Jones 12-6 B2, <Phi^n> = 1, 0, 224/45, 1024/245, 145408/2205, ... (exact to n = 60 in qq_moments.json), J(a) = int_0^inf r^-a exp(-4 (r^-12 - r^-6)/x) dr = (1/12) (x/4)^c [Gamma(c) 1F1(c; 1/2; 1/x) + Gamma(c + 1/2) (4/x)^(1/2) 1F1(c + 1/2; 3/2; 1/x)], c = (a - 1)/12",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "exp(-q Phi/(x r^5)) expanded under the orientation average; <Phi^n> exact (moments.py: Phi^n expanded in c1, c2 and s1 s2 cos phi, each monomial averaged in closed form), and each power of q the Lennard-Jones integral J(5n - 2), which with s = r^-6 is a sum over the exponent's linear part, even and odd powers giving the two 1F1.",
+    "first_seen": "2026-12-01T04:25:00Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "doi:10.1039/TF9555101173",
+    "citation": "A. D. Buckingham and J. A. Pople, The statistical mechanics of imperfect polar gases. Part 1. Second virial coefficients, Trans. Faraday Soc. 51, 1173-1179 (1955)",
+    "relation": "related",
+    "published": "1955"
+   },
+   {
+    "id": "doi:10.1063/1.3253131",
+    "citation": "H. J. M. Hanley and J. F. Ely, The viscosity and thermal conductivity coefficients of dilute nitrogen and oxygen, J. Phys. Chem. Ref. Data 2, 735-755 (1973)",
+    "relation": "related",
+    "published": "1973-10-01"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ }
+]

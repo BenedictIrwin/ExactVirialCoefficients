@@ -1,0 +1,588 @@
+[
+ {
+  "id": "virial-b2/polygon-rings/argon",
+  "title": "One Ar–CH2 LJ depth fitted on cyclopentane and transferred to cyclohexane",
+  "definition": "Specified constrained united-atom cyclic bend model with fixed 3.65 Å cross diameter, fitted to one raw Ar+cyclopentane B12, tested on three Ar+cyclohexane B12 from the same source.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For N=5,6, define g_i=exp(-epsilon v_i/T), v_i=4[(sigma/r_i)^12-(sigma/r_i)^6], epsilon in kelvin. B_0=0, B_m=B_(m-1)+(C/2) int E[(1-g_m) product_(i<m)g_i] d³R. The Ar–ring virial is B_N. Use the normalized fan-diagonal measure times the mass-Gram factor and isolated bend Boltzmann weight.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "For each instantaneous polygon multiply the Ar–CH2 Boltzmann factors one at a time and telescope. Normalize the constrained ring separately and average. The same common cross well depth enters both the five- and six-membered ring predictions.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/polygon-rings/cross",
+  "title": "A stiff pentagon plus a heptagon with unequal edge lengths and two labelled cross contacts",
+  "definition": "Two Gaussian Mayer contacts join endpoints of a non-neighbor chord on each closed flexible ring.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=-(C/2)[sum_i h_i(pi/t_i)^(3/2)+h_1 h_2 (pi/S)^(3/2) E(exp(-v(r²+s²)) sinhc(2vrs))], S=t_1+t_2, v=t_1 t_2/S. The independent stiff-ring chord laws have density q_k(r)q_(N-k)(r)/int q_k q_(N-k) dr for a chord splitting a ring into k and N-k steps. For a new edge of length l, q_(k+1)(r)=(1/(2l)) int_(|r-l|)^(r+l) q_k(t) dt. q_2=1/(2 l_1 l_2) on the triangle interval and zero elsewhere.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The two Mayer contacts are h_i exp(-t_i d_i²). Multiply the two chain displacement densities at closure and normalize. Completing the translation square and averaging the relative angle yields sinhc(z)=sinh(z)/z with value one at zero. The example uses unequal five- and seven-edge rings.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/polygon-rings/diagonal",
+  "title": "Moments of a diagonal of the unit flexible pentagon",
+  "definition": "H_n=E r^n. A unit free-hinge pentagon, uniform stiff-limit measure; r spans two edges.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T22:08:37Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(4*2**n*(n + 4) - 6)/((n + 2)*(5*n + 5))",
+    "operator": "(n + 3)*(n + 4)*(n + 6)*S^2 - (n + 2)*(n + 3)*(3*n + 20)*S + 2*(n + 1)*(n + 2)*(n + 7)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:08:37Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/polygon-rings/fan",
+  "title": "The shape measure of a possibly unequal fixed-bond polygon",
+  "definition": "A labelled three-dimensional cycle of N>=3 sites with positive edge lengths satisfying the strict polygon inequality. The isolated energy may depend on the whole shape.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "The stiff shape law is uniform on the feasible fan diagonal polytope times N-3 independent uniform azimuths. Canonical holonomic sampling multiplies by sqrt(det(G M^-1 G^t)), then includes exp(-beta U0) and normalizes.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Successive two-sphere distance integrals telescope. Sampling uniformly inside each admissible interval needs a weight equal to the product of its widths.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/polymer-spans/l6-l6",
+  "title": "Span-defined pair virial of L6 and L6",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "4827/320 - 4827*x/320",
+    "operator": "(x - 1)*D - 1",
+    "order": 1,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/l6-l8",
+  "title": "Span-defined pair virial of L6 and L8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(33824393 - 33824393*x)*(x + 1)/1935360",
+    "operator": "(x - 1)*(x + 1)*D - 2*x",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/l6-r6",
+  "title": "Span-defined pair virial of L6 and R6",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "17409/1280 - 17409*x/1280",
+    "operator": "(x - 1)*D - 1",
+    "order": 1,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/l6-r8",
+  "title": "Span-defined pair virial of L6 and R8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(6936770601 - 6936770601*x)*(x + 1)/454200320",
+    "operator": "(x - 1)*(x + 1)*D - 2*x",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/l8-l8",
+  "title": "Span-defined pair virial of L8 and L8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(14588135983 - 14588135983*x)*(x**2 + x + 1)/725760000",
+    "operator": "(x - 1)*(x**2 + x + 1)*D - 3*x**2",
+    "order": 1,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/l8-r8",
+  "title": "Span-defined pair virial of L8 and R8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(21684910021 - 21684910021*x)*(x**2 + x + 1)/1226340864",
+    "operator": "(x - 1)*(x**2 + x + 1)*D - 3*x**2",
+    "order": 1,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/r6-l8",
+  "title": "Span-defined pair virial of R6 and L8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(95815843 - 95815843*x)*(x + 1)/6048000",
+    "operator": "(x - 1)*(x + 1)*D - 2*x",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/r6-r6",
+  "title": "Span-defined pair virial of R6 and R6",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "3909/320 - 3909*x/320",
+    "operator": "(x - 1)*D - 1",
+    "order": 1,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/r6-r8",
+  "title": "Span-defined pair virial of R6 and R8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(6257732223 - 6257732223*x)*(x + 1)/454200320",
+    "operator": "(x - 1)*(x + 1)*D - 2*x",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/polymer-spans/r8-r8",
+  "title": "Span-defined pair virial of R8 and R8",
+  "definition": "B2/pi in cubic angstroms, unsprung isolated walks, x=exp(-120 K/T). D=2+r/2 for the half-contour chord.",
+  "status": "related work only",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(8900008456827 - 8900008456827*x)*(x**2 + x + 1)/575608065536",
+    "operator": "(x - 1)*(x**2 + x + 1)*D - 3*x**2",
+    "order": 1,
+    "degree": 3,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Average the penetrable-sphere exclusion volume.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.4728338#polymer-b3",
+    "citation": "Giuseppe D’Adamo, Andrea Pelissetto, Carlo Pierleoni. Polymers as compressible soft spheres",
+    "relation": "related",
+    "published": "2012-06-13"
+   },
+   {
+    "id": "10.1088/1751-8113/49/27/275202#polymer-b3",
+    "citation": "Jason H. Cantarella, Bertrand Duplantier, Clayton Shonkwiler, Erica Uehara. A fast direct sampling algorithm for equilateral closed polygons",
+    "relation": "related",
+    "published": "2016-05-24"
+   },
+   {
+    "id": "10.1063/1.3635773#polymer-b3",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ }
+]

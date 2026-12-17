@@ -1,0 +1,26 @@
+[
+ {
+  "id": "virial-b3/morse",
+  "title": "Classical third virial of the morse potential",
+  "definition": "U/epsilon=exp(-2 alpha(r-1))-2 exp(-alpha(r-1)), length in r_m, alpha>0. beta=epsilon/(kB*T)>0, per particle.",
+  "status": "not found in the sources searched (2026-12-17)",
+  "status_note": "Ushcats, Ushcats and Mochalov, Ukr. J. Phys. 64 (2019) compute Morse virial coefficients to B7 by quadrature and Mayer sampling; no series",
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B3/r_m^6=-8*pi^2/(3*alpha^6) sum b_i b_j b_k K(i,j,k) for positive indices, K(a,b,c)=-d_a d_b d_c[2/((a+b)(b+c)(c+a))]; b0=1,b[-1]=0, k*b_k=2*beta*exp(alpha)*b_(k-1)-2*beta*exp(2alpha)*b_(k-2).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Exponential bond expansion and triangle semiperimeter coordinates.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

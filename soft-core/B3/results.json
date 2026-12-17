@@ -1,0 +1,122 @@
+[
+ {
+  "id": "virial-b3/gaussian",
+  "title": "Classical third virial of the gaussian potential",
+  "definition": "U/epsilon=exp(-(r/sigma)^2). beta=epsilon/(kB*T)>0, per particle.",
+  "status": "known",
+  "status_note": "Louis, Bolhuis and Hansen, Phys. Rev. E 62, 7961 (2000), Eq. (B3): the same triple sum",
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B3/sigma^6=-pi^3/3 sum_{i,j,k>=1} (-beta)^(i+j+k)/[i!j!k!(ij+jk+ki)^(3/2)].",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Three Cartesian Gaussian integrations and an absolutely convergent bond expansion.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/gaussian-like-response",
+  "title": "Temperature dependence of anchor Gaussian like interactions",
+  "definition": "Fixed UXX=-kTstar log(1+eta exp(-w R^2)), |eta|<1, shape-independent. Any unlike bond with finite conditional integrals and square-integrable conditional transform F_s.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "At Tstar, B_AAB=eta*m_A(w)-Var_B(a_BA)/3. m_A=-(pi/w)^(3/2)/3 int exp(-k^2/(4w))*E_B|F_s(k)|^2 d^3k/(2pi)^3 <=0. At T use sum over j>=1 of binom(Tstar/T,j)*eta^j*m_A(jw) and recompute the unlike bond and monomer measures.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kernel/exponential",
+  "title": "Exponential triangle side moment",
+  "definition": "Integral of r*s*t*exp(-(n+1)*r-s-t) over all positive triangle sides.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T22:53:08Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(n**2 + 7*n + 14)/(n + 2)**5",
+    "operator": "(n + 3)**5*(n**2 + 7*n + 14)*S - (n + 2)**5*(n**2 + 9*n + 22)",
+    "order": 1,
+    "degree": 7,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:53:08Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/log-core",
+  "title": "Cubic-exponential logarithmic repulsion third virial",
+  "definition": "Central site in reduced units, see potential in other_radial.py.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Clipped triangle expansion with f=sum (-1)^n binom(beta,n) exp(-n*r^3); each one-edge moment is incomplete gamma.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/log-core/analytic-series",
+  "title": "Cubic exponential triangle via simplex factorial moments",
+  "definition": "The site and units of the linked parent.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Each rate triple uses the three gamma-factor orthant moment minus three simplex cones. Expand each (a+b*x^3+c*y^3)^-2 at a+b+c, integrate monomials on x+y<1 as p!q!/(p+q+2)!.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

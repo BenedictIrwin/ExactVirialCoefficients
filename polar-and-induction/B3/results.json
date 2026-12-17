@@ -1,0 +1,122 @@
+[
+ {
+  "id": "virial-b3/diffuse-dipoles/cubic",
+  "title": "Cubic charge coupling of three harmonic soft-Coulomb dipoles",
+  "definition": "Opposite unit charges, bond coordinate variance s_i^2=T/K_i. Pair kernel gamma*erf(r/(sqrt(2)*w))/r.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "[gamma^3] B123=(512*pi^(3/2)/9) sum_S (-1)^|S| (3*w^2/2+sum_(i in S) s_i^2/2)^(3/2). Full virial uses the grounded determinant expansion and shared-chain correction in charge_loop.tex.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/induced-hard-sphere",
+  "title": "Thermal induced-dipole hard-sphere third virial series",
+  "definition": "Zero permanent moments, identical polarizability alpha, hard diameter d, eta=alpha/d^3.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B3/(pi^2*d^6)=5/18-(1/6+log2)eta^2+(5/3)eta^3+(-403999/1536+367log2)eta^4+(29/10)eta^5+... . Each term is the hard-dipole triangle with Gaussian radial moments times a rooted-length covariance correction. Exact table to eta^20.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/induction-stability",
+  "title": "Three dipolar sites can be unstable with stable pairs",
+  "definition": "Three identical induced dipoles, collinear at d,d,2d.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "The first zero on this geometry is eta=8/(1+sqrt(513)). A sufficient all-geometry three-site convergence interval is |eta|<1/4.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kernel/induction",
+  "title": "Gaussian dipole angular moments",
+  "definition": "I_n=int_0^1 (1+3t^2)^n dt.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T23:49:08Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(Sum(2*binomial(2*k + 1, k), (k, 0, n - 1)) + 1)*factorial(n)/RisingFactorial(3/2, n)",
+    "operator": "(2*n + 5)*S^2 - 2*(5*n + 8)*S + 8*(n + 1)",
+    "order": 2,
+    "degree": 1,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:49:08Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/stockmayer",
+  "title": "Stockmayer dipoles third virial coupling series",
+  "definition": "LJ 12-6 plus g*Phi/r^3 in thermal units, Phi=u.v-3(u.n)(v.n), lengths in sigma. beta=epsilon/(kB*T), B3 per particle.",
+  "status": "not found in the sources searched (2026-12-17)",
+  "status_note": "Rowlinson's numerical Stockmayer B3 and later corrections; multipolar B3 by cluster integrals (Aust. J. Chem. 24, 1567)",
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "In the Mie double Barnes sum replace 6h by 6h+dm and on each edge G(s) by (-i)^l Gamma((3+l-s)/2)/Gamma((l+s)/2). Multiply by (-g*(4beta)^(-d/12))^m/m!, sum m>=0 and the finite angular ranks l. Multiply the product by the shared-axis average of the three projections (2l+1)<P_l(k.n)Phi(n,u,v)^m>_n, exactly evaluated by spherical tensor moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Mellin inversion of each radial bond and projection on spatial spherical harmonics.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

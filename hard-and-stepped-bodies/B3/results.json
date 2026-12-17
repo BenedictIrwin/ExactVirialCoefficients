@@ -1,0 +1,1498 @@
+[
+ {
+  "id": "virial-b3/ab-step",
+  "title": "Flexible asymmetric AB step-dumbbell third virial",
+  "definition": "Identical AB Gaussian dumbbells with intramolecular k*L^2/2, AA and BB step radii a,b and energies EA,EB. Unlike cross-site energy zero.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Represent each site step by its binomial polynomial in exp(-r^2/rho^2) of degree N, expand molecular bonds fA+fB+fAfB. Each n-body connected term is pi^(3(n-1)/2)*[(k/2kBT)^n/det(L)]^(3/2) times its weights, L on n-1 translations and n arms. B3=lim_N(-triangle/3-chain+pair^2).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Gaussian determinants and dominated convergence at the step. The chain also has an incomplete-gamma series.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/ab-step/chain",
+  "title": "Annealed chain correction for flexible asymmetric step dumbbells",
+  "definition": "Shared central conformation correction to B3 of the same Gaussian AB step gas.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-(cA*cB)^2 times [2/(pi*3^(3/2)*w^6) sum_m z^(2m)J_(2m+2)(z)^2/(2m+1)! - (J_2(1/(4w^2))/(2sqrt(pi)*w^3))^2], z=1/(3w^2), w^2=kBT/k, J_n(z)=int r^n I(r) exp(-zr^2) dr, I the two-ball lens. Each J is a finite sum of incomplete gammas.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Joint Maxwell radial moments with displacement correlation 1/2.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/affine-shells",
+  "title": "Finite third virial formula for a binary gas of stretch-dependent shells",
+  "definition": "Two uniformly based thermal fractions, hard core and two piecewise-affine energy shells. Full AA and BB sign table at 240 K.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Use three endpoint differences of the exact side-box moment J for triangle shell volumes. On each of six ordered shape tetrahedra integrate every expanded Boltzmann term as the third divided difference of exp at its four vertex exponents. Subtract rooted products and normalize each isolated shape.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/contact-determinants",
+  "title": "Third virial contact determinants on three molecular site graphs",
+  "definition": "Normalized site-graph ensembles and pair-additive Gaussian or integrable bounded LJ Mayer contacts.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For each occupied contact graph and fixed shape use pi^(3(m-1)/2) det(L)^(-3/2)*exp[-sum t|d|^2+tr(h^T L^-1 h)], including independent pair products in chain covariances. Summing Bernstein site terms gives the LJ limit. Gaussian spring shapes use the ratio of grounded Laplacian determinants.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/equal-volume-shell",
+  "title": "Equal B2 curves with unequal third virials",
+  "definition": "Unit ball versus shell 1<r<2^(1/3) with the same excluded volume or finite energy E.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B3/pi^2=(5/18 or (2^(1/3)-1)^2)*(1-exp(-E/kT))^3, respectively. Hard limit E to infinity.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x - 1)*D - 3",
+    "order": 1,
+    "degree": 1,
+    "operator_kind": "differential",
+    "domain": "x=exp(-E/kBT)",
+    "change_of_variable": "x=exp(-E/kBT)",
+    "method": "Both exclusions give a constant times (1-x)^3.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/kernel/cube",
+  "title": "Unit-cube triangle side moment",
+  "definition": "Integral of r^(n+1)*s*t on the triangle of positive sides in [0,1]^3.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T22:53:10Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(5*n**2 + 59*n + 180)/((n + 4)*(n + 6)*(24*n + 72))",
+    "operator": "(n + 5)*(n + 7)*(5*n**2 + 59*n + 180)*S - (n + 3)*(n + 6)*(5*n**2 + 69*n + 244)",
+    "order": 1,
+    "degree": 4,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:53:10Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/offcentre/gaussian",
+  "title": "Error-function third virial of three displaced Gaussian contacts",
+  "definition": "One radial Gaussian w_i exp(-a_i r^2) per bond. Three rigid offset lengths d_i.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "D=sum_{i<j} a_i a_j; k=prod(a)/D, s=sum(d). B=-pi^3 prod(w)/(3D^(3/2)) times sqrt(pi)*(sum_i erf(sqrt(k)*(s-2d_i))-erf(sqrt(k)*s))/(16*k^(3/2)*prod(d)).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Gaussian transform, product to sum of three sines, error function primitive.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x*y)*Dx^2 + (2*y)*Dx + (-x*y)*Dy^2 + (-2*x)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "positive offsets; within smooth pieces for hard boundaries",
+    "change_of_variable": "x=d1, y=d2, remaining parameters fixed",
+    "method": "The two Fourier j0 factors obey equal radial Laplacians.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/offcentre/hard",
+  "title": "Finite hard-contact B3 polynomial for three displaced sites",
+  "definition": "One hard excluded sphere of radius R_e per pair. Offset lengths are d_i>0 or their continuous limits.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For L=(R,d), B=pi^2/[12*9!*prod(d)] prod_e(1-R_e*D_Re) sum_signs prod(signs)*abs(signs.L)^9.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Six-sine product and the cosine transform after Taylor subtraction.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x*y)*Dx^2 + (2*y)*Dx + (-x*y)*Dy^2 + (-2*x)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "positive offsets; within smooth pieces for hard boundaries",
+    "change_of_variable": "x=d1, y=d2, remaining parameters fixed",
+    "method": "The two Fourier j0 factors obey equal radial Laplacians.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/offcentre/harmonic-hard",
+  "title": "Finite third virial of hard contacts on harmonically fluctuating sites",
+  "definition": "Independent Cartesian Gaussian internal displacements at each vertex. Total component variance v and mean lengths d_i.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "In the rigid sign sum replace |t|^9 by g9(t)+g9(-t). g0=Phi(t/sqrt(v)), g1=t*g0+sqrt(v)*phi(t/sqrt(v)), g_n=t*g_(n-1)+(n-1)v*g_(n-2). 2*B_v=L_i B.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Gaussian characteristic function and the half-line normal moment recurrence.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x*y)*Dx^2 + (2*y)*Dx + (-x*y)*Dy^2 + (-2*x)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "positive offsets; within smooth pieces for hard boundaries",
+    "change_of_variable": "x=d1, y=d2, remaining parameters fixed",
+    "method": "The two Fourier j0 factors obey equal radial Laplacians.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x)*Dx^2 + (2)*Dx + (-2*x)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "x>0, y>0",
+    "change_of_variable": "x=d1, y=variance, d2 and d3 fixed",
+    "method": "Heat flow of the full offset coefficient in the total Cartesian variance.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/offcentre/radial-wave",
+  "title": "Compatible radial Laplacians of displaced site contacts",
+  "definition": "One radial site Mayer term per edge, with site offsets d_i between the contacts on the shared molecule.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=-int k^2 prod_e fhat_e prod_i j0(kd_i) dk/(6pi^2); L_i B=L_j B, L_i=D_i^2+2D_i/d_i. Independent flexible shapes replace each j0 by its own shape mean; rooted covariances vanish.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Fourier phases combine on the shared body. The spherical Bessel equation eliminates the offset label.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(x*y)*Dx^2 + (2*y)*Dx + (-x*y)*Dy^2 + (-2*x)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "positive offsets; within smooth pieces for hard boundaries",
+    "change_of_variable": "x=d1, y=d2, remaining parameters fixed",
+    "method": "The two Fourier j0 factors obey equal radial Laplacians.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/patch/polynomial",
+  "title": "All strength derivatives of polynomial angular patch energies",
+  "definition": "M_n=(1/2) integral z^n exp(q(z)) dz over [-1,1], q=sum c_j z^j.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "d_cj M_n=M_(n+j); n M_(n-1)+sum j*c_j*M_(n+j-1)=(exp(q(1))-(-1)^n exp(q(-1)))/2.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integration by parts with endpoints at both ends of the patch cosine interval.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/patch/rank-four",
+  "title": "Rank-four moment in a coupled patch triangle",
+  "definition": "h_n=(1/2) integral P4(z)*z^(2n+4) dz from -1 to 1.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-12T09:47:44.968508Z",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(n + 1)*(2*n + 11)*S - (n + 3)*(2*n + 5)",
+    "order": 1,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-12T09:47:44.968508Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/patch/strength-derivatives",
+  "title": "Compatible coupling derivatives of an angular Mayer generator",
+  "definition": "F(a,b) is the uniform angular mean of exp(a*z+b*z^2) on -1<=z<=1.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "F_b=F_aa; 2b F_a+aF=exp(b)sinh(a). With Y=(F,exp(b+a),exp(b-a)), Y_a=A Y, Y_b=(A_a+A^2)Y, first row of A=(-a/(2b),1/(4b),-1/(4b)), other diagonal entries +1,-1. On b=0 take F=sinh(a)/a.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Differentiate the integral, integrate a total derivative, and compare to bivariate Exact Learning.",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^2 + (-1)*Dy ; (2*y)*Dx*Dy + (-2*(y - 1))*Dx + (x)*Dy + (-x) ; (x)*Dx*Dy + (-x)*Dx + (2*y)*Dy^2 + (3 - 2*y)*Dy + (-1)",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": "bounded a,b",
+    "change_of_variable": "x=a, y=b",
+    "method": "Archived Exact Learning bivariate system and symbolic basis check.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/patch/triangle",
+  "title": "Third virial for shell rotors with unequal incident patch angles",
+  "definition": "Pair Mayer bond exp(q_e(z))-1 within each shell. A body rotates its two incident patches together.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Angular mean=sum_l (2l+1) product_e u_el product_i P_l(cos(delta_i)). Multiply by -8pi^2/3 times the three shell differences of J and sum all shell triples.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Haar orthogonality fixes one common angular rank on the closed triangle.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/radial-staircase",
+  "title": "Third virial of a repulsive concentric-shell staircase",
+  "definition": "Radial shells of volumes V*2^-j and energies jE. Radii must specify the ordering of the shells.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B3=-(8*pi^2/3) sum_ijk f_i f_j f_k Delta_i Delta_j Delta_k J where J integrates rst on the intersection of the triangle with the three endpoint intervals. J is the piecewise polynomial in extensions.tex.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/aaa",
+  "title": "LJ and screened-charge action equations for AAA surface-interaction third virial",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/aab",
+  "title": "LJ and screened-charge action equations for AAB surface-interaction third virial",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/abb",
+  "title": "LJ and screened-charge action equations for ABB surface-interaction third virial",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/ahh",
+  "title": "LJ and screened-charge action equations for AHH surface-interaction third virial",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Integrate r>0 with measure r² dr and variance v=.32^2*T/300 around r0+.45*(cos(theta)-cos(theta0)), r0=1.7 angstrom. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/bbb",
+  "title": "LJ and screened-charge action equations for BBB surface-interaction third virial",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/actions/hhh",
+  "title": "LJ and screened-charge action equations for HHH surface-interaction third virial",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Integrate r>0 with measure r² dr and variance v=.32^2*T/300 around r0+.45*(cos(theta)-cos(theta0)), r0=1.7 angstrom. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard overlap. On gaps 0<h<5 angstrom U/kB=4e*((sigma/(sigma+h))^12-(sigma/(sigma+h))^6)+q*exp(-.7*h)/(sigma+h) minus the value at h=5; beyond 5 it is zero. (sigma,e,q) for AA,AB,BB are (1.2,100,90),(1.4,140,-135),(1.6,85,202.5) in angstrom,K,K angstrom. H uses B forces. On the exterior the Boltzmann factor is (1+s*f_LJ)*(1+t*f_Q), where each f is the shifted single-potential Mayer function. Shapes and T fixed, 0<=s,t<=1.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^4 ; (1)*Dy^4",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Count the LJ and charge factors in the full triangle and the three rooted graphs. The rooted contribution has degree at most two in each source. A tensor cubic interpolant on nodes 0,1/3,2/3,1 gives B everywhere.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/bend-moments",
+  "title": "Interval radius moments of a harmonically bending two-arm hinge",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Fixed arm r=1.7 angstrom. Moments include the interval indicator.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "For fixed r=b=1.7 expand sin(theta/2)^n sin(theta)=sum c_w exp(i*w*theta). The interval limits theta_l,theta_u are 2*asin(clip(l/b,0,1)),2*asin(clip(u/b,0,1)). M_n=b^n sum_w c_w exp(i*w*theta0-v*w^2/2)*[Phi((theta-theta0)/sqrt(v)-i*w*sqrt(v))]_(theta_l)^(theta_u) divided by the unrestricted n=0 sum, v=v_theta.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integrate the finite angular Fourier expansion by completing the Gaussian square.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/bend/ahh",
+  "title": "Closed bending-hinge square-well third virial AHH",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Fixed r=1.7. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. For fixed r=b=1.7 expand sin(theta/2)^n sin(theta)=sum c_w exp(i*w*theta). The interval limits theta_l,theta_u are 2*asin(clip(l/b,0,1)),2*asin(clip(u/b,0,1)). M_n=b^n sum_w c_w exp(i*w*theta0-v*w^2/2)*[Phi((theta-theta0)/sqrt(v)-i*w*sqrt(v))]_(theta_l)^(theta_u) divided by the unrestricted n=0 sum, v=v_theta. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Finite harmonic angle and Gaussian radial contractions.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/bend/hhh",
+  "title": "Closed bending-hinge square-well third virial HHH",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Fixed r=1.7. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. For fixed r=b=1.7 expand sin(theta/2)^n sin(theta)=sum c_w exp(i*w*theta). The interval limits theta_l,theta_u are 2*asin(clip(l/b,0,1)),2*asin(clip(u/b,0,1)). M_n=b^n sum_w c_w exp(i*w*theta0-v*w^2/2)*[Phi((theta-theta0)/sqrt(v)-i*w*sqrt(v))]_(theta_l)^(theta_u) divided by the unrestricted n=0 sum, v=v_theta. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Finite harmonic angle and Gaussian radial contractions.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/contraction",
+  "title": "Third virial of fluctuating radii with finite attractive or repulsive layers",
+  "definition": "Any three independent nonnegative isolated radii with sixth moments and pair-specific nonnegative surface offsets. Represent every edge by a finite signed sum of ball indicators. Include the shared-radius covariances.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "A negative virtual radius is decided by one raw radius alone. On each branch the samples factor.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/stretch-bend/ahh",
+  "title": "Coupled-hinge square-well third virial and stretch response AHH",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Integrate r>0 with measure r² dr and variance v=.32^2*T/300 around r0+.45*(cos(theta)-cos(theta0)), r0=1.7 angstrom. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. For one labelled H let x=r0, y=v_r vary independently with angle law and other vertices fixed. Y=Z_i*(Bijk-Pij*Pik/3), where Pij are the unconditional integrated Mayer bonds and Z_i includes the normalized Gaussian in r.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^2 + (-2)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Subtract the sole product with two independent copies of the labelled radius, then eliminate its partition denominator. The remaining normalized Gaussian kernel in r has heat generator (1/2)*d_x² even at angle-dependent rest. Evaluate B on the thermal path from the surface contraction with one angle quadrature per truncated moment.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/stretch-bend/hhh",
+  "title": "Coupled-hinge square-well third virial and stretch response HHH",
+  "definition": "H is an effective sphere of radius r sin(theta/2). theta0=100 degrees, v_theta=.38^2*T/300 in rad²; the angular factor is sin(theta) exp[-(theta-theta0)^2/(2v_theta)]. Integrate r>0 with measure r² dr and variance v=.32^2*T/300 around r0+.45*(cos(theta)-cos(theta0)), r0=1.7 angstrom. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. For one labelled H let x=r0, y=v_r vary independently with angle law and other vertices fixed. Y=Z_i*(Bijk-Pij*Pik/3), where Pij are the unconditional integrated Mayer bonds and Z_i includes the normalized Gaussian in r.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "(1)*Dx^2 + (-2)*Dy",
+    "order": null,
+    "degree": null,
+    "operator_kind": "system",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Subtract the sole product with two independent copies of the labelled radius, then eliminate its partition denominator. The remaining normalized Gaussian kernel in r has heat generator (1/2)*d_x² even at angle-dependent rest. Evaluate B on the thermal path from the surface contraction with one angle quadrature per truncated moment.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/triangle",
+  "title": "Triangle volume for three shifted molecular surfaces",
+  "definition": "x,y,z are virtual radii with nonnegative pairwise sums. J is the integral of r*s*t over physical triangle sides bounded by x+y,y+z,z+x.",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Piecewise((2*(x + y)**3*(x + z)**3/9, x < 0), (2*(x + y)**3*(y + z)**3/9, y < 0), (2*(x + z)**3*(y + z)**3/9, z < 0), (2*x**3*y**3/9 + 2*x**3*y**2*z/3 + 2*x**3*y*z**2/3 + 2*x**3*z**3/9 + 2*x**2*y**3*z/3 + 2*x**2*y**2*z**2 + 2*x**2*y*z**3/3 + 2*x*y**3*z**2/3 + 2*x*y**2*z**3/3 + 2*y**3*z**3/9, True))",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integrate the overlap of the two adjacent balls. Pairwise sums prevent two negative virtual radii.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/well-width",
+  "title": "Differential equation for the complete AAB third virial as its well widens",
+  "definition": "Two independent A radii uniform on [1,2]. B radius r>0 has density r² exp(r-r²/2)/Z. The three additive hard cores have a single exterior AA square well of width h and Mayer value one. F=B_AAB in angstrom^6, h>=0 in angstrom. ",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "4*(3*x**8 + 9*x**7 - 344*x**6 - 1104*x**5 + 9940*x**4 + 31632*x**3 - 58816*x**2 - 176512*x - 72064)*D^8 + (3*x**9 + 3*x**8 - 458*x**7 - 668*x**6 + 20404*x**5 + 33832*x**4 - 281120*x**3 - 438464*x**2 + 751488*x + 850176)*D^7",
+    "order": 8,
+    "degree": 9,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "The rooted part is polynomial in h. Only the opposite-layer triangle contributes above degree six.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/well/aaa",
+  "title": "Closed temperature law for AAA harmonic-radius square wells",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. The two signed masses at 0 and H are -exp(e/T),expm1(e/T).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Independent incomplete Gaussian moments on the shifted branches.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/well/aab",
+  "title": "Closed temperature law for AAB harmonic-radius square wells",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. The two signed masses at 0 and H are -exp(e/T),expm1(e/T).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Independent incomplete Gaussian moments on the shifted branches.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/well/abb",
+  "title": "Closed temperature law for ABB harmonic-radius square wells",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. The two signed masses at 0 and H are -exp(e/T),expm1(e/T).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Independent incomplete Gaussian moments on the shifted branches.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/well/bbb",
+  "title": "Closed temperature law for BBB harmonic-radius square wells",
+  "definition": "Independent positive radii have density proportional to r^m exp[-(r-u)^2/(2v)]. (u in angstrom, sqrt(v) in angstrom at 300 K, m) for A,B are (1,.45,2),(1.6,.60,0). v scales with T. Hard core R_i+R_j; AA,AB,BB square wells have (gap width in angstrom, depth/kB in K) (1.6,110),(2.3,180),(3.2,75). H uses B force parameters. The two signed masses at 0 and H are -exp(e/T),expm1(e/T).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Bijk=-(8*pi^2/3)*sum_{a,b,c} w12[a]*w23[b]*w31[c]*E[J] -(1/3)*sum_i Cov_i(Vij,Vik). Each k_i=(hij+hik-hjk)/2, X_i=R_i+k_i. J=P(X) if all X_i>=0, otherwise J=(2/9)*(X_i+X_j)^3*(X_i+X_k)^3 at the negative vertex i. P=(2/3)*((sum_{i<j} X_i^3 X_j^3)/3+sum_permutations X_i X_j^2 X_k^3+3 X_1^2 X_2^2 X_3^2). Vij=(4*pi/3)*sum_a w_ij[a]*E_j[(R_i+R_j+h_ij[a])^3]. Take products of the truncated single-radius moments on each branch. M_n(l,u)=I_(n+m)(l,u)/I_m(0,infinity), I_0=Phi((u-rest)/sqrt(v))-Phi((l-rest)/sqrt(v)); I_1=rest*I_0+v*(phi(l)-phi(u)); I_(j+1)=rest*I_j+j*v*I_(j-1)+v*(l^j*phi(l)-u^j*phi(u)), where phi is the N(rest,v) density.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Independent incomplete Gaussian moments on the shifted branches.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/width-derivative",
+  "title": "Seventh well-width derivative of the mixed third virial",
+  "definition": "Two independent A radii uniform on [1,2]. B radius r>0 has density r² exp(r-r²/2)/Z. The three additive hard cores have a single exterior AA square well of width h and Mayer value one. F=B_AAB in angstrom^6, h>=0 in angstrom. G(h)=-3 Z F^(7)(h)/(8 pi²).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-12",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "(x**8/2048 + 3*x**7/2048 - 43*x**6/768 - 23*x**5/128 + 2485*x**4/1536 + 659*x**3/128 - 919*x**2/96 - 1379*x/48 - 563/48)*exp(-x**2/8 + x/2)",
+    "operator": "4*(3*x**8 + 9*x**7 - 344*x**6 - 1104*x**5 + 9940*x**4 + 31632*x**3 - 58816*x**2 - 176512*x - 72064)*D + 3*x**9 + 3*x**8 - 458*x**7 - 668*x**6 + 20404*x**5 + 33832*x**4 - 281120*x**3 - 438464*x**2 + 751488*x + 850176",
+    "order": 1,
+    "degree": 9,
+    "operator_kind": "differential",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Seven moving-boundary derivatives of the saturated overlap correction.",
+    "first_seen": "2026-12-12"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/surface-layers/width-recurrence",
+  "title": "Order-two recurrence for high well-width derivatives of the full mixed third virial",
+  "definition": "Two independent A radii uniform on [1,2]. B radius r>0 has density r² exp(r-r²/2)/Z. The three additive hard cores have a single exterior AA square well of width h and Mayer value one. F=B_AAB in angstrom^6, h>=0 in angstrom. a_n=-3 Z F^(n+7)(0+)/(8 pi²).",
+  "status": "not found in the sources searched (2026-12-12)",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-12T20:45:47.292772+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "4*(144*n**8 + 5916*n**7 + 102304*n**6 + 958594*n**5 + 5251047*n**4 + 17069678*n**3 + 32128145*n**2 + 32277480*n + 13370508)*S^2 - 2*(144*n**8 + 7284*n**7 + 151660*n**6 + 1684720*n**5 + 10866457*n**4 + 41738086*n**3 + 93644215*n**2 + 112201690*n + 54157464)*S + (n + 1)*(144*n**8 + 7068*n**7 + 147748*n**6 + 1704718*n**5 + 11795717*n**4 + 49921010*n**3 + 126092229*n**2 + 174196350*n + 101163816)",
+    "order": 2,
+    "degree": 9,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Exact Learning on the endpoint Taylor integrals. Initial a0=-563/48 and a1=-1107/32.",
+    "first_seen": "2026-12-12T20:45:47.292772+00:00"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1021/ed069p203#surface-layers",
+    "citation": "Herve Guerin. Influence of the well width on the third virial coefficient of the square-well intermolecular potential",
+    "relation": "related",
+    "published": "1992-03"
+   },
+   {
+    "id": "10.1063/1.3635773#surface-layers",
+    "citation": "Katherine R. S. Shaul, Andrew J. Schultz, David A. Kofke. Mayer-sampling Monte Carlo calculations of uniquely flexible contributions to virial coefficients",
+    "relation": "related",
+    "published": "2011-09-22"
+   },
+   {
+    "id": "10.1063/1.1725883#surface-layers",
+    "citation": "A. E. Sherwood, J. M. Prausnitz. Third Virial Coefficient for the Kihara, Exp-6, and Square-Well Potentials",
+    "relation": "related",
+    "published": "1964-07-15"
+   },
+   {
+    "id": "10.1088/1361-648X/abdbaa#surface-layers",
+    "citation": "Upayan Baul, Joachim Dzubiella. Structure and dynamics of responsive colloids with dynamical polydispersity",
+    "relation": "related",
+    "published": "2021-04-20"
+   }
+  ]
+ },
+ {
+  "id": "virial-b3/tetrahedron",
+  "title": "Chiral labelled tetrahedral third virials",
+  "definition": "Four matched sites, reference-temperature strengths 0.8 and widths 0.3 A^-2, tetrahedral circumradius 2 A.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "At Tstar sum 15^3 products of occupied subset weights. For widths a,b,c and subset centres x,y,z around a directed triangle multiply by -pi^3/[3(ab+bc+ca)^(3/2)] exp[-abc |x+y+z|^2/(ab+bc+ca)]. Average both remaining rotations by uniform quaternion moments.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/thermal-like-bonds",
+  "title": "Independent like bonds of the thermal-sphere binary gas",
+  "definition": "Gaussian shape-fraction energy. Three signs independently on each like interaction at 240 K.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B_AAB=-(T(fAA,fAB,fAB)+2Cov_A(aAA,aAB)+Var_B(aBA))/3. Swap A,B for ABB. Pure terms follow from the same Gaussian triangle/shape-moment expansion.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Derivation in the accompanying third virial working paper.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b3/thermal-spheres",
+  "title": "Third virial of constrained thermal spheres",
+  "definition": "Shape x has a tilted Beta(3/2,3(N-2)/2) law; Uij/kBT=gij*xi*xj*exp(-alphaij*R^2).",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B123=-(triangle+sum rooted chain covariances)/3. At edge powers i,j,k the triangle coefficient is pi^3*M1(i+k)*M2(i+j)*M3(j+k)/(uv+vw+wu)^(3/2) times product (-g)^i/i!, u=alpha12*i etc. Central-1 chain uses pi^3/(uw)^(3/2) M2(i)M3(k)[M1(i+k)-M1(i)M1(k)]. M(z) is the isolated tilted beta moment.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Gaussian translation and normalized shape moments.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ }
+]

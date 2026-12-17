@@ -1,0 +1,474 @@
+[
+ {
+  "id": "virial-b2/all-space-charge/diffuse-dipoles",
+  "title": "All-temperature Mayer series of two harmonic bonds bearing diffuse opposite charges",
+  "definition": "Two isotropic independent 3D Gaussian bonds with opposite equal charges at their ends and positive Gaussian charge widths. Entire unbounded translation and shape domains.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=-C/2 sum_(j>=1) M_(2j)/(2j)!. M_2=16 sqrt(2 pi) gamma² [sqrt(2d²+sA²)+sqrt(2d²+sB²)-sqrt(2)d-sqrt(2d²+sA²+sB²)]. Higher moments use finite signed sums of compact Gaussian determinant integrals; M_(n+2)<=H² M_n.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integrate translations and Gaussian bonds analytically for every product of erf site kernels. Scale out the largest inverse-range variable, integrate M4 with validated Gauss cubature, and bound the remaining positive even terms.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-angular-moments",
+  "title": "Scaled dipole moments at mutual cosine 1/2",
+  "definition": "h_n=(3/2)_n E_nhat[(1/2-3(u.nhat)(v.nhat))^n]/n!, u.v=1/2.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-11T22:53:09+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "64*(n + 3)*S^3 - 156*(n + 2)*S + 35*(2*n + 3)",
+    "order": 3,
+    "degree": 1,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T22:53:09+00:00"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-dipole",
+  "title": "Fixed-axis and ray virials for LJ plus dipole-dipole",
+  "definition": "beta U=4 beta(r^-12-r^-6)+beta g Phi/r^3, Phi=c-3uv, u,v the projections on the line of centres, c the mutual cosine, w=c-uv.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (-beta g)^j E_nhat[Phi^j] J(3j)/j!]. J is the radial hypergeometric moment and E is the finite isotropic tensor pairing sum in the draft. The fixed ray has slope 2 pi beta g Phi in log L and diverges unless g Phi=0. Use concentric shells, skipping the exactly zero j=1 shell term.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-octopole",
+  "title": "Fixed-axis and ray virials for LJ plus dipole-octopole",
+  "definition": "beta U=4 beta(r^-12-r^-6)+beta g Phi/r^5, Phi=-20uv³+12uv+(15v²-3)w, u,v the projections on the line of centres, c the mutual cosine, w=c-uv.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (-beta g)^j E_nhat[Phi^j] J(5j)/j!]. J is the radial hypergeometric moment and E is the finite isotropic tensor pairing sum in the draft. On a fixed ray replace the moment by Phi^j.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-quadrupole",
+  "title": "Fixed-axis and ray virials for LJ plus dipole-quadrupole",
+  "definition": "beta U=4 beta(r^-12-r^-6)+beta g Phi/r^4, Phi=u(3v²-1)-2vw, u,v the projections on the line of centres, c the mutual cosine, w=c-uv.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (-beta g)^j E_nhat[Phi^j] J(4j)/j!]. J is the radial hypergeometric moment and E is the finite isotropic tensor pairing sum in the draft. On a fixed ray replace the moment by Phi^j.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-quadrupole-parallel-moments",
+  "title": "Parallel-axis angular moments for dipole-quadrupole",
+  "definition": "m_n=int_0^1 P(t)^(2 n) dt, P(t) has ascending coefficients [0, -3, 0, 5].",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-11T23:12:16+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "5*(6*n + 11)*(6*n + 13)*(12*n + 7)*S^2 - 4*(2592*n**3 + 9504*n**2 + 11118*n + 4081)*S + 288*(n + 1)*(2*n + 1)*(12*n + 19)",
+    "order": 2,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:12:16+00:00"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/dipole-quadrupole-parallel-moments/exponential-generating-function",
+  "title": "Exponential generating function of dipole-quadrupole-parallel-moments",
+  "definition": "sum(a(n)*x**n/factorial(n), n, 0, oo)",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-11T23:12:16+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "180*x**2*D^5 - 36*x*(44*x - 35)*D^4 + (4032*x**2 - 8136*x + 1615)*D^3 - 16*(144*x**2 - 864*x + 425)*D^2 - 16*(360*x - 391)*D - 1152",
+    "order": 5,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": "analytic germ at x=0",
+    "change_of_variable": "Operator acts on u0. F(x) = u0(x). (180*x**2*D^5 - 36*x*(44*x - 35)*D^4 + (4032*x**2 - 8136*x + 1615)*D^3 - 16*(144*x**2 - 864*x + 425)*D^2 - 16*(360*x - 391)*D - 1152) u0 = 0",
+    "method": null,
+    "first_seen": "2026-12-11T23:12:16+00:00"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/quadrupole-octopole",
+  "title": "Fixed-axis and ray virials for LJ plus quadrupole-octopole",
+  "definition": "beta U=4 beta(r^-12-r^-6)+beta g Phi/r^6, Phi=-27u²v³+15u²v+30uv²w-6uw+7v³-6vw²-3v, u,v the projections on the line of centres, c the mutual cosine, w=c-uv.",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (-beta g)^j E_nhat[Phi^j] J(6j)/j!]. J is the radial hypergeometric moment and E is the finite isotropic tensor pairing sum in the draft. On a fixed ray replace the moment by Phi^j.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634#fixed-ray-central",
+    "citation": "González, Kondrashuk, Moll and Salinas-Arizmendi, Evaluation of the second virial coefficient for the Mie potential using the method of brackets",
+    "relation": "derivable",
+    "published": null
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/fixed-orientation/quadrupole-octopole-parallel-moments",
+  "title": "Parallel-axis angular moments for quadrupole-octopole",
+  "definition": "m_n=int_0^1 P(t)^(2 n) dt, P(t) has ascending coefficients [0, -15, 0, 70, 0, -63].",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-11T23:14:09+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "1701*(10*n + 23)*(10*n + 27)*(10*n + 29)*(10*n + 31)*(24660000*n**4 + 131721000*n**3 + 257979400*n**2 + 218813960*n + 67525953)*S^3 - 448*(77679000000000*n**8 + 1200588750000000*n**7 + 7996558680000000*n**6 + 29935498231500000*n**5 + 68771780286520000*n**4 + 99072774577107000*n**3 + 87169476283559300*n**2 + 42680498357353170*n + 8862647261765931)*S^2 + 1024000*(n + 2)*(2*n + 3)*(266328000000*n**6 + 3029432400000*n**5 + 13966872300000*n**4 + 33274988679000*n**3 + 43010501330000*n**2 + 28459613204480*n + 7496620917999)*S - 23592960000*(n + 1)*(n + 2)*(2*n + 1)*(2*n + 3)*(24660000*n**4 + 230361000*n**3 + 801102400*n**2 + 1228575760*n + 700700313)",
+    "order": 3,
+    "degree": 8,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:14:09+00:00"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/quadrupole-quadrupole",
+  "title": "Fixed-axis and ray virials for LJ plus quadrupole-quadrupole",
+  "definition": "beta U=4 beta(r^-12-r^-6)+beta g Phi/r^5, Phi=1-5u²-5v²-15u²v²+2(4uv-w)², u,v the projections on the line of centres, c the mutual cosine, w=c-uv.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11T23:15:39Z",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "-2 pi [J(0)+sum_(j>=1) (-beta g)^j E_nhat[Phi^j] J(5j)/j!]. J is the radial hypergeometric moment and E is the finite isotropic tensor pairing sum in the draft. On a fixed ray replace the moment by Phi^j.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:15:39Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/quadrupole-quadrupole-parallel-moments",
+  "title": "Parallel-axis angular moments for quadrupole-quadrupole",
+  "definition": "m_n=int_0^1 P(t)^(1 n) dt, P(t) has ascending coefficients [3, 0, -30, 0, 35].",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!σ?",
+  "first_had": "2026-12-11T23:13:13+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "7*(4*n + 11)*(4*n + 13)*(10*n + 13)*S^3 - 8*(n + 2)*(1060*n**2 + 4528*n + 4779)*S^2 - 192*(n + 2)*(80*n**2 + 334*n + 303)*S + 9216*(n + 1)*(n + 2)*(10*n + 23)",
+    "order": 3,
+    "degree": 3,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T23:13:13+00:00"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/fixed-orientation/quadrupole-quadrupole-parallel-moments/exponential-generating-function",
+  "title": "Exponential generating function of quadrupole-quadrupole-parallel-moments",
+  "definition": "sum(a(n)*x**n/factorial(n), n, 0, oo)",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "!∂?",
+  "first_had": "2026-12-11T23:13:13+00:00",
+  "solutions": [
+   {
+    "grade": "operator",
+    "closed_form": null,
+    "operator": "112*x**2*D^6 - 16*x*(109*x - 63)*D^5 + (5248*x**2 - 12136*x + 1785)*D^4 + 16*(1344*x**2 + 1352*x - 959)*D^3 - 576*(128*x**2 - 216*x - 15)*D^2 - 9216*(32*x - 13)*D - 147456",
+    "order": 6,
+    "degree": 2,
+    "operator_kind": "differential",
+    "domain": "analytic germ at x=0",
+    "change_of_variable": "Operator acts on u0. F(x) = u0(x). (112*x**2*D^6 - 16*x*(109*x - 63)*D^5 + (5248*x**2 - 12136*x + 1785)*D^4 + 16*(1344*x**2 + 1352*x - 959)*D^3 - 576*(128*x**2 - 216*x - 15)*D^2 - 9216*(32*x - 13)*D - 147456) u0 = 0",
+    "method": null,
+    "first_seen": "2026-12-11T23:13:13+00:00"
+   }
+  ],
+  "literature": [
+   {
+    "id": "arXiv:2307.00634",
+    "citation": "Salinas-Arizmendi, Kondrashuk, Gonzalez et al., second virial coefficient of the Mie potential in special functions",
+    "relation": "same result",
+    "published": "2023-07-02"
+   }
+  ]
+ },
+ {
+  "id": "virial-b2/induced-dipoles/pair",
+  "title": "Two unequal polarizable cores and an Ar + chloromethane atlas transfer",
+  "definition": "Hard inner separation d, optional exterior LJ, two permanent moments and two isotropic linear polarizabilities. Accept positive response at contact, 4ab/d^6<1.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "With x=(d/R)^3 the minimized exponent W is a quartic LJ polynomial plus sum_i (xP_i+x²Q_i)/(1-rho c_i² x²). c=(-1,-1,2), rho=ab/d^6. Obtain n A_n=sum j[x^j]W A_(n-j), A_0=1. B/B_HS=1-sum_(n>=2) <A_n>/(n-1). Section 16 gives the dipolar coefficients and the canonical determinant.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Diagonalize the dipolar field tensor. Angular moments are finite spherical polynomial moments and the series converges uniformly beyond x=1.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/induced-dipoles/response-update",
+  "title": "Site addition in molecular induced-dipole networks",
+  "definition": "Positive definite quadratic response at fixed nuclear geometry; subtract each isolated molecule's corresponding minimum or free energy.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Append diagonal site D, coupling C and field f. S=D-C^T H^-1 C, b'=f-C^T H^-1 b. At fixed old-site field the minimum drops by b'^T S^-1 b'/2. The determinant is multiplied by det S. The canonical pair Boltzmann factor is exp(-beta Delta Umin) sqrt(det H_A det H_B/det H_AB).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Complete a Gaussian square. In the self-consistent ensemble use just the minimized energy; a canonical Gaussian integral includes the determinant.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/induced-dipoles/thermal-hard-core",
+  "title": "Radially integrated fluctuation moments for two hard harmonic dipoles",
+  "definition": "Sequence h_n=D_(n+1)/(2n+1) in the power series for the canonical second virial with zero permanent moments and no exterior LJ. D_k is the coefficient of [(1-y)sqrt(1-4y)]^-1.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T21:41:31Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(Sum(factorial(2*k + 4)/factorial(k + 2)**2, (k, 0, n - 1)) + 3)/(2*n + 1)",
+    "operator": "(n + 3)*(2*n + 5)*S^2 - (2*n + 3)*(5*n + 13)*S + 2*(2*n + 1)*(2*n + 5)",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T21:41:31Z"
+   },
+   {
+    "grade": "derived",
+    "closed_form": "B/B_HS=1-sum_(n>=0) h_n rho^(n+1)=sqrt(1-4rho)-sqrt(rho/3) atan(sqrt(3rho/(1-4rho))), rho=ab/d^6 <1/4. h_n=sum_(k=0..n+1) binom(2k,k)/(2n+1).",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Integrate the product of the transverse and longitudinal mode determinants over translation. The central-binomial increment proves the learned operator.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/unscreened-polar/dipole-moments",
+  "title": "Even moments of a pair of isotropically oriented permanent dipoles",
+  "definition": "p_n=E[(u·v-3(u·z)(v·z))^(2n)] with independent isotropic unit axes u,v and fixed unit z.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "⍟!σ?",
+  "first_had": "2026-12-11T21:28:08Z",
+  "solutions": [
+   {
+    "grade": "verified",
+    "closed_form": "(Sum(2*binomial(2*k + 1, k), (k, 0, n - 1)) + 1)*factorial(n)/((2*n + 1)*RisingFactorial(3/2, n))",
+    "operator": "(2*n + 5)**2*S^2 - 2*(2*n + 3)*(5*n + 8)*S + 8*(n + 1)*(2*n + 1)",
+    "order": 2,
+    "degree": 2,
+    "operator_kind": "recurrence",
+    "domain": null,
+    "change_of_variable": null,
+    "method": null,
+    "first_seen": "2026-12-11T21:28:08Z"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/unscreened-polar/grouped-temperature",
+  "title": "Grouped inverse-temperature recurrence for unscreened neutral polar molecules",
+  "definition": "Exterior U=Urem+Ulong with vanishing free angular average of Ulong at fixed radius and shapes. Assume integrability of the residual linear term and the weighted quadratic Duhamel remainder at the base temperature.",
+  "status": "unchecked",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "Exterior contribution to 2 D B is beta int Urem exp[-beta(H0-L)] - beta² int U² int_0^1 (1-s)exp[-beta(H0+sU-L)]ds. Reconstruct each finite energy transform by the temperature Newton recurrence. Use the exact interior molecular Mayer difference.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Angular grouping cancels the first-order unscreened dipole tail; at large separation the remaining quadratic dipole term decays as R^-6. Exterior neutral finite charge clouds with isotropic independent orientations have zero mean Coulomb interaction by the spherical shell theorem.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": []
+ },
+ {
+  "id": "virial-b2/unscreened-polar/stockmayer",
+  "title": "Stockmayer second virial and source-held-out chloromethane parameters",
+  "definition": "Classical single centered dipole per LJ core, unscreened, without a cutoff. Chloromethane examples use 1.87 D and the raw Landolt–Börnstein IV/21A measurements, atlas pure-057.",
+  "status": "known",
+  "status_note": null,
+  "gel_word": "derived",
+  "first_had": "2026-12-11",
+  "solutions": [
+   {
+    "grade": "derived",
+    "closed_form": "B=-(pi c sigma³/3)[2A J1-4A J2+sum_(n>=1)lambda^(2n) p_n J_n/(2n)!]. A=4 beta epsilon; lambda=beta mu_A mu_B/(4 pi eps0 sigma³). J_n=int_0^infty s^(n-3/2)exp[-A(s²-s)]ds. 2A J_(n+2)=A J_(n+1)+(n-1/2)J_n. Each seed has a parabolic cylinder form in section 14.",
+    "operator": null,
+    "order": null,
+    "degree": null,
+    "operator_kind": null,
+    "domain": null,
+    "change_of_variable": null,
+    "method": "Condition on one axial dipole projection, integrate even powers of the second, then substitute s=(sigma/R)^6. The LJ Mayer contribution integrates by parts. Stockmayer derived the classical polar-gas virial in 1941.",
+    "first_seen": "2026-12-11"
+   }
+  ],
+  "literature": [
+   {
+    "id": "10.1063/1.1750922",
+    "citation": "W. H. Stockmayer, Second Virial Coefficients of Polar Gases, J. Chem. Phys. 9 (1941).",
+    "relation": "equivalent form",
+    "published": "1941-05-01"
+   }
+  ]
+ }
+]
